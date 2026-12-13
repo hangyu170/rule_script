@@ -39,6 +39,22 @@ from typing import Dict, Iterable, List, Optional, Set, Tuple
 # Supported rule platforms in blackmatrix7/ios_rule_script
 ALL_PLATFORMS = ["Clash", "Surge", "QuantumultX", "Loon", "Shadowrocket", "AdGuard"]
 
+PLATFORM_ALIASES = {
+    "clash": "Clash",
+    "mihomo": "Clash",
+    "openclash": "Clash",
+    "surge": "Surge",
+    "quantumultx": "QuantumultX",
+    "quantumult-x": "QuantumultX",
+    "qx": "QuantumultX",
+    "quanx": "QuantumultX",
+    "loon": "Loon",
+    "shadowrocket": "Shadowrocket",
+    "sr": "Shadowrocket",
+    "adguard": "AdGuard",
+    "adg": "AdGuard",
+}
+
 # Canonical rule types we track
 RULE_TYPE_ORDER = [
     "DOMAIN",
@@ -907,22 +923,30 @@ def main() -> int:
     repo_root = Path(args.repo_root).resolve()
     cfg = load_config(repo_root / args.config)
 
-    platforms = (
-        [p.strip() for p in args.platforms.split(",") if p.strip()]
+    raw_platforms = (
+        [p.strip() for p in re.split(r"[,，\s]+", args.platforms) if p.strip()]
         if args.platforms
         else cfg["platforms"]
     )
-    platforms = [p for p in platforms if p in ALL_PLATFORMS]
+    platforms: List[str] = []
+    for p in raw_platforms:
+        canon = PLATFORM_ALIASES.get(p.lower())
+        if canon and canon not in platforms:
+            platforms.append(canon)
     if not platforms:
-        print("[ERROR] No valid platforms selected.", file=sys.stderr)
+        print(
+            f"[ERROR] No valid platforms selected from {raw_platforms}. "
+            f"Valid options: {', '.join(ALL_PLATFORMS)}",
+            file=sys.stderr,
+        )
         return 1
 
-    include_rules = (
-        {r.strip() for r in args.rules.split(",") if r.strip()}
+    raw_include_rules = (
+        [r.strip() for r in re.split(r"[,，]+", args.rules) if r.strip()]
         if args.rules
-        else set(cfg.get("include_rules") or [])
+        else list(cfg.get("include_rules") or [])
     )
-    exclude_rules = set(cfg.get("exclude_rules") or [])
+    exclude_rules_lower = {r.lower() for r in (cfg.get("exclude_rules") or [])}
     extra_sources: Dict[str, List[str]] = cfg.get("extra_sources") or {}
     disabled_sources: List[str] = cfg.get("disabled_sources") or []
     merge_with_existing: bool = bool(cfg.get("merge_with_existing", False))
@@ -940,12 +964,13 @@ def main() -> int:
         print(f"[ERROR] No rules found under {repo_root / 'rule'}", file=sys.stderr)
         return 1
 
-    # Filter target rules
+    # Filter target rules (case-insensitive)
+    include_rules_lower = {r.lower() for r in raw_include_rules}
     target_names = sorted(all_metas.keys())
-    if include_rules:
-        target_names = [n for n in target_names if n in include_rules]
-    if exclude_rules:
-        target_names = [n for n in target_names if n not in exclude_rules]
+    if include_rules_lower:
+        target_names = [n for n in target_names if n.lower() in include_rules_lower]
+    if exclude_rules_lower:
+        target_names = [n for n in target_names if n.lower() not in exclude_rules_lower]
 
     # Expand dependencies (subrules & excludes) so composite rules resolve accurately
     needed_names: Set[str] = set()
