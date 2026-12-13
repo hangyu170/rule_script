@@ -11,7 +11,7 @@
   "exclude_rules": [],
   "extra_sources": {},
   "disabled_sources": [],
-  "merge_with_existing": false,
+  "merge_with_existing": true,
   "max_workers": 20,
   "timeout": 15,
   "author": "blackmatrix7 (auto-synced)"

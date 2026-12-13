@@ -789,6 +789,7 @@ def _render_qx_file(
 ) -> Optional[str]:
     if not filename.endswith(".list"):
         return None
+    no_v6 = "_No_IPv6" in filename
     header = _build_header(rule_name, rs, updated, repo_url, author, qx=True)
     out: List[str] = []
     for d in sorted(rs.domains):
@@ -803,8 +804,9 @@ def _render_qx_file(
         out.append(f"USER-AGENT,{ua},{rule_name}")
     for cidr in _sorted_ipv4(rs.ipv4):
         out.append(f"IP-CIDR,{cidr},{rule_name}")
-    for cidr in _sorted_ipv6(rs.ipv6):
-        out.append(f"IP6-CIDR,{cidr},{rule_name}")
+    if not no_v6:
+        for cidr in _sorted_ipv6(rs.ipv6):
+            out.append(f"IP6-CIDR,{cidr},{rule_name}")
     for asn in sorted(rs.asns, key=lambda x: int(x)):
         out.append(f"IP-ASN,{asn},{rule_name}")
     return "\n".join(header + out) + "\n"
