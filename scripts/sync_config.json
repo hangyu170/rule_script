@@ -1,0 +1,18 @@
+{
+  "platforms": [
+    "Clash",
+    "Surge",
+    "QuantumultX",
+    "Loon",
+    "Shadowrocket",
+    "AdGuard"
+  ],
+  "include_rules": [],
+  "exclude_rules": [],
+  "extra_sources": {},
+  "disabled_sources": [],
+  "merge_with_existing": false,
+  "max_workers": 20,
+  "timeout": 15,
+  "author": "blackmatrix7 (auto-synced)"
+}

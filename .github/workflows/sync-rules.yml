@@ -1,0 +1,79 @@
+name: Sync & Merge Rules
+
+on:
+  schedule:
+    # 每天北京时间 06:00 (UTC 22:00) 自动运行
+    - cron: '0 22 * * *'
+  workflow_dispatch:
+    inputs:
+      platforms:
+        description: '指定更新的平台（逗号分隔，留空则按 sync_config.json 配置，如 Clash,Surge）'
+        required: false
+        default: ''
+        type: string
+      rules:
+        description: '仅更新指定规则（逗号分隔，留空则全量更新，如 OpenAI,ChinaMax,Global）'
+        required: false
+        default: ''
+        type: string
+      dry_run:
+        description: '试运行模式（仅打印更新统计，不写入和提交）'
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-rules-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          # ios_rule_script 历史提交非常庞大，使用浅克隆加速
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Sync and merge rules from upstream
+        env:
+          INPUT_PLATFORMS: ${{ inputs.platforms }}
+          INPUT_RULES: ${{ inputs.rules }}
+          INPUT_DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          ARGS=()
+          if [ -n "$INPUT_PLATFORMS" ]; then
+            ARGS+=(--platforms "$INPUT_PLATFORMS")
+          fi
+          if [ -n "$INPUT_RULES" ]; then
+            ARGS+=(--rules "$INPUT_RULES")
+          fi
+          if [ "$INPUT_DRY_RUN" = "true" ]; then
+            ARGS+=(--dry-run)
+          fi
+          python3 scripts/sync_rules.py "${ARGS[@]}"
+
+      - name: Commit and push updated rules
+        if: ${{ inputs.dry_run != true }}
+        run: |
+          if [ -z "$(git status --porcelain rule/)" ]; then
+            echo "No rule changes detected. Skipping commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add rule/
+          DATE=$(TZ='Asia/Shanghai' date +'%Y-%m-%d %H:%M:%S')
+          CHANGED_COUNT=$(git diff --cached --name-only | wc -l | tr -d ' ')
+          git commit -m "chore(rules): auto sync ${CHANGED_COUNT} files (${DATE})"
+          git push
