@@ -1,10 +1,9 @@
 # NAME: AppleMusic
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:15:11
+# AUTHOR: blackmatrix7 (auto-synced)
+# REPO: https://github.com/hangyu170/rule_script
+# UPDATED: 2026-12-13 22:16:44
 # HOST: 6
 # HOST-SUFFIX: 3
-# USER-AGENT: 1
 # TOTAL: 10
 HOST,aod-ssl.itunes.apple.com,AppleMusic
 HOST,aod.itunes.apple.com,AppleMusic
@@ -15,4 +14,3 @@ HOST,streamingaudio.itunes.apple.com,AppleMusic
 HOST-SUFFIX,applemusic.com,AppleMusic
 HOST-SUFFIX,blobstore.apple.com,AppleMusic
 HOST-SUFFIX,music.apple.com,AppleMusic
-USER-AGENT,Music*,AppleMusic

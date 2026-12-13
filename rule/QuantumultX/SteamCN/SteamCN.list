@@ -1,14 +1,15 @@
 # NAME: SteamCN
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:15:09
-# HOST: 12
+# AUTHOR: blackmatrix7 (auto-synced)
+# REPO: https://github.com/hangyu170/rule_script
+# UPDATED: 2026-12-13 22:16:44
+# HOST: 13
 # HOST-SUFFIX: 5
-# TOTAL: 17
+# TOTAL: 18
 HOST,csgo.wmsj.cn,SteamCN
 HOST,dl.steam.clngaa.com,SteamCN
 HOST,dl.steam.ksyna.com,SteamCN
 HOST,dota2.wmsj.cn,SteamCN
+HOST,gstore.val.manlaxy.com,SteamCN
 HOST,st.dl.bscstorage.net,SteamCN
 HOST,st.dl.eccdnx.com,SteamCN
 HOST,st.dl.pinyuncloud.com,SteamCN

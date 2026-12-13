@@ -1,10 +1,11 @@
 # NAME: Tencent
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-10-20 02:09:09
-# DOMAIN-SUFFIX: 2498
+# AUTHOR: blackmatrix7 (auto-synced)
+# REPO: https://github.com/hangyu170/rule_script
+# UPDATED: 2026-12-13 22:16:44
+# DOMAIN-SUFFIX: 2499
 # IP-CIDR: 20
-# TOTAL: 2518
+# USER-AGENT: 5
+# TOTAL: 2524
 payload:
   - DOMAIN-SUFFIX,001dl.cn
   - DOMAIN-SUFFIX,002dl.cn
@@ -2312,6 +2313,7 @@ payload:
   - DOMAIN-SUFFIX,we-park.cn
   - DOMAIN-SUFFIX,we-pass.com
   - DOMAIN-SUFFIX,webacc.net
+  - DOMAIN-SUFFIX,webnovel.com
   - DOMAIN-SUFFIX,websec1.com
   - DOMAIN-SUFFIX,websec1.net
   - DOMAIN-SUFFIX,wechat.com
@@ -2504,23 +2506,28 @@ payload:
   - DOMAIN-SUFFIX,zw-tencentclb.work
   - DOMAIN-SUFFIX,zxgcloud.com
   - DOMAIN-SUFFIX,zxgstock.com
+  - USER-AGENT,MOO%E9%9F%B3%E4%B9%90*
+  - USER-AGENT,QQ%E9%9F%B3%E4%B9%90
+  - USER-AGENT,TencentMidasConnect*
+  - USER-AGENT,live4iphone*
+  - USER-AGENT,qqlive4iphone*
+  - IP-CIDR,27.159.95.0/32,no-resolve
+  - IP-CIDR,58.58.81.129/32,no-resolve
   - IP-CIDR,101.32.104.4/32,no-resolve
   - IP-CIDR,101.32.104.41/32,no-resolve
   - IP-CIDR,101.32.104.56/32,no-resolve
   - IP-CIDR,101.32.118.25/32,no-resolve
   - IP-CIDR,101.32.133.16/32,no-resolve
-  - IP-CIDR,101.32.133.209/32,no-resolve
   - IP-CIDR,101.32.133.53/32,no-resolve
-  - IP-CIDR,103.238.16.0/23,no-resolve
+  - IP-CIDR,101.32.133.209/32,no-resolve
   - IP-CIDR,103.7.28.0/22,no-resolve
+  - IP-CIDR,103.238.16.0/23,no-resolve
   - IP-CIDR,119.147.8.78/32,no-resolve
   - IP-CIDR,120.41.44.0/32,no-resolve
   - IP-CIDR,122.5.0.129/32,no-resolve
-  - IP-CIDR,129.226.107.244/32,no-resolve
   - IP-CIDR,129.226.3.47/32,no-resolve
-  - IP-CIDR,140.249.239.0/32,no-resolve
+  - IP-CIDR,129.226.107.244/32,no-resolve
   - IP-CIDR,140.249.28.0/32,no-resolve
+  - IP-CIDR,140.249.239.0/32,no-resolve
   - IP-CIDR,150.138.137.0/32,no-resolve
   - IP-CIDR,150.139.143.0/32,no-resolve
-  - IP-CIDR,27.159.95.0/32,no-resolve
-  - IP-CIDR,58.58.81.129/32,no-resolve

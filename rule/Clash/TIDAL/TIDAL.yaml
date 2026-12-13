@@ -1,11 +1,13 @@
 # NAME: TIDAL
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:00
+# AUTHOR: blackmatrix7 (auto-synced)
+# REPO: https://github.com/hangyu170/rule_script
+# UPDATED: 2026-12-13 22:16:44
 # DOMAIN-SUFFIX: 4
-# TOTAL: 4
+# USER-AGENT: 1
+# TOTAL: 5
 payload:
   - DOMAIN-SUFFIX,tidal-cms.s3.amazonaws.com
   - DOMAIN-SUFFIX,tidal.com
   - DOMAIN-SUFFIX,tidalhifi.com
   - DOMAIN-SUFFIX,wimpmusic.com
+  - USER-AGENT,TIDAL*dia

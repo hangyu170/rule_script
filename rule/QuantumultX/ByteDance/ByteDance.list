@@ -1,11 +1,12 @@
 # NAME: ByteDance
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-10-04 04:29:43
-# HOST-SUFFIX: 370
+# AUTHOR: blackmatrix7 (auto-synced)
+# REPO: https://github.com/hangyu170/rule_script
+# UPDATED: 2026-12-13 22:16:44
+# HOST: 1
+# HOST-SUFFIX: 409
 # IP-CIDR: 1
-# USER-AGENT: 1
-# TOTAL: 372
+# TOTAL: 411
+HOST,p16-tiktokcdn-com.akamaized.net,ByteDance
 HOST-SUFFIX,2333333333333.com,ByteDance
 HOST-SUFFIX,365yg.com,ByteDance
 HOST-SUFFIX,activity-zhendingtech.com,ByteDance
@@ -13,6 +14,7 @@ HOST-SUFFIX,activitybyte.com,ByteDance
 HOST-SUFFIX,aigcarena.com,ByteDance
 HOST-SUFFIX,aihst8.com,ByteDance
 HOST-SUFFIX,amemv.cn,ByteDance
+HOST-SUFFIX,amemv.com,ByteDance
 HOST-SUFFIX,amemv.net,ByteDance
 HOST-SUFFIX,artistrylab.net,ByteDance
 HOST-SUFFIX,baike.com,ByteDance
@@ -25,6 +27,8 @@ HOST-SUFFIX,bdxiguaimg.com,ByteDance
 HOST-SUFFIX,bdxiguastatic.com,ByteDance
 HOST-SUFFIX,bdxiguavod.com,ByteDance
 HOST-SUFFIX,betastar.cn,ByteDance
+HOST-SUFFIX,blkcan.cn,ByteDance
+HOST-SUFFIX,blkcan.com,ByteDance
 HOST-SUFFIX,bqtalk.com,ByteDance
 HOST-SUFFIX,buydouke.com,ByteDance
 HOST-SUFFIX,byte-ticket.com,ByteDance
@@ -51,10 +55,15 @@ HOST-SUFFIX,bytednsdoc.com,ByteDance
 HOST-SUFFIX,byteeffecttos.com,ByteDance
 HOST-SUFFIX,bytefcdn.com,ByteDance
 HOST-SUFFIX,bytefcdnrd.com,ByteDance
+HOST-SUFFIX,bytegecko.com,ByteDance
+HOST-SUFFIX,bytegoofy.com,ByteDance
 HOST-SUFFIX,bytegslb.com,ByteDance
+HOST-SUFFIX,bytehwm.com,ByteDance
+HOST-SUFFIX,byteimg.com,ByteDance
 HOST-SUFFIX,bytelb.net,ByteDance
 HOST-SUFFIX,bytelove.cn,ByteDance
 HOST-SUFFIX,bytemaimg.com,ByteDance
+HOST-SUFFIX,bytescm.com,ByteDance
 HOST-SUFFIX,bytesfield.com,ByteDance
 HOST-SUFFIX,bytesmanager.com,ByteDance
 HOST-SUFFIX,bytesyscdn.com,ByteDance
@@ -62,6 +71,7 @@ HOST-SUFFIX,bytetcc.com,ByteDance
 HOST-SUFFIX,bytetos.com,ByteDance
 HOST-SUFFIX,byteurl.cn,ByteDance
 HOST-SUFFIX,bytexservice.com,ByteDance
+HOST-SUFFIX,capcut.cn,ByteDance
 HOST-SUFFIX,capturetheflag.fun,ByteDance
 HOST-SUFFIX,cdn-build.com,ByteDance
 HOST-SUFFIX,cdn-build.net,ByteDance
@@ -85,14 +95,20 @@ HOST-SUFFIX,doubao.com,ByteDance
 HOST-SUFFIX,douyin.com,ByteDance
 HOST-SUFFIX,douyinact.com,ByteDance
 HOST-SUFFIX,douyinact.net,ByteDance
+HOST-SUFFIX,douyincdn.com,ByteDance
 HOST-SUFFIX,douyinclips.com,ByteDance
 HOST-SUFFIX,douyinec.com,ByteDance
+HOST-SUFFIX,douyinfe.com,ByteDance
 HOST-SUFFIX,douyinhanyu.com,ByteDance
 HOST-SUFFIX,douyinliving.com,ByteDance
 HOST-SUFFIX,douyinmusicclips.com,ByteDance
 HOST-SUFFIX,douyinmusicvideo.com,ByteDance
+HOST-SUFFIX,douyinpic.com,ByteDance
 HOST-SUFFIX,douyinshortvideo.com,ByteDance
+HOST-SUFFIX,douyinstatic.com,ByteDance
 HOST-SUFFIX,douyinvideo.net,ByteDance
+HOST-SUFFIX,douyinvod.com,ByteDance
+HOST-SUFFIX,dreamina.cn,ByteDance
 HOST-SUFFIX,dymusictape.com,ByteDance
 HOST-SUFFIX,dymusicvideo.com,ByteDance
 HOST-SUFFIX,dyshortvideo.com,ByteDance
@@ -102,6 +118,8 @@ HOST-SUFFIX,ecombdapi.com,ByteDance
 HOST-SUFFIX,ecombdimg.com,ByteDance
 HOST-SUFFIX,ecombdstatic.com,ByteDance
 HOST-SUFFIX,ecombdvod.com,ByteDance
+HOST-SUFFIX,editorjianying.com,ByteDance
+HOST-SUFFIX,editorjianyingk.com,ByteDance
 HOST-SUFFIX,faceu.com,ByteDance
 HOST-SUFFIX,faceu.com.cn,ByteDance
 HOST-SUFFIX,faceu.mobi,ByteDance
@@ -133,6 +151,11 @@ HOST-SUFFIX,gogokid.com.cn,ByteDance
 HOST-SUFFIX,goodluckcalendar.com,ByteDance
 HOST-SUFFIX,goofy-edge.cn,ByteDance
 HOST-SUFFIX,healthybaike.com,ByteDance
+HOST-SUFFIX,heiguantou.cn,ByteDance
+HOST-SUFFIX,hey-can.cn,ByteDance
+HOST-SUFFIX,hey-can.com,ByteDance
+HOST-SUFFIX,hey-creator.cn,ByteDance
+HOST-SUFFIX,hey-creator.com,ByteDance
 HOST-SUFFIX,heycan.com,ByteDance
 HOST-SUFFIX,hijackorg.net,ByteDance
 HOST-SUFFIX,hotsoonapp.cn,ByteDance
@@ -161,9 +184,13 @@ HOST-SUFFIX,huoshanxiaoshipin.net,ByteDance
 HOST-SUFFIX,huoshanzhibo.cn,ByteDance
 HOST-SUFFIX,huoshanzhibo.com,ByteDance
 HOST-SUFFIX,huoshanzhibo.net,ByteDance
+HOST-SUFFIX,hypercachenode.com,ByteDance
+HOST-SUFFIX,ibytedapm.com,ByteDance
 HOST-SUFFIX,icphoto.cn,ByteDance
+HOST-SUFFIX,idouyinliving.com,ByteDance
 HOST-SUFFIX,idouyinpic.com,ByteDance
 HOST-SUFFIX,idouyinstatic.com,ByteDance
+HOST-SUFFIX,idouyinvod.com,ByteDance
 HOST-SUFFIX,iesdouyin.com,ByteDance
 HOST-SUFFIX,iesdouyin.net,ByteDance
 HOST-SUFFIX,ieshs.cn,ByteDance
@@ -177,9 +204,19 @@ HOST-SUFFIX,ieshuoshan.net,ByteDance
 HOST-SUFFIX,ihaohaoxuexi.com,ByteDance
 HOST-SUFFIX,ihst8.com,ByteDance
 HOST-SUFFIX,ihuoshanimg.com,ByteDance
+HOST-SUFFIX,ihuoshanlive.com,ByteDance
+HOST-SUFFIX,ihuoshanstatic.com,ByteDance
 HOST-SUFFIX,ihuoshanvod.com,ByteDance
 HOST-SUFFIX,inluckcalendar.com,ByteDance
 HOST-SUFFIX,ixgvideo.com,ByteDance
+HOST-SUFFIX,ixigua.com,ByteDance
+HOST-SUFFIX,ixiguavideo.com,ByteDance
+HOST-SUFFIX,jianying.com,ByteDance
+HOST-SUFFIX,jianyingmicro.com,ByteDance
+HOST-SUFFIX,jimeng.cn,ByteDance
+HOST-SUFFIX,jimeng.com,ByteDance
+HOST-SUFFIX,jimeng.com.cn,ByteDance
+HOST-SUFFIX,jimengai.com.cn,ByteDance
 HOST-SUFFIX,jinritemai-inc.com,ByteDance
 HOST-SUFFIX,jinritemai.com,ByteDance
 HOST-SUFFIX,jinritoutiao.com,ByteDance
@@ -211,6 +248,7 @@ HOST-SUFFIX,maidouke.com,ByteDance
 HOST-SUFFIX,marscode.cn,ByteDance
 HOST-SUFFIX,mobilelegends.com,ByteDance
 HOST-SUFFIX,moonton.com,ByteDance
+HOST-SUFFIX,musical.ly,ByteDance
 HOST-SUFFIX,muyewx.com,ByteDance
 HOST-SUFFIX,ndcpp.com,ByteDance
 HOST-SUFFIX,neihancommunity.cn,ByteDance
@@ -243,12 +281,14 @@ HOST-SUFFIX,panplayable-toutiao.com,ByteDance
 HOST-SUFFIX,pglstatp-toutiao-b.com,ByteDance
 HOST-SUFFIX,pglstatp-toutiao.com,ByteDance
 HOST-SUFFIX,pipix.com,ByteDance
+HOST-SUFFIX,pstatp.com,ByteDance
 HOST-SUFFIX,qmoji.mobi,ByteDance
 HOST-SUFFIX,qmoji.net,ByteDance
 HOST-SUFFIX,qwconnect.top,ByteDance
 HOST-SUFFIX,qznovelpic.com,ByteDance
 HOST-SUFFIX,qznovelstatic.com,ByteDance
 HOST-SUFFIX,qznovelvod.com,ByteDance
+HOST-SUFFIX,retouchpics.com,ByteDance
 HOST-SUFFIX,ribaoapi.com,ByteDance
 HOST-SUFFIX,ribaocdn.com,ByteDance
 HOST-SUFFIX,samasty.com,ByteDance
@@ -258,12 +298,20 @@ HOST-SUFFIX,smartisan.cn,ByteDance
 HOST-SUFFIX,smartisan.com,ByteDance
 HOST-SUFFIX,smartisanos.cn,ByteDance
 HOST-SUFFIX,smartisanos.com,ByteDance
+HOST-SUFFIX,supercachenet.com,ByteDance
+HOST-SUFFIX,supercachenode.com,ByteDance
 HOST-SUFFIX,tekkenthree.com,ByteDance
 HOST-SUFFIX,temaiapi.com,ByteDance
 HOST-SUFFIX,tetrisone.com,ByteDance
+HOST-SUFFIX,tiktok.com,ByteDance
+HOST-SUFFIX,tiktokcdn-us.com,ByteDance
+HOST-SUFFIX,tiktokcdn.com,ByteDance
+HOST-SUFFIX,tiktokv.com,ByteDance
+HOST-SUFFIX,tiktokv.us,ByteDance
 HOST-SUFFIX,tiquality.cn,ByteDance
 HOST-SUFFIX,tiquality.com.cn,ByteDance
 HOST-SUFFIX,toscdn.com,ByteDance
+HOST-SUFFIX,toutiao.com,ByteDance
 HOST-SUFFIX,toutiao11.com,ByteDance
 HOST-SUFFIX,toutiao12.com,ByteDance
 HOST-SUFFIX,toutiao13.com,ByteDance
@@ -307,14 +355,21 @@ HOST-SUFFIX,ugh5.cn,ByteDance
 HOST-SUFFIX,ugsdk.cn,ByteDance
 HOST-SUFFIX,ugurl.cc,ByteDance
 HOST-SUFFIX,ugurl.cn,ByteDance
+HOST-SUFFIX,ulikeapi.com,ByteDance
 HOST-SUFFIX,ulikecam.cn,ByteDance
 HOST-SUFFIX,ulikecam.com,ByteDance
 HOST-SUFFIX,ulikecam.mobi,ByteDance
 HOST-SUFFIX,ulikecam.net,ByteDance
+HOST-SUFFIX,ulikepic.com,ByteDance
+HOST-SUFFIX,ulikestatic.com,ByteDance
+HOST-SUFFIX,ultracachenode.com,ByteDance
 HOST-SUFFIX,varchserverqa.com,ByteDance
 HOST-SUFFIX,vireala.com,ByteDance
 HOST-SUFFIX,vireala.net,ByteDance
 HOST-SUFFIX,visactor.com,ByteDance
+HOST-SUFFIX,vlabimg.com,ByteDance
+HOST-SUFFIX,vlabstatic.com,ByteDance
+HOST-SUFFIX,vlabvod.com,ByteDance
 HOST-SUFFIX,volccdn.com,ByteDance
 HOST-SUFFIX,volcdem.com,ByteDance
 HOST-SUFFIX,volceapplog.com,ByteDance
@@ -333,10 +388,12 @@ HOST-SUFFIX,xiguashipin.cn,ByteDance
 HOST-SUFFIX,xiguashipin.net,ByteDance
 HOST-SUFFIX,xiguavideo.cn,ByteDance
 HOST-SUFFIX,xiguavideo.net,ByteDance
+HOST-SUFFIX,xingtupics.com,ByteDance
 HOST-SUFFIX,xitu.io,ByteDance
 HOST-SUFFIX,yhgfb-cn-static.com,ByteDance
 HOST-SUFFIX,youdianyisi.com,ByteDance
 HOST-SUFFIX,yueantech.com.cn,ByteDance
+HOST-SUFFIX,zijieapi.com,ByteDance
 HOST-SUFFIX,zijiecdn.cn,ByteDance
 HOST-SUFFIX,zijiecdn.com,ByteDance
 HOST-SUFFIX,zijiecdn.net,ByteDance
@@ -359,22 +416,4 @@ HOST-SUFFIX,zjgslb.com,ByteDance
 HOST-SUFFIX,zjurl.cn,ByteDance
 HOST-SUFFIX,zlinkurl.cn,ByteDance
 HOST-SUFFIX,zlinkurl.com,ByteDance
-HOST-SUFFIX,amemv.com,ByteDance
-HOST-SUFFIX,bytegecko.com,ByteDance
-HOST-SUFFIX,bytegoofy.com,ByteDance
-HOST-SUFFIX,bytehwm.com,ByteDance
-HOST-SUFFIX,byteimg.com,ByteDance
-HOST-SUFFIX,bytescm.com,ByteDance
-HOST-SUFFIX,douyincdn.com,ByteDance
-HOST-SUFFIX,douyinpic.com,ByteDance
-HOST-SUFFIX,douyinstatic.com,ByteDance
-HOST-SUFFIX,douyinvod.com,ByteDance
-HOST-SUFFIX,ibytedapm.com,ByteDance
-HOST-SUFFIX,idouyinvod.com,ByteDance
-HOST-SUFFIX,ixigua.com,ByteDance
-HOST-SUFFIX,ixiguavideo.com,ByteDance
-HOST-SUFFIX,pstatp.com,ByteDance
-HOST-SUFFIX,toutiao.com,ByteDance
-HOST-SUFFIX,zijieapi.com,ByteDance
-USER-AGENT,TikTok*,ByteDance
 IP-CIDR,114.246.10.65/32,ByteDance
