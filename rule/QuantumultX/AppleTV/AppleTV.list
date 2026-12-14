@@ -1,11 +1,10 @@
 # NAME: AppleTV
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:15:11
+# AUTHOR: blackmatrix7 (auto-synced)
+# REPO: https://github.com/hangyu170/rule_script
+# UPDATED: 2026-12-14 10:53:24
 # HOST: 6
 # HOST-SUFFIX: 1
-# USER-AGENT: 2
-# TOTAL: 9
+# TOTAL: 8
 HOST,hls-amt.itunes.apple.com,AppleTV
 HOST,hls.itunes.apple.com,AppleTV
 HOST,np-edge.itunes.apple.com,AppleTV
@@ -13,5 +12,3 @@ HOST,play-edge.itunes.apple.com,AppleTV
 HOST,tv.applemusic.com,AppleTV
 HOST,uts-api.itunes.apple.com,AppleTV
 HOST-SUFFIX,tv.apple.com,AppleTV
-USER-AGENT,AppleTV*,AppleTV
-USER-AGENT,com.apple.tv*,AppleTV

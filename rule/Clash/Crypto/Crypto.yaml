@@ -1,12 +1,12 @@
 # NAME: Crypto
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:20:01
+# AUTHOR: blackmatrix7 (auto-synced)
+# REPO: https://github.com/hangyu170/rule_script
+# UPDATED: 2026-12-14 10:53:24
 # DOMAIN: 1
 # DOMAIN-KEYWORD: 4
-# DOMAIN-SUFFIX: 196
+# DOMAIN-SUFFIX: 197
 # PROCESS-NAME: 3
-# TOTAL: 204
+# TOTAL: 205
 payload:
   - DOMAIN,token-api.metaswap.codefi.network
   - DOMAIN-SUFFIX,1inch.io
@@ -134,6 +134,7 @@ payload:
   - DOMAIN-SUFFIX,hecochain.com
   - DOMAIN-SUFFIX,hecoview.com
   - DOMAIN-SUFFIX,icodrops.com
+  - DOMAIN-SUFFIX,infura.io
   - DOMAIN-SUFFIX,intotheblock.com
   - DOMAIN-SUFFIX,ipfs.io
   - DOMAIN-SUFFIX,jaxx.io

@@ -1,11 +1,11 @@
 # NAME: Download
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:01
+# AUTHOR: blackmatrix7 (auto-synced)
+# REPO: https://github.com/hangyu170/rule_script
+# UPDATED: 2026-12-14 10:53:24
 # DOMAIN-KEYWORD: 5
 # DOMAIN-SUFFIX: 1
-# PROCESS-NAME: 28
-# TOTAL: 34
+# PROCESS-NAME: 30
+# TOTAL: 36
 DOMAIN-SUFFIX,qbittorrent.org
 DOMAIN-KEYWORD,aria2
 DOMAIN-KEYWORD,thunder
@@ -26,6 +26,8 @@ PROCESS-NAME,Thunder.exe
 PROCESS-NAME,Transmission
 PROCESS-NAME,Transmission.exe
 PROCESS-NAME,WebTorrent
+PROCESS-NAME,WebTorrent Helper
+PROCESS-NAME,WebTorrent Helper.exe
 PROCESS-NAME,WebTorrent.exe
 PROCESS-NAME,WebTorrentHelper
 PROCESS-NAME,WebTorrentHelper.exe

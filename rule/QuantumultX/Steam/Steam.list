@@ -1,23 +1,11 @@
 # NAME: Steam
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-10-24 04:55:18
-# HOST: 8
+# AUTHOR: blackmatrix7 (auto-synced)
+# REPO: https://github.com/hangyu170/rule_script
+# UPDATED: 2026-12-14 10:53:24
 # HOST-KEYWORD: 3
-# HOST-SUFFIX: 54
+# HOST-SUFFIX: 48
 # IP-CIDR: 12
-# TOTAL: 77
-HOST,steambroadcast.akamaized.net,Steam
-HOST,steamcdn-a.akamaihd.net,Steam
-HOST,steamcommunity-a.akamaihd.net,Steam
-HOST,steammobile.akamaized.net,Steam
-HOST,steampipe.akamaized.net,Steam
-HOST,steamstore-a.akamaihd.net,Steam
-HOST,steamusercontent-a.akamaihd.net,Steam
-HOST,steamuserimages-a.akamaihd.net,Steam
-HOST-SUFFIX,cdn-ali.content.steamchina.com,Steam
-HOST-SUFFIX,cdn-qc.content.steamchina.com,Steam
-HOST-SUFFIX,cdn-ws.content.steamchina.com,Steam
+# TOTAL: 63
 HOST-SUFFIX,csgo.wmsj.cn,Steam
 HOST-SUFFIX,dl.steam.clngaa.com,Steam
 HOST-SUFFIX,dl.steam.ksyna.com,Steam
@@ -43,7 +31,6 @@ HOST-SUFFIX,steam.eca.qtlglb.com,Steam
 HOST-SUFFIX,steam.naeu.qtlglb.com,Steam
 HOST-SUFFIX,steam.ru.qtlglb.com,Steam
 HOST-SUFFIX,steam.tv,Steam
-HOST-SUFFIX,steambroadcast.akamaized.net,Steam
 HOST-SUFFIX,steamcdn-a.akamaihd.net,Steam
 HOST-SUFFIX,steamcommunity-a.akamaihd.net,Steam
 HOST-SUFFIX,steamcommunity.com,Steam
@@ -60,10 +47,8 @@ HOST-SUFFIX,steampowered.com.8686c.com,Steam
 HOST-SUFFIX,steamstat.us,Steam
 HOST-SUFFIX,steamstatic.com,Steam
 HOST-SUFFIX,steamstatic.com.8686c.com,Steam
-HOST-SUFFIX,steamstore-a.akamaihd.net,Steam
 HOST-SUFFIX,steamunlocked.net,Steam
 HOST-SUFFIX,steamusercontent-a.akamaihd.net,Steam
-HOST-SUFFIX,steamuserimages-a.akamaihd.net,Steam
 HOST-SUFFIX,steamvideo-a.akamaihd.net,Steam
 HOST-SUFFIX,underlords.com,Steam
 HOST-SUFFIX,valve.net,Steam
@@ -72,6 +57,7 @@ HOST-SUFFIX,wmsjsteam.com,Steam
 HOST-KEYWORD,steambroadcast,Steam
 HOST-KEYWORD,steamstore,Steam
 HOST-KEYWORD,steamuserimages,Steam
+IP-CIDR,45.121.184.0/24,Steam
 IP-CIDR,103.10.124.0/23,Steam
 IP-CIDR,103.28.54.0/24,Steam
 IP-CIDR,146.66.152.0/24,Steam
@@ -83,4 +69,3 @@ IP-CIDR,192.69.96.0/22,Steam
 IP-CIDR,205.196.6.0/24,Steam
 IP-CIDR,208.64.200.0/22,Steam
 IP-CIDR,208.78.164.0/22,Steam
-IP-CIDR,45.121.184.0/24,Steam

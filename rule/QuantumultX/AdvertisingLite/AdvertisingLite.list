@@ -1,13 +1,13 @@
 # NAME: AdvertisingLite
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-12-08 02:03:37
-# HOST: 23753
+# AUTHOR: blackmatrix7 (auto-synced)
+# REPO: https://github.com/hangyu170/rule_script
+# UPDATED: 2026-12-14 10:53:24
+# HOST: 23473
 # HOST-KEYWORD: 187
-# HOST-SUFFIX: 13939
-# IP-CIDR: 186
+# HOST-SUFFIX: 13958
+# IP-CIDR: 158
 # IP6-CIDR: 1
-# TOTAL: 38066
+# TOTAL: 37779
 HOST,00-gov.cn,AdvertisingLite
 HOST,0024aadd.com,AdvertisingLite
 HOST,0026645142c89aeb1.com,AdvertisingLite
@@ -20,7 +20,6 @@ HOST,011211.cn,AdvertisingLite
 HOST,012.tw,AdvertisingLite
 HOST,0123kjz.com,AdvertisingLite
 HOST,012469af389a1d1246d.com,AdvertisingLite
-HOST,0127.adsame.com,AdvertisingLite
 HOST,013572.cn,AdvertisingLite
 HOST,017e689c749.com,AdvertisingLite
 HOST,020wujin.cn,AdvertisingLite
@@ -110,7 +109,6 @@ HOST,111ol.111ol.com,AdvertisingLite
 HOST,111ol.com,AdvertisingLite
 HOST,114lm.com,AdvertisingLite
 HOST,114park.com,AdvertisingLite
-HOST,114study.adsame.com,AdvertisingLite
 HOST,114yeah.com,AdvertisingLite
 HOST,11599jgj.com,AdvertisingLite
 HOST,116b.com,AdvertisingLite
@@ -303,7 +301,6 @@ HOST,2p9fyvx.com,AdvertisingLite
 HOST,2parale.ro,AdvertisingLite
 HOST,2performant.com,AdvertisingLite
 HOST,2ptxxjjzpy.com,AdvertisingLite
-HOST,2smt6mfgo.de,AdvertisingLite
 HOST,2ssltome.ga,AdvertisingLite
 HOST,2xbpub.com,AdvertisingLite
 HOST,2ydl.axbxgg.com,AdvertisingLite
@@ -390,7 +387,6 @@ HOST,3f32172d509aeb0.com,AdvertisingLite
 HOST,3f6f.cc,AdvertisingLite
 HOST,3file.info,AdvertisingLite
 HOST,3fp43qvh.trade,AdvertisingLite
-HOST,3gl.net,AdvertisingLite
 HOST,3gporn.biz,AdvertisingLite
 HOST,3hgui.com,AdvertisingLite
 HOST,3jia5.com,AdvertisingLite
@@ -1002,7 +998,6 @@ HOST,abakys.ru,AdvertisingLite
 HOST,abb963a46029eb.com,AdvertisingLite
 HOST,abbeyblog.me,AdvertisingLite
 HOST,abbp1.pw,AdvertisingLite
-HOST,abbp1.space,AdvertisingLite
 HOST,abc.hearst.co.uk,AdvertisingLite
 HOST,abc.pema.cl,AdvertisingLite
 HOST,abc.zuiairead.com,AdvertisingLite
@@ -1032,6 +1027,7 @@ HOST,absorbingband.com,AdvertisingLite
 HOST,absorbingcorn.com,AdvertisingLite
 HOST,absorbingprison.com,AdvertisingLite
 HOST,abstractedamount.com,AdvertisingLite
+HOST,absurdapple.com,AdvertisingLite
 HOST,absurdity.flarelight.com,AdvertisingLite
 HOST,abtao.wang,AdvertisingLite
 HOST,abtrcking.com,AdvertisingLite
@@ -1109,6 +1105,8 @@ HOST,activetracker.activehotels.com,AdvertisingLite
 HOST,activity-ag.awemeughun.com,AdvertisingLite
 HOST,activity.browser.intl.miui.com,AdvertisingLite
 HOST,activity.clotfun.xyz,AdvertisingLite
+HOST,activity.tuiapple.com,AdvertisingLite
+HOST,activity.windows.com,AdvertisingLite
 HOST,actnx.com,AdvertisingLite
 HOST,actpx.com,AdvertisingLite
 HOST,actuallysheep.com,AdvertisingLite
@@ -1145,7 +1143,6 @@ HOST,ad.10010.com,AdvertisingLite
 HOST,ad.1ting.com,AdvertisingLite
 HOST,ad.21cn.com,AdvertisingLite
 HOST,ad.9tv.co.il,AdvertisingLite
-HOST,ad.aloodo.com,AdvertisingLite
 HOST,ad.aquamediadirect.com,AdvertisingLite
 HOST,ad.bitbay.net,AdvertisingLite
 HOST,ad.chelaile.net.cn,AdvertisingLite
@@ -1345,6 +1342,7 @@ HOST,adfootprints.com,AdvertisingLite
 HOST,adforgames.com,AdvertisingLite
 HOST,adforgeinc.com,AdvertisingLite
 HOST,adfox.ru,AdvertisingLite
+HOST,adfox.yandex.ru,AdvertisingLite
 HOST,adframesrc.com,AdvertisingLite
 HOST,adfreetv.ch,AdvertisingLite
 HOST,adfrika.com,AdvertisingLite
@@ -1440,7 +1438,6 @@ HOST,adlatch.com,AdvertisingLite
 HOST,adlaunch.qingting.fm,AdvertisingLite
 HOST,adlayer.net,AdvertisingLite
 HOST,adlegend.com,AdvertisingLite
-HOST,adless.io,AdvertisingLite
 HOST,adligature.com,AdvertisingLite
 HOST,adlightning.com,AdvertisingLite
 HOST,adlink.net,AdvertisingLite
@@ -1485,7 +1482,6 @@ HOST,admez.com,AdvertisingLite
 HOST,admicro1.vcmedia.vn,AdvertisingLite
 HOST,admile.ru,AdvertisingLite
 HOST,admin.vserv.mobi,AdvertisingLite
-HOST,adminer.com,AdvertisingLite
 HOST,admiral.mgr.consensu.org,AdvertisingLite
 HOST,admission.net,AdvertisingLite
 HOST,admitad.com,AdvertisingLite
@@ -1569,7 +1565,6 @@ HOST,adpick.co.kr,AdvertisingLite
 HOST,adpies.com,AdvertisingLite
 HOST,adpinion.com,AdvertisingLite
 HOST,adpionier.de,AdvertisingLite
-HOST,adplace.adsame.com,AdvertisingLite
 HOST,adplans.info,AdvertisingLite
 HOST,adplex.media,AdvertisingLite
 HOST,adplugg.com,AdvertisingLite
@@ -1689,7 +1684,6 @@ HOST,adsafety.net,AdvertisingLite
 HOST,adsagony.com,AdvertisingLite
 HOST,adsalvo.com,AdvertisingLite
 HOST,adsame1.cnr.cn,AdvertisingLite
-HOST,adsamer.adsame.com,AdvertisingLite
 HOST,adsapi.snapchat.com,AdvertisingLite
 HOST,adsblockkpush.com,AdvertisingLite
 HOST,adsbookie.com,AdvertisingLite
@@ -1700,11 +1694,11 @@ HOST,adscale.de,AdvertisingLite
 HOST,adscampaign.net,AdvertisingLite
 HOST,adscendmedia.com,AdvertisingLite
 HOST,adschoom.com,AdvertisingLite
-HOST,adscore.com,AdvertisingLite
 HOST,adscpm.net,AdvertisingLite
 HOST,adscreendirect.com,AdvertisingLite
 HOST,adsdk.com,AdvertisingLite
 HOST,adsdk.vivo.com.cn,AdvertisingLite
+HOST,adsdk.yandex.ru,AdvertisingLite
 HOST,adsdot.ph,AdvertisingLite
 HOST,adsehera.ximalaya.com,AdvertisingLite
 HOST,adsensecamp.com,AdvertisingLite
@@ -1783,14 +1777,12 @@ HOST,adspeed.com,AdvertisingLite
 HOST,adspirit.de,AdvertisingLite
 HOST,adsplex.com,AdvertisingLite
 HOST,adspruce.com,AdvertisingLite
-HOST,adspsp.com,AdvertisingLite
 HOST,adspyglass.com,AdvertisingLite
 HOST,adspynet.com,AdvertisingLite
 HOST,adsrevenue.net,AdvertisingLite
 HOST,adsring.com,AdvertisingLite
 HOST,adsrv.bangbros.com,AdvertisingLite
 HOST,adsrv.us,AdvertisingLite
-HOST,adsrv1.tapad.com,AdvertisingLite
 HOST,adsrv4k.com,AdvertisingLite
 HOST,adsrvx.com,AdvertisingLite
 HOST,adssend.net,AdvertisingLite
@@ -1799,7 +1791,6 @@ HOST,adstarget.net,AdvertisingLite
 HOST,adstargeting.com,AdvertisingLite
 HOST,adstat.4u.pl,AdvertisingLite
 HOST,adstatic.com,AdvertisingLite
-HOST,adstats.tencentmusic.com,AdvertisingLite
 HOST,adsterra.com,AdvertisingLite
 HOST,adstock.pro,AdvertisingLite
 HOST,adstore-index-1252524079.file.myqcloud.com,AdvertisingLite
@@ -2134,8 +2125,6 @@ HOST,affiliates.eblastengine.com,AdvertisingLite
 HOST,affiliates.galapartners.co.uk,AdvertisingLite
 HOST,affiliates.homestead.com,AdvertisingLite
 HOST,affiliates.lynda.com,AdvertisingLite
-HOST,affiliates.minglematch.com,AdvertisingLite
-HOST,affiliates.purevpn.com,AdvertisingLite
 HOST,affiliatesensor.com,AdvertisingLite
 HOST,affiliatewindow.com,AdvertisingLite
 HOST,affiliation-france.com,AdvertisingLite
@@ -2298,11 +2287,11 @@ HOST,aiokvzsq.com,AdvertisingLite
 HOST,aipbannerx.com,AdvertisingLite
 HOST,aipmedia.com,AdvertisingLite
 HOST,aipu.mobi,AdvertisingLite
+HOST,air.1688.com,AdvertisingLite
 HOST,air2s.com,AdvertisingLite
 HOST,air360tracker.net,AdvertisingLite
 HOST,airdauks.net,AdvertisingLite
 HOST,airoogen.net,AdvertisingLite
-HOST,airpr.com,AdvertisingLite
 HOST,airserve.net,AdvertisingLite
 HOST,aivento.cn,AdvertisingLite
 HOST,aiwenyisheng.mobi,AdvertisingLite
@@ -2336,7 +2325,6 @@ HOST,akcdinzvcenhjh.com,AdvertisingLite
 HOST,akhlkkdrxwav.com,AdvertisingLite
 HOST,akirkpatrick.com,AdvertisingLite
 HOST,aklamator.com,AdvertisingLite
-HOST,aksb-a.akamaihd.net,AdvertisingLite
 HOST,akstat.com,AdvertisingLite
 HOST,akstat.io,AdvertisingLite
 HOST,aktion.esprit-club.com,AdvertisingLite
@@ -2344,7 +2332,6 @@ HOST,akuettddwkwtdx.com,AdvertisingLite
 HOST,akwajlcoap.com,AdvertisingLite
 HOST,akyscwwwttk.com,AdvertisingLite
 HOST,akzgmbembk.com,AdvertisingLite
-HOST,al.autohome.com.cn,AdvertisingLite
 HOST,alahnavideos.pro,AdvertisingLite
 HOST,alapsblu.com,AdvertisingLite
 HOST,albacross.com,AdvertisingLite
@@ -2501,7 +2488,6 @@ HOST,analxxxclipsyjh.dnset.com,AdvertisingLite
 HOST,analy.tuniu.cn,AdvertisingLite
 HOST,analysis.120ask.com,AdvertisingLite
 HOST,analysis.chinaiiss.com,AdvertisingLite
-HOST,analysis.fi,AdvertisingLite
 HOST,analysistools.net,AdvertisingLite
 HOST,analytic.rocks,AdvertisingLite
 HOST,analytic.xingcloud.com,AdvertisingLite
@@ -2524,9 +2510,7 @@ HOST,analytics.msnbc.msn.com,AdvertisingLite
 HOST,analytics.oneplus.cn,AdvertisingLite
 HOST,analytics.ooyala.com,AdvertisingLite
 HOST,analytics.praetor.im,AdvertisingLite
-HOST,analytics.slashdotmedia.com,AdvertisingLite
 HOST,analytics.snidigital.com,AdvertisingLite
-HOST,analytics.talkingdata.net,AdvertisingLite
 HOST,analytics.techweb.com.cn,AdvertisingLite
 HOST,analytics.tv189.cn,AdvertisingLite
 HOST,analytics.woozooo.com,AdvertisingLite
@@ -2548,7 +2532,6 @@ HOST,andarcair.club,AdvertisingLite
 HOST,andase.com,AdvertisingLite
 HOST,andbeyond.media,AdvertisingLite
 HOST,andersenit.dk,AdvertisingLite
-HOST,andlache.com,AdvertisingLite
 HOST,andohs.net,AdvertisingLite
 HOST,andomedia.com,AdvertisingLite
 HOST,andomediagroup.com,AdvertisingLite
@@ -2590,6 +2573,7 @@ HOST,antoball.com,AdvertisingLite
 HOST,antotu.info,AdvertisingLite
 HOST,antvoice.com,AdvertisingLite
 HOST,anvtnqpbkjyk.com,AdvertisingLite
+HOST,anxiousapples.com,AdvertisingLite
 HOST,anyaspasp.club,AdvertisingLite
 HOST,anybest.host,AdvertisingLite
 HOST,anybest.pw,AdvertisingLite
@@ -2645,7 +2629,7 @@ HOST,api-luckycoinsdk.doglobal.net,AdvertisingLite
 HOST,api-secure.solvemedia.com,AdvertisingLite
 HOST,api-u-ssl.xunlei.com,AdvertisingLite
 HOST,api.140proof.com,AdvertisingLite
-HOST,api.186078.com,AdvertisingLite
+HOST,api.22lianmeng.com,AdvertisingLite
 HOST,api.aalbbh84.info,AdvertisingLite
 HOST,api.ad.xv555.com,AdvertisingLite
 HOST,api.ad.yipinread.com,AdvertisingLite
@@ -2679,7 +2663,6 @@ HOST,api.qvpublish.com,AdvertisingLite
 HOST,api.sdk.fmobi.cn,AdvertisingLite
 HOST,api.so,AdvertisingLite
 HOST,api.ssp.zxrtb.com,AdvertisingLite
-HOST,api.stack-sonar.com,AdvertisingLite
 HOST,api.starsmp.com,AdvertisingLite
 HOST,api.tinyhoneybee.com,AdvertisingLite
 HOST,api.touchxd.com,AdvertisingLite
@@ -2700,12 +2683,8 @@ HOST,apm-engine.meteor.com,AdvertisingLite
 HOST,apm.gotokeep.com,AdvertisingLite
 HOST,apmebf.com,AdvertisingLite
 HOST,apollofind.com,AdvertisingLite
-HOST,app-ab37.marketo.com,AdvertisingLite
 HOST,app-analytics-cn.huami.com,AdvertisingLite
 HOST,app-analytics.huami.com,AdvertisingLite
-HOST,app-lon07.marketo.com,AdvertisingLite
-HOST,app-sj15.marketo.com,AdvertisingLite
-HOST,app-sj30.marketo.com,AdvertisingLite
 HOST,app.e2ma.net,AdvertisingLite
 HOST,app.livemarketshoppers.com,AdvertisingLite
 HOST,app.pho8.com,AdvertisingLite
@@ -2714,8 +2693,11 @@ HOST,apparede.com,AdvertisingLite
 HOST,apparest.com,AdvertisingLite
 HOST,appboy.eu,AdvertisingLite
 HOST,appboycdn.com,AdvertisingLite
+HOST,appcloud2.in.zhihu.com,AdvertisingLite
+HOST,appcloud2.zhihu.com,AdvertisingLite
 HOST,appconsent.io,AdvertisingLite
 HOST,appendad.com,AdvertisingLite
+HOST,applebarq.com,AdvertisingLite
 HOST,applog-perf.uc.cn,AdvertisingLite
 HOST,applog.zijieapi.com,AdvertisingLite
 HOST,appn.center,AdvertisingLite
@@ -2779,7 +2761,6 @@ HOST,arfeservation.info,AdvertisingLite
 HOST,arfmdqwyztn.com,AdvertisingLite
 HOST,arfttojxv.com,AdvertisingLite
 HOST,argggultrji.com,AdvertisingLite
-HOST,ariane.abtasty.com,AdvertisingLite
 HOST,arianelab.com,AdvertisingLite
 HOST,aribcosw.com,AdvertisingLite
 HOST,arizona-miner.tk,AdvertisingLite
@@ -2812,7 +2793,6 @@ HOST,as.adfonic.net,AdvertisingLite
 HOST,as.cfcdist.loan,AdvertisingLite
 HOST,as.g4.ifeng.com,AdvertisingLite
 HOST,as.g5s.ifeng.com,AdvertisingLite
-HOST,as.jdkic.com,AdvertisingLite
 HOST,as07d698u9.com,AdvertisingLite
 HOST,as1.wenku.baidu.com,AdvertisingLite
 HOST,as5000.com,AdvertisingLite
@@ -2842,7 +2822,6 @@ HOST,asklots.com,AdvertisingLite
 HOST,aso1.net,AdvertisingLite
 HOST,asooda.com,AdvertisingLite
 HOST,asotrack1.fluentmobile.com,AdvertisingLite
-HOST,asp.adsame.com,AdvertisingLite
 HOST,aspampbrr.online,AdvertisingLite
 HOST,aspanyarc.club,AdvertisingLite
 HOST,asparmany.site,AdvertisingLite
@@ -2857,7 +2836,6 @@ HOST,asset.pagefair.net,AdvertisingLite
 HOST,assetize.com,AdvertisingLite
 HOST,assets.ckjr001.com,AdvertisingLite
 HOST,assets.cntdy.mobi,AdvertisingLite
-HOST,assets.growingio.com,AdvertisingLite
 HOST,assets.simplifydigital.co.uk,AdvertisingLite
 HOST,assetscdn.stream,AdvertisingLite
 HOST,assoc-amazon.ca,AdvertisingLite
@@ -2877,7 +2855,6 @@ HOST,asterpix.com,AdvertisingLite
 HOST,astoapsu.com,AdvertisingLite
 HOST,astpvgpwbewx.com,AdvertisingLite
 HOST,astro-way.com,AdvertisingLite
-HOST,aswpsdkus.com,AdvertisingLite
 HOST,aszyzwbjs.com,AdvertisingLite
 HOST,at-img1.tdimg.com,AdvertisingLite
 HOST,at-img2.tdimg.com,AdvertisingLite
@@ -2893,6 +2870,7 @@ HOST,atemda.com,AdvertisingLite
 HOST,atgsvcs.com,AdvertisingLite
 HOST,athenainstitute.biz,AdvertisingLite
 HOST,athingcatedrestori.info,AdvertisingLite
+HOST,atianqi.com,AdvertisingLite
 HOST,ationmultinal.info,AdvertisingLite
 HOST,atlcourier.com,AdvertisingLite
 HOST,atmalinks.com,AdvertisingLite
@@ -2964,9 +2942,9 @@ HOST,auto-im.com,AdvertisingLite
 HOST,auto-ping.com,AdvertisingLite
 HOST,autoaffiliatenetwork.com,AdvertisingLite
 HOST,autoaudience.com,AdvertisingLite
-HOST,autobild.adsame.com,AdvertisingLite
 HOST,autoid.com,AdvertisingLite
 HOST,autoline-top.com,AdvertisingLite
+HOST,autolinkmaker.itunes.apple.com,AdvertisingLite
 HOST,autologica.ga,AdvertisingLite
 HOST,automatad.com,AdvertisingLite
 HOST,automatedtraffic.com,AdvertisingLite
@@ -2999,6 +2977,7 @@ HOST,avstat.it,AdvertisingLite
 HOST,avyrpwvm.com,AdvertisingLite
 HOST,awakebottlestudy.com,AdvertisingLite
 HOST,awaps.net,AdvertisingLite
+HOST,awaps.yandex.ru,AdvertisingLite
 HOST,awasete.com,AdvertisingLite
 HOST,awcpmsaiv.com,AdvertisingLite
 HOST,awdigit.info,AdvertisingLite
@@ -3148,7 +3127,6 @@ HOST,baa2e174884c9c0460e.com,AdvertisingLite
 HOST,baaeobgdaxdvsa.com,AdvertisingLite
 HOST,babator.com,AdvertisingLite
 HOST,babbnrs.com,AdvertisingLite
-HOST,bablace.com,AdvertisingLite
 HOST,babos.scrapping.cc,AdvertisingLite
 HOST,babsedrinhi.info,AdvertisingLite
 HOST,babsitlehaphow.com,AdvertisingLite
@@ -3251,6 +3229,7 @@ HOST,banners.bigmobileads.com,AdvertisingLite
 HOST,banners.blacksexmatch.com,AdvertisingLite
 HOST,banners.fastcupid.com,AdvertisingLite
 HOST,banners.fuckbookhookups.com,AdvertisingLite
+HOST,banners.itunes.apple.com,AdvertisingLite
 HOST,banners.ixitools.com,AdvertisingLite
 HOST,banners.mellowads.com,AdvertisingLite
 HOST,banners.nostringsattached.com,AdvertisingLite
@@ -3382,7 +3361,6 @@ HOST,bdyhvguiq.com,AdvertisingLite
 HOST,be-funk.com,AdvertisingLite
 HOST,be-notified.com,AdvertisingLite
 HOST,beabsolom.com,AdvertisingLite
-HOST,beacon.affil.walmart.com,AdvertisingLite
 HOST,beacon.kmi-us.com,AdvertisingLite
 HOST,beacon2.indieclicktv.com,AdvertisingLite
 HOST,beaconads.com,AdvertisingLite
@@ -3399,7 +3377,6 @@ HOST,beaverads.com,AdvertisingLite
 HOST,beavertron.com,AdvertisingLite
 HOST,bebi.com,AdvertisingLite
 HOST,bebj.com,AdvertisingLite
-HOST,becanium.com,AdvertisingLite
 HOST,become.successfultogether.co.uk,AdvertisingLite
 HOST,becomedebtfree.com.au,AdvertisingLite
 HOST,becoquin.com,AdvertisingLite
@@ -3505,13 +3482,11 @@ HOST,betoga.com,AdvertisingLite
 HOST,betpartners.it,AdvertisingLite
 HOST,betrad.com,AdvertisingLite
 HOST,bettermetrics.co,AdvertisingLite
-HOST,betterzipcn.com,AdvertisingLite
 HOST,betting.betfair.com,AdvertisingLite
 HOST,bettingpartners.com,AdvertisingLite
 HOST,betweendigital.com,AdvertisingLite
 HOST,beucsyzvwdzqu.com,AdvertisingLite
 HOST,beusable.net,AdvertisingLite
-HOST,bewaslac.com,AdvertisingLite
 HOST,bewtqjkrfo.com,AdvertisingLite
 HOST,bexbpzultczaa.com,AdvertisingLite
 HOST,bexrnrxbgh.com,AdvertisingLite
@@ -3526,7 +3501,6 @@ HOST,bfeofwzszuis.com,AdvertisingLite
 HOST,bfezsiok.com,AdvertisingLite
 HOST,bfjwdxeakfifak.com,AdvertisingLite
 HOST,bfkpzjqpawfu.com,AdvertisingLite
-HOST,bfmio.com,AdvertisingLite
 HOST,bfoleyinteractive.com,AdvertisingLite
 HOST,bfrhqyaxtxbq.com,AdvertisingLite
 HOST,bftmphbwpwnnt.com,AdvertisingLite
@@ -3557,7 +3531,6 @@ HOST,bhrebiicmcj.com,AdvertisingLite
 HOST,bhwpdezzduthrp.com,AdvertisingLite
 HOST,biavgmpz.com,AdvertisingLite
 HOST,bibblio.org,AdvertisingLite
-HOST,biberukalap.com,AdvertisingLite
 HOST,bibi100.com,AdvertisingLite
 HOST,bicarepterone.net,AdvertisingLite
 HOST,bid.run,AdvertisingLite
@@ -3568,7 +3541,6 @@ HOST,bidfppkjo.com,AdvertisingLite
 HOST,bidgear.com,AdvertisingLite
 HOST,bidhead.net,AdvertisingLite
 HOST,bidr.io,AdvertisingLite
-HOST,bidswitch.net,AdvertisingLite
 HOST,bidsxchange.com,AdvertisingLite
 HOST,bidsystem.com,AdvertisingLite
 HOST,bidverdrd.com,AdvertisingLite
@@ -3626,9 +3598,6 @@ HOST,biskerando.com,AdvertisingLite
 HOST,bit-bork-boodle.com,AdvertisingLite
 HOST,bitads.net,AdvertisingLite
 HOST,bitadv.co,AdvertisingLite
-HOST,bitauto.irs01.com,AdvertisingLite
-HOST,bitclub.network,AdvertisingLite
-HOST,bitclubnetwork.com,AdvertisingLite
 HOST,bitcoadz.io,AdvertisingLite
 HOST,bitcoin-pay.eu,AdvertisingLite
 HOST,bitcoinadvertisers.com,AdvertisingLite
@@ -3683,7 +3652,6 @@ HOST,bkfilgmhnnbq.com,AdvertisingLite
 HOST,bkhzwuddpxjmyu.com,AdvertisingLite
 HOST,bkjrxvxa.com,AdvertisingLite
 HOST,bkovnfkkfo.com,AdvertisingLite
-HOST,bkrtx.com,AdvertisingLite
 HOST,bksoup.v.qq.com,AdvertisingLite
 HOST,bkuubwuarrkxk.com,AdvertisingLite
 HOST,bkvtrack.com,AdvertisingLite
@@ -3691,7 +3659,6 @@ HOST,black6adv.com,AdvertisingLite
 HOST,blackfalcon5.net,AdvertisingLite
 HOST,blacknite.eu,AdvertisingLite
 HOST,blackpics.net,AdvertisingLite
-HOST,blacktri-a.akamaihd.net,AdvertisingLite
 HOST,blacktri.com,AdvertisingLite
 HOST,blaghfpd.com,AdvertisingLite
 HOST,blaick.com,AdvertisingLite
@@ -3858,12 +3825,10 @@ HOST,botize.com,AdvertisingLite
 HOST,botman.ninja,AdvertisingLite
 HOST,botscanner.com,AdvertisingLite
 HOST,botsvisit.com,AdvertisingLite
-HOST,botuu.adsame.com,AdvertisingLite
 HOST,boudja.com,AdvertisingLite
 HOST,boudougu.com,AdvertisingLite
 HOST,bouermes.be,AdvertisingLite
 HOST,bounce.bar,AdvertisingLite
-HOST,bounceexchange.com,AdvertisingLite
 HOST,bouncepilot.com,AdvertisingLite
 HOST,bouncex.com,AdvertisingLite
 HOST,bovada.lv,AdvertisingLite
@@ -3937,7 +3902,6 @@ HOST,broomboxmain.com,AdvertisingLite
 HOST,brothersincash.com,AdvertisingLite
 HOST,browser-statistik.de,AdvertisingLite
 HOST,browser-update.org,AdvertisingLite
-HOST,browser-updater.yandex.net,AdvertisingLite
 HOST,browser.miui.com,AdvertisingLite
 HOST,browserkernel.baidu.com,AdvertisingLite
 HOST,browsermine.com,AdvertisingLite
@@ -3958,6 +3922,7 @@ HOST,bruceleadx4.com,AdvertisingLite
 HOST,bryvvdtek.com,AdvertisingLite
 HOST,bs.csshq.com.cn,AdvertisingLite
 HOST,bs.lamrd.cn,AdvertisingLite
+HOST,bs.yandex.ru,AdvertisingLite
 HOST,bs777.net,AdvertisingLite
 HOST,bscy05.cn,AdvertisingLite
 HOST,bsfnvvxjcisif.com,AdvertisingLite
@@ -4214,11 +4179,8 @@ HOST,cagelrib.net,AdvertisingLite
 HOST,cahvxjmcl.com,AdvertisingLite
 HOST,caiba9.xyz,AdvertisingLite
 HOST,caicaicai.121yy.com,AdvertisingLite
-HOST,caing.adsame.com,AdvertisingLite
 HOST,cais181.com,AdvertisingLite
 HOST,caithamo.net,AdvertisingLite
-HOST,caixin.adsame.com,AdvertisingLite
-HOST,caixinimg.adsame.com,AdvertisingLite
 HOST,calarm.info,AdvertisingLite
 HOST,calcch.com,AdvertisingLite
 HOST,calculatorstatement.com,AdvertisingLite
@@ -4262,7 +4224,6 @@ HOST,camsoda1.com,AdvertisingLite
 HOST,camzap.com,AdvertisingLite
 HOST,canalstat.com,AdvertisingLite
 HOST,canddi.com,AdvertisingLite
-HOST,candid.zone,AdvertisingLite
 HOST,cangshu.info,AdvertisingLite
 HOST,canlytics.com,AdvertisingLite
 HOST,cannabislyric.com,AdvertisingLite
@@ -4385,7 +4346,6 @@ HOST,cdn-server.top,AdvertisingLite
 HOST,cdn.810236.com,AdvertisingLite
 HOST,cdn.adblade.com,AdvertisingLite
 HOST,cdn.adc.eamobile.com,AdvertisingLite
-HOST,cdn.adless.io,AdvertisingLite
 HOST,cdn.assets.gorillanation.com,AdvertisingLite
 HOST,cdn.c-i.as,AdvertisingLite
 HOST,cdn.carbonads.com,AdvertisingLite
@@ -4401,8 +4361,6 @@ HOST,cdn.onesignal.com,AdvertisingLite
 HOST,cdn.optmd.com,AdvertisingLite
 HOST,cdn.rhombusads.com,AdvertisingLite
 HOST,cdn.runative-syndicate.com,AdvertisingLite
-HOST,cdn.segment.com,AdvertisingLite
-HOST,cdn.segment.io,AdvertisingLite
 HOST,cdn.static-cnt.bid,AdvertisingLite
 HOST,cdn.surroundtm.com,AdvertisingLite
 HOST,cdn.taboola.com.cn,AdvertisingLite
@@ -4687,6 +4645,7 @@ HOST,classicspeedway.com,AdvertisingLite
 HOST,classionreactice.info,AdvertisingLite
 HOST,claxonmedia.com,AdvertisingLite
 HOST,clc.wanmancn.com,AdvertisingLite
+HOST,clck.yandex.ru,AdvertisingLite
 HOST,clckmedia.club,AdvertisingLite
 HOST,clcknads.pro,AdvertisingLite
 HOST,clckysudks.com,AdvertisingLite
@@ -4710,7 +4669,6 @@ HOST,clevi.com,AdvertisingLite
 HOST,clevv.com,AdvertisingLite
 HOST,clfvfumqqok.com,AdvertisingLite
 HOST,clfxjrlui.com,AdvertisingLite
-HOST,clgserv.pro,AdvertisingLite
 HOST,clic2pub.com,AdvertisingLite
 HOST,clicadu.com,AdvertisingLite
 HOST,click-url.com,AdvertisingLite
@@ -4816,6 +4774,7 @@ HOST,clickzxc.com,AdvertisingLite
 HOST,clickzzs.nl,AdvertisingLite
 HOST,client.tahono.com,AdvertisingLite
 HOST,clientgear.com,AdvertisingLite
+HOST,clientservices.googleapis.com,AdvertisingLite
 HOST,clifftopper.com,AdvertisingLite
 HOST,clixco.in,AdvertisingLite
 HOST,clixcount.com,AdvertisingLite
@@ -4844,7 +4803,6 @@ HOST,clotezar.com,AdvertisingLite
 HOST,cloud-exploration.com,AdvertisingLite
 HOST,cloud-iq.com,AdvertisingLite
 HOST,cloud-miner.de,AdvertisingLite
-HOST,cloud-miner.eu,AdvertisingLite
 HOST,cloudcdn.gdn,AdvertisingLite
 HOST,cloudcoins.co,AdvertisingLite
 HOST,cloudflare.solutions,AdvertisingLite
@@ -5020,7 +4978,6 @@ HOST,comunicazio.com,AdvertisingLite
 HOST,comuwczkajglxs.com,AdvertisingLite
 HOST,comwgi.com,AdvertisingLite
 HOST,concede.fmtlib.net,AdvertisingLite
-HOST,conde.adsame.com,AdvertisingLite
 HOST,conderedtoget.info,AdvertisingLite
 HOST,conditioncrush.com,AdvertisingLite
 HOST,conds.ru,AdvertisingLite
@@ -5173,7 +5130,6 @@ HOST,corateencountry.pro,AdvertisingLite
 HOST,core-cen-54.com,AdvertisingLite
 HOST,core-queerclick.netdna-ssl.com,AdvertisingLite
 HOST,core.queerclick.com,AdvertisingLite
-HOST,corebug.adsame.com,AdvertisingLite
 HOST,coremotives.com,AdvertisingLite
 HOST,cornflip.com,AdvertisingLite
 HOST,coroheyjses.com,AdvertisingLite
@@ -5189,7 +5145,6 @@ HOST,cotchaug.com,AdvertisingLite
 HOST,cotnr.com,AdvertisingLite
 HOST,coull.com,AdvertisingLite
 HOST,counciladvertising.net,AdvertisingLite
-HOST,count.candou.com,AdvertisingLite
 HOST,count.enet.com.cn,AdvertisingLite
 HOST,count.fr,AdvertisingLite
 HOST,count.im,AdvertisingLite
@@ -5297,7 +5252,6 @@ HOST,cpull.360.cn,AdvertisingLite
 HOST,cpvads.com,AdvertisingLite
 HOST,cpvadvertise.com,AdvertisingLite
 HOST,cpvtgt.com,AdvertisingLite
-HOST,cpx.to,AdvertisingLite
 HOST,cpxadroit.com,AdvertisingLite
 HOST,cpxdeliv.com,AdvertisingLite
 HOST,cpxinteractive.com,AdvertisingLite
@@ -5372,7 +5326,6 @@ HOST,crowdynews.com,AdvertisingLite
 HOST,crpmohfici.com,AdvertisingLite
 HOST,crptentry.com,AdvertisingLite
 HOST,crsspxl.com,AdvertisingLite
-HOST,crta.dailymail.co.uk,AdvertisingLite
 HOST,crtracklink.com,AdvertisingLite
 HOST,crtx.info,AdvertisingLite
 HOST,cruisingsmallship.com,AdvertisingLite
@@ -5543,7 +5496,6 @@ HOST,czobtirdnwqhn.com,AdvertisingLite
 HOST,czsnzyykqzcreu.com,AdvertisingLite
 HOST,czspwzutqpbr.com,AdvertisingLite
 HOST,czvfrzvnsltwco.com,AdvertisingLite
-HOST,czx5eyk0exbhwp43ya.biz,AdvertisingLite
 HOST,czypiqwulod.com,AdvertisingLite
 HOST,d-1.co,AdvertisingLite
 HOST,d-agency.net,AdvertisingLite
@@ -5554,7 +5506,6 @@ HOST,d-stats.com,AdvertisingLite
 HOST,d.13mobi.com,AdvertisingLite
 HOST,d.517sccts.cn,AdvertisingLite
 HOST,d.cpufan.club,AdvertisingLite
-HOST,d.feih.com.cn,AdvertisingLite
 HOST,d.gz2010.cn,AdvertisingLite
 HOST,d.hzblic.com,AdvertisingLite
 HOST,d.jjyx.com,AdvertisingLite
@@ -5958,7 +5909,6 @@ HOST,dc8na2hxrj29i.cloudfront.net,AdvertisingLite
 HOST,dc8xl0ndzn2cb.cloudfront.net,AdvertisingLite
 HOST,dcc.ghrtgf.xyz,AdvertisingLite
 HOST,dcc.strbgi.xyz,AdvertisingLite
-HOST,dcci.adsame.com,AdvertisingLite
 HOST,dccqzsmabz.com,AdvertisingLite
 HOST,dccstsamnyrjk.com,AdvertisingLite
 HOST,dcentatorsstrial.info,AdvertisingLite
@@ -6062,7 +6012,6 @@ HOST,demandbase.com,AdvertisingLite
 HOST,demandmedia.s3.amazonaws.com,AdvertisingLite
 HOST,demanier.com,AdvertisingLite
 HOST,dematom.com,AdvertisingLite
-HOST,demo.adsame.com,AdvertisingLite
 HOST,demo.rhombusads.com,AdvertisingLite
 HOST,demo.vertexinfo.in,AdvertisingLite
 HOST,demo.xinqcr.com,AdvertisingLite
@@ -6327,7 +6276,6 @@ HOST,dltags.com,AdvertisingLite
 HOST,dlvkf5067xruv.cloudfront.net,AdvertisingLite
 HOST,dlwssyqp.com,AdvertisingLite
 HOST,dlzm790g.com,AdvertisingLite
-HOST,dm-event.net,AdvertisingLite
 HOST,dm.3454.com,AdvertisingLite
 HOST,dm.66wenshen.com,AdvertisingLite
 HOST,dm.cqdxun.cn,AdvertisingLite
@@ -6351,7 +6299,6 @@ HOST,dmiqfxlnf.com,AdvertisingLite
 HOST,dmkdtkad2jyb9.cloudfront.net,AdvertisingLite
 HOST,dmodernedindivin.info,AdvertisingLite
 HOST,dmpcounter.com,AdvertisingLite
-HOST,dmpxs.com,AdvertisingLite
 HOST,dmrecvpflqb.com,AdvertisingLite
 HOST,dmsz.win7sky.com,AdvertisingLite
 HOST,dmtracker.com,AdvertisingLite
@@ -6407,8 +6354,6 @@ HOST,doktester.orgfree.com,AdvertisingLite
 HOST,dollarade.com,AdvertisingLite
 HOST,dollarsponsor.com,AdvertisingLite
 HOST,dolohen.com,AdvertisingLite
-HOST,dolphin.adsame.com,AdvertisingLite
-HOST,dolphin1.adsame.com,AdvertisingLite
 HOST,domain.aishengji.com,AdvertisingLite
 HOST,domainadvertising.com,AdvertisingLite
 HOST,domainbuyingservices.com,AdvertisingLite
@@ -6550,7 +6495,6 @@ HOST,drwttspxjdoosq.com,AdvertisingLite
 HOST,drwzn.com,AdvertisingLite
 HOST,drydrum.com,AdvertisingLite
 HOST,drzndwmqrgra.com,AdvertisingLite
-HOST,ds-aksb-a.akamaihd.net,AdvertisingLite
 HOST,ds-recommender.styria.hr,AdvertisingLite
 HOST,ds.haaretz.co.il,AdvertisingLite
 HOST,ds02gfqy6io6i.cloudfront.net,AdvertisingLite
@@ -6569,9 +6513,9 @@ HOST,dsnxvnkxyimczk.com,AdvertisingLite
 HOST,dsp.brand.sogo.com,AdvertisingLite
 HOST,dspack.com.cn,AdvertisingLite
 HOST,dsparking.com,AdvertisingLite
-HOST,dspimg.adsame.com,AdvertisingLite
 HOST,dspimg.dftoutiao.com,AdvertisingLite
 HOST,dsply.com,AdvertisingLite
+HOST,dss0.bdstatic.com,AdvertisingLite
 HOST,dstik9906m659.cloudfront.net,AdvertisingLite
 HOST,dstillery.com,AdvertisingLite
 HOST,dstrack2.info,AdvertisingLite
@@ -6659,8 +6603,6 @@ HOST,dwaceiiywjwcyf.com,AdvertisingLite
 HOST,dwczfwnjg.com,AdvertisingLite
 HOST,dwgfwxiecp.com,AdvertisingLite
 HOST,dwhvkier.com,AdvertisingLite
-HOST,dwin1.com,AdvertisingLite
-HOST,dwin2.com,AdvertisingLite
 HOST,dwkfnswdnheqfz.com,AdvertisingLite
 HOST,dwmegismbq.com,AdvertisingLite
 HOST,dwuvmraztukg.com,AdvertisingLite
@@ -6817,7 +6759,6 @@ HOST,e.s0o5g.cn,AdvertisingLite
 HOST,e.s76xid.cn,AdvertisingLite
 HOST,e.sgltc.cn,AdvertisingLite
 HOST,e.tapdb.net,AdvertisingLite
-HOST,e.tf.360.cn,AdvertisingLite
 HOST,e.u4j1ec.cn,AdvertisingLite
 HOST,e.us8l5b.cn,AdvertisingLite
 HOST,e.uw45o.cn,AdvertisingLite
@@ -6860,7 +6801,6 @@ HOST,e6916adeb7e46a883.com,AdvertisingLite
 HOST,e6cfmdmo81.com,AdvertisingLite
 HOST,e713c2431ad39079.com,AdvertisingLite
 HOST,e7393e33565ce805.com,AdvertisingLite
-HOST,e77lmzbqou0n-a.akamaihd.net,AdvertisingLite
 HOST,e7cb2d86b68099f16.com,AdvertisingLite
 HOST,e7e776c1a8bf677.com,AdvertisingLite
 HOST,e7is2u38.top,AdvertisingLite
@@ -6879,11 +6819,7 @@ HOST,eadulttraffic.com,AdvertisingLite
 HOST,eae33bbaf48.com,AdvertisingLite
 HOST,eae5daf052d2673b.com,AdvertisingLite
 HOST,eaffzvnyj.com,AdvertisingLite
-HOST,eagle.adsame.com,AdvertisingLite
 HOST,eagleapi.io,AdvertisingLite
-HOST,eagleasp.adsame.com,AdvertisingLite
-HOST,eagledemo.adsame.com,AdvertisingLite
-HOST,eaglepro.adsame.com,AdvertisingLite
 HOST,eaiatlexsotxbh.com,AdvertisingLite
 HOST,eajmyphr.com,AdvertisingLite
 HOST,eaknxurdsogwr.com,AdvertisingLite
@@ -6918,7 +6854,6 @@ HOST,easyhits4u.com,AdvertisingLite
 HOST,easyinline.com,AdvertisingLite
 HOST,easykits.org,AdvertisingLite
 HOST,easylist.club,AdvertisingLite
-HOST,easynews.adsame.com,AdvertisingLite
 HOST,easyresearch.se,AdvertisingLite
 HOST,easysol.net,AdvertisingLite
 HOST,easytomessage.com,AdvertisingLite
@@ -6966,6 +6901,7 @@ HOST,eco.chng5.xyz,AdvertisingLite
 HOST,eco.hn765f.xyz,AdvertisingLite
 HOST,eco.myt7th.xyz,AdvertisingLite
 HOST,eco.qasdw3.xyz,AdvertisingLite
+HOST,eco.taobao.com,AdvertisingLite
 HOST,eco.vng25.xyz,AdvertisingLite
 HOST,ecommstats.com,AdvertisingLite
 HOST,ecommstats.s3.amazonaws.com,AdvertisingLite
@@ -7325,7 +7261,6 @@ HOST,erotizer.info,AdvertisingLite
 HOST,erotop.lv,AdvertisingLite
 HOST,erovation.com,AdvertisingLite
 HOST,erovinmo.com,AdvertisingLite
-HOST,err.ifengcloud.ifeng.com,AdvertisingLite
 HOST,ersremarypiec.info,AdvertisingLite
 HOST,erssamplet.pro,AdvertisingLite
 HOST,erteesffesf.com,AdvertisingLite
@@ -7443,7 +7378,7 @@ HOST,evantative.top,AdvertisingLite
 HOST,evcknbym.com,AdvertisingLite
 HOST,evdveuys.com,AdvertisingLite
 HOST,evenexcite.com,AdvertisingLite
-HOST,event.csdn.net,AdvertisingLite
+HOST,event.zhihu.com,AdvertisingLite
 HOST,eventcapture03.com,AdvertisingLite
 HOST,eventful.com,AdvertisingLite
 HOST,eventifiederik.pro,AdvertisingLite
@@ -7477,7 +7412,6 @@ HOST,evvpibrfqzjn.com,AdvertisingLite
 HOST,evvznnafduvs.com,AdvertisingLite
 HOST,evykfczgpwbvd.com,AdvertisingLite
 HOST,evyy.net,AdvertisingLite
-HOST,ew3.io,AdvertisingLite
 HOST,ewebanalytics.com,AdvertisingLite
 HOST,ewebcounter.com,AdvertisingLite
 HOST,ewebse.com,AdvertisingLite
@@ -7583,7 +7517,6 @@ HOST,ezzrewrad.com,AdvertisingLite
 HOST,f-4560.com,AdvertisingLite
 HOST,f-counter.jp,AdvertisingLite
 HOST,f-counter.net,AdvertisingLite
-HOST,f-log-at.grammarly.io,AdvertisingLite
 HOST,f-log-extension.grammarly.io,AdvertisingLite
 HOST,f-log-mobile-ios.grammarly.io,AdvertisingLite
 HOST,f.gj555.net,AdvertisingLite
@@ -7709,11 +7642,11 @@ HOST,fbsvu.com,AdvertisingLite
 HOST,fbufrl15br.com,AdvertisingLite
 HOST,fbxnqsviqujxv.com,AdvertisingLite
 HOST,fc.webmasterpro.de,AdvertisingLite
+HOST,fc.yahoo.com,AdvertisingLite
 HOST,fc2b9b7ce3165.com,AdvertisingLite
 HOST,fc3tn.baidu.com,AdvertisingLite
 HOST,fc5tn.baidu.com,AdvertisingLite
 HOST,fcafnvgdokqfo.com,AdvertisingLite
-HOST,fcanr.tracking.miui.com,AdvertisingLite
 HOST,fcfd5de4b3be3.com,AdvertisingLite
 HOST,fcfhjuyanmlvgb.com,AdvertisingLite
 HOST,fcgadgets.blogspot.com,AdvertisingLite
@@ -7988,7 +7921,6 @@ HOST,fmscash.com,AdvertisingLite
 HOST,fmstigat.online,AdvertisingLite
 HOST,fmxllgvfzsoz.com,AdvertisingLite
 HOST,fmxnlkoaf.com,AdvertisingLite
-HOST,fn-pz.com,AdvertisingLite
 HOST,fnbsrxtemj.com,AdvertisingLite
 HOST,fncash.com,AdvertisingLite
 HOST,fncnet1.com,AdvertisingLite
@@ -8059,7 +7991,6 @@ HOST,fotsaulr.net,AdvertisingLite
 HOST,fotw.xyz,AdvertisingLite
 HOST,foundry42.com,AdvertisingLite
 HOST,fouptauk.com,AdvertisingLite
-HOST,fourier.taobao.com,AdvertisingLite
 HOST,fourmtagservices.com,AdvertisingLite
 HOST,fourthgate.org,AdvertisingLite
 HOST,fout.jp,AdvertisingLite
@@ -8506,7 +8437,6 @@ HOST,geobanner.sexfinder.com,AdvertisingLite
 HOST,geobytes.com,AdvertisingLite
 HOST,geocompteur.com,AdvertisingLite
 HOST,geocontatore.com,AdvertisingLite
-HOST,geoedge.be,AdvertisingLite
 HOST,geofamily.ru,AdvertisingLite
 HOST,geoinventory.com,AdvertisingLite
 HOST,geoip-db.com,AdvertisingLite
@@ -8755,7 +8685,6 @@ HOST,go.kukudm.com,AdvertisingLite
 HOST,go.mobpartner.mobi,AdvertisingLite
 HOST,go.mudoudou.net,AdvertisingLite
 HOST,go.padsdel.com,AdvertisingLite
-HOST,go.pardot.com,AdvertisingLite
 HOST,go.sghjtc.xyz,AdvertisingLite
 HOST,go.theregister.com,AdvertisingLite
 HOST,go.toutapp.com,AdvertisingLite
@@ -8997,7 +8926,6 @@ HOST,guanoo.net,AdvertisingLite
 HOST,guardiandigitalcomparison.co.uk,AdvertisingLite
 HOST,guardwork.info,AdvertisingLite
 HOST,gueqndbe.com,AdvertisingLite
-HOST,guess.tf.360.cn,AdvertisingLite
 HOST,gugemfslzh.com,AdvertisingLite
 HOST,gugeys.com,AdvertisingLite
 HOST,guhpyglt.com,AdvertisingLite
@@ -9083,7 +9011,6 @@ HOST,gzuvyhqb.com,AdvertisingLite
 HOST,gzxdkaytxdsyxg.com,AdvertisingLite
 HOST,h-bid.com,AdvertisingLite
 HOST,h.jcqtb.cn,AdvertisingLite
-HOST,h.trace.qq.com,AdvertisingLite
 HOST,h.wr2t6b.cn,AdvertisingLite
 HOST,h0.hucdn.com,AdvertisingLite
 HOST,h12-media.com,AdvertisingLite
@@ -9209,7 +9136,6 @@ HOST,hddzzizitskc.com,AdvertisingLite
 HOST,hdeslibzcv.com,AdvertisingLite
 HOST,hdfsruiqwgjdo.com,AdvertisingLite
 HOST,hdjhsudhe.kuaizhan.com,AdvertisingLite
-HOST,hdmtools.com,AdvertisingLite
 HOST,hdnvtfyvyhq.com,AdvertisingLite
 HOST,hdosaoxfcogpl.com,AdvertisingLite
 HOST,hdpass.club,AdvertisingLite
@@ -9424,7 +9350,6 @@ HOST,hlserve.com,AdvertisingLite
 HOST,hlsqjrgeuw.com,AdvertisingLite
 HOST,hlvzvisiwbtuwv.com,AdvertisingLite
 HOST,hlykwstrvxa.com,AdvertisingLite
-HOST,hm.baidu.com,AdvertisingLite
 HOST,hm.baidu.com.jnsiematcnc.com,AdvertisingLite
 HOST,hm.baidu.com.zzsdtzb.com,AdvertisingLite
 HOST,hm252.cn,AdvertisingLite
@@ -9442,7 +9367,6 @@ HOST,hmtoday.com,AdvertisingLite
 HOST,hmwebs.top,AdvertisingLite
 HOST,hn-button.herokuapp.com,AdvertisingLite
 HOST,hn163fck.com,AdvertisingLite
-HOST,hnb2c.adsame.com,AdvertisingLite
 HOST,hnbutton.appspot.com,AdvertisingLite
 HOST,hncahnvieotyu.com,AdvertisingLite
 HOST,hndnserror1.wo.com.cn,AdvertisingLite
@@ -9542,8 +9466,6 @@ HOST,hotelscombined.com.au,AdvertisingLite
 HOST,hotfacesitting.com,AdvertisingLite
 HOST,hotgvibe.com,AdvertisingLite
 HOST,hothta.com,AdvertisingLite
-HOST,hotjar.com,AdvertisingLite
-HOST,hotjar.io,AdvertisingLite
 HOST,hotkeys.com,AdvertisingLite
 HOST,hotlinking.dosmil.imap.cc,AdvertisingLite
 HOST,hotlog.ru,AdvertisingLite
@@ -9604,7 +9526,6 @@ HOST,hrtya.com,AdvertisingLite
 HOST,hrtyc.com,AdvertisingLite
 HOST,hs-analytics.net,AdvertisingLite
 HOST,hs-banner.com,AdvertisingLite
-HOST,hsadspixel.net,AdvertisingLite
 HOST,hsbrhnkgkx.com,AdvertisingLite
 HOST,hscta.net,AdvertisingLite
 HOST,hsdn.org,AdvertisingLite
@@ -9612,7 +9533,6 @@ HOST,hsgatgymg.com,AdvertisingLite
 HOST,hshcspczsaa.com,AdvertisingLite
 HOST,hskczbmm.com,AdvertisingLite
 HOST,hskj88.cn,AdvertisingLite
-HOST,hsleadflows.net,AdvertisingLite
 HOST,hsmkj.net,AdvertisingLite
 HOST,hsnoamgzlksidfliivb.com,AdvertisingLite
 HOST,hsqbeznk.com,AdvertisingLite
@@ -9769,7 +9689,6 @@ HOST,hzzmoouuqb.com,AdvertisingLite
 HOST,i-lq.snssdk.com,AdvertisingLite
 HOST,i-media.co.nz,AdvertisingLite
 HOST,i-stats.com,AdvertisingLite
-HOST,i.adsame.com,AdvertisingLite
 HOST,i.bestcontentfare.top,AdvertisingLite
 HOST,i.hzblic.com,AdvertisingLite
 HOST,i.jumptap.com,AdvertisingLite
@@ -9791,6 +9710,7 @@ HOST,i5iog3mlrw.com,AdvertisingLite
 HOST,i864ekhq.com,AdvertisingLite
 HOST,iaatzkkqyv.com,AdvertisingLite
 HOST,iacpromotion.s3.amazonaws.com,AdvertisingLite
+HOST,iad.apple.com,AdvertisingLite
 HOST,iad.e.360.cn,AdvertisingLite
 HOST,iadfjbrttvgn.com,AdvertisingLite
 HOST,iadmat.nosdn.127.net,AdvertisingLite
@@ -9849,7 +9769,6 @@ HOST,icws.jb51.net,AdvertisingLite
 HOST,id-visitors.com,AdvertisingLite
 HOST,id1.cn,AdvertisingLite
 HOST,id5-sync.com,AdvertisingLite
-HOST,id6.me,AdvertisingLite
 HOST,idbhsgy.com,AdvertisingLite
 HOST,idbjhskxiablsi.com,AdvertisingLite
 HOST,idbjldbeguhq.com,AdvertisingLite
@@ -9890,7 +9809,6 @@ HOST,if.yyjsbz.cn,AdvertisingLite
 HOST,ifactz.com,AdvertisingLite
 HOST,ifbubmsr.com,AdvertisingLite
 HOST,ifbwyogrfjo.com,AdvertisingLite
-HOST,ifeng.adsame.com,AdvertisingLite
 HOST,ifeuddaywa.com,AdvertisingLite
 HOST,iffzxqnhd.com,AdvertisingLite
 HOST,ifhxmaazmylfx.com,AdvertisingLite
@@ -10056,6 +9974,7 @@ HOST,img2.g.pptv.com,AdvertisingLite
 HOST,img2.pengfu.net,AdvertisingLite
 HOST,img2.user.kanimg.com,AdvertisingLite
 HOST,img3.g.pptv.com,AdvertisingLite
+HOST,img3.lianmengma.com,AdvertisingLite
 HOST,imgdew.pw,AdvertisingLite
 HOST,imgf.gade.suimeng.la,AdvertisingLite
 HOST,imgfeedget.com,AdvertisingLite
@@ -10088,7 +10007,6 @@ HOST,imp.clickability.com,AdvertisingLite
 HOST,imp.constantcontact.com,AdvertisingLite
 HOST,imp.nextmedia.com,AdvertisingLite
 HOST,impact-ad.jp,AdvertisingLite
-HOST,impactradius-event.com,AdvertisingLite
 HOST,impactradius-go.com,AdvertisingLite
 HOST,impactradius.com,AdvertisingLite
 HOST,impactserving.com,AdvertisingLite
@@ -10108,7 +10026,6 @@ HOST,imprvdosrv.com,AdvertisingLite
 HOST,imrk.net,AdvertisingLite
 HOST,imrtrack.com,AdvertisingLite
 HOST,imsnp.com,AdvertisingLite
-HOST,imzahrwl.xyz,AdvertisingLite
 HOST,imzhide.net.cn,AdvertisingLite
 HOST,imzuoqkrzrjw.com,AdvertisingLite
 HOST,in-appadvertising.com,AdvertisingLite
@@ -10163,6 +10080,7 @@ HOST,infocollect.dk,AdvertisingLite
 HOST,infolinks.com,AdvertisingLite
 HOST,infopro-insight.com,AdvertisingLite
 HOST,infoprodata.com,AdvertisingLite
+HOST,informer.yandex.ru,AdvertisingLite
 HOST,informvisitors.com,AdvertisingLite
 HOST,informz.net,AdvertisingLite
 HOST,infostroy.nnov.ru,AdvertisingLite
@@ -10198,7 +10116,6 @@ HOST,inpwrd.com,AdvertisingLite
 HOST,inquisitiveinvention.com,AdvertisingLite
 HOST,inrd.ru,AdvertisingLite
 HOST,inside-graph.com,AdvertisingLite
-HOST,inside.rtbasia.com,AdvertisingLite
 HOST,insideall.com,AdvertisingLite
 HOST,insidesoci.al,AdvertisingLite
 HOST,insight.mintel.com,AdvertisingLite
@@ -10675,7 +10592,6 @@ HOST,jewhaulr.com,AdvertisingLite
 HOST,jewishcontentnetwork.com,AdvertisingLite
 HOST,jf71qh5v14.com,AdvertisingLite
 HOST,jfavhjmb.com,AdvertisingLite
-HOST,jfdaily.adsame.com,AdvertisingLite
 HOST,jfduv7.com,AdvertisingLite
 HOST,jffoydsb.com,AdvertisingLite
 HOST,jfgbdjhyc.com,AdvertisingLite
@@ -10884,7 +10800,6 @@ HOST,jractwjn.com,AdvertisingLite
 HOST,jrad.jd.com,AdvertisingLite
 HOST,jrecvuklrjpli.com,AdvertisingLite
 HOST,jrikmexrknmxy.com,AdvertisingLite
-HOST,jrj.adsame.com,AdvertisingLite
 HOST,jrkuzeyfiztvos.com,AdvertisingLite
 HOST,jrltmnxpj.com,AdvertisingLite
 HOST,jroqvbvw.info,AdvertisingLite
@@ -10927,7 +10842,6 @@ HOST,jsccnn.com,AdvertisingLite
 HOST,jscdndel.com,AdvertisingLite
 HOST,jscloud.org,AdvertisingLite
 HOST,jscode.yavli.com,AdvertisingLite
-HOST,jscoinminer.com,AdvertisingLite
 HOST,jscount.com,AdvertisingLite
 HOST,jscounter.com,AdvertisingLite
 HOST,jsecoin.com,AdvertisingLite
@@ -10940,7 +10854,6 @@ HOST,jsjs.jbzj.com,AdvertisingLite
 HOST,jsjs.pro,AdvertisingLite
 HOST,jsjxhd.com,AdvertisingLite
 HOST,jsmbaidu.com,AdvertisingLite
-HOST,jsmedia.adsame.com,AdvertisingLite
 HOST,jsmentry.com,AdvertisingLite
 HOST,jsmjmp.com,AdvertisingLite
 HOST,jsonip.com,AdvertisingLite
@@ -10976,7 +10889,6 @@ HOST,jujzh9va.com,AdvertisingLite
 HOST,jukfpojq.com,AdvertisingLite
 HOST,jumboaffiliates.com,AdvertisingLite
 HOST,jump-time.net,AdvertisingLite
-HOST,jump.ishop789.com,AdvertisingLite
 HOST,jump.mycctvmedia.com,AdvertisingLite
 HOST,jumplead.com,AdvertisingLite
 HOST,jumplead.io,AdvertisingLite
@@ -11237,7 +11149,6 @@ HOST,kipasdenim.com,AdvertisingLite
 HOST,kipemhoxruov.com,AdvertisingLite
 HOST,kir.jp,AdvertisingLite
 HOST,kischartsrelimit.pro,AdvertisingLite
-HOST,kissmetrics.com,AdvertisingLite
 HOST,kisstesting.com,AdvertisingLite
 HOST,kistutch.net,AdvertisingLite
 HOST,kitbit.net,AdvertisingLite
@@ -11507,7 +11418,6 @@ HOST,ladskiz.com,AdvertisingLite
 HOST,ladslims.com,AdvertisingLite
 HOST,ladsoks.com,AdvertisingLite
 HOST,ladsokz.com,AdvertisingLite
-HOST,ladsp.com,AdvertisingLite
 HOST,ladspmz.com,AdvertisingLite
 HOST,laferia.cr,AdvertisingLite
 HOST,lafontainedessenterue.cn,AdvertisingLite
@@ -11558,6 +11468,7 @@ HOST,lbsohfnkqgxo.com,AdvertisingLite
 HOST,lburmovcjefv.com,AdvertisingLite
 HOST,lbushibdda.com,AdvertisingLite
 HOST,lbwtrvpgvqkqc.com,AdvertisingLite
+HOST,lc-push.zhihu.com,AdvertisingLite
 HOST,lc.map.baidu.com,AdvertisingLite
 HOST,lcaiwpcktosp.com,AdvertisingLite
 HOST,lcknokgqhwnfkr.com,AdvertisingLite
@@ -11728,7 +11639,6 @@ HOST,lhtekmhy.com,AdvertisingLite
 HOST,lhtvkhelii.com,AdvertisingLite
 HOST,lhytmylpwfzuzm.com,AdvertisingLite
 HOST,lhzly.com,AdvertisingLite
-HOST,liadm.com,AdvertisingLite
 HOST,liangpinge.com,AdvertisingLite
 HOST,liangyi360.com,AdvertisingLite
 HOST,lianjie.phpwind.com,AdvertisingLite
@@ -11829,6 +11739,7 @@ HOST,list.z.qingting.fm,AdvertisingLite
 HOST,listingcafe.com,AdvertisingLite
 HOST,listrakbi.com,AdvertisingLite
 HOST,listtop.ru,AdvertisingLite
+HOST,lite.hupu.com,AdvertisingLite
 HOST,litix.io,AdvertisingLite
 HOST,littitte.online,AdvertisingLite
 HOST,littlebee.site,AdvertisingLite
@@ -11980,28 +11891,22 @@ HOST,log-stats.weathercn.com,AdvertisingLite
 HOST,log.120ask.com,AdvertisingLite
 HOST,log.51wnl-cq.com,AdvertisingLite
 HOST,log.artipbox.net,AdvertisingLite
-HOST,log.cmpassport.com,AdvertisingLite
 HOST,log.daqi.com,AdvertisingLite
 HOST,log.droid4x.cn,AdvertisingLite
 HOST,log.event.hunantv.com,AdvertisingLite
-HOST,log.go.com,AdvertisingLite
 HOST,log.kajicam.com,AdvertisingLite
 HOST,log.kuaigeng.com,AdvertisingLite
 HOST,log.kukuplay.com,AdvertisingLite
 HOST,log.liusha.info,AdvertisingLite
 HOST,log.mtime.cn,AdvertisingLite
 HOST,log.musical.ly,AdvertisingLite
-HOST,log.qvb.qcloud.com,AdvertisingLite
-HOST,log.sina.cn,AdvertisingLite
 HOST,log.so.hunantv.com,AdvertisingLite
 HOST,log.suumo.jp,AdvertisingLite
 HOST,log.tiexue.net,AdvertisingLite
 HOST,log.tv.moliv.cn,AdvertisingLite
 HOST,log.vdinfo.baofeng.com,AdvertisingLite
 HOST,log.vdisk.cn,AdvertisingLite
-HOST,log.zongheng.com,AdvertisingLite
 HOST,log000.goo.ne.jp,AdvertisingLite
-HOST,log1.cmpassport.com,AdvertisingLite
 HOST,log2.mtime.cn,AdvertisingLite
 HOST,log2.musical.ly,AdvertisingLite
 HOST,logaholic.com,AdvertisingLite
@@ -12020,7 +11925,6 @@ HOST,logly.co.jp,AdvertisingLite
 HOST,logmatic.io,AdvertisingLite
 HOST,lognormal.net,AdvertisingLite
 HOST,logo-net.co.uk,AdvertisingLite
-HOST,logoshejishi.mairuan.com,AdvertisingLite
 HOST,logrocket.io,AdvertisingLite
 HOST,logrp.hpplay.cn,AdvertisingLite
 HOST,logs.datadoghq.com,AdvertisingLite
@@ -12449,7 +12353,6 @@ HOST,m.icoc2018.cn,AdvertisingLite
 HOST,m.ik20nd.cn,AdvertisingLite
 HOST,m.io019p.cn,AdvertisingLite
 HOST,m.iorgb.com,AdvertisingLite
-HOST,m.irs01.com,AdvertisingLite
 HOST,m.j06kc.cn,AdvertisingLite
 HOST,m.j5s9b.cn,AdvertisingLite
 HOST,m.jdhq188.cn,AdvertisingLite
@@ -12632,7 +12535,6 @@ HOST,mahindrainsurance.com,AdvertisingLite
 HOST,mahrzxsou.com,AdvertisingLite
 HOST,maikuque.net,AdvertisingLite
 HOST,mail-ads.google.com,AdvertisingLite
-HOST,mail.adsame.com,AdvertisingLite
 HOST,mail.advantagebusinessmedia.com,AdvertisingLite
 HOST,mailboto.com,AdvertisingLite
 HOST,mailerlite.com,AdvertisingLite
@@ -12672,7 +12574,6 @@ HOST,mantedtonisms.info,AdvertisingLite
 HOST,manychat.com,AdvertisingLite
 HOST,maploco.com,AdvertisingLite
 HOST,mapmyuser.com,AdvertisingLite
-HOST,mapping.adsame.com,AdvertisingLite
 HOST,marapcana.online,AdvertisingLite
 HOST,marbil24.co.za,AdvertisingLite
 HOST,marchen-toy.co.jp,AdvertisingLite
@@ -12724,7 +12625,6 @@ HOST,masterwanker.com,AdvertisingLite
 HOST,masture.mobi,AdvertisingLite
 HOST,mataharirama.xyz,AdvertisingLite
 HOST,match.ads.betweendigital.com,AdvertisingLite
-HOST,material.jfdaily.adsame.com,AdvertisingLite
 HOST,mateti.net,AdvertisingLite
 HOST,mathads.com,AdvertisingLite
 HOST,mathenea.com,AdvertisingLite
@@ -12736,7 +12636,6 @@ HOST,matrimoniale3x.ro,AdvertisingLite
 HOST,matrix-cash.com,AdvertisingLite
 HOST,maudau.com,AdvertisingLite
 HOST,maudfkdsuyp.com,AdvertisingLite
-HOST,max.adsame.com,AdvertisingLite
 HOST,maxcash.com,AdvertisingLite
 HOST,maxcorpmedia.com,AdvertisingLite
 HOST,maxgirlgames.com,AdvertisingLite
@@ -12746,7 +12645,6 @@ HOST,maximainvest.net,AdvertisingLite
 HOST,maxisoft.co.uk,AdvertisingLite
 HOST,maxonclick.com,AdvertisingLite
 HOST,maxserving.com,AdvertisingLite
-HOST,maxsys.adsame.com,AdvertisingLite
 HOST,maxtracker.net,AdvertisingLite
 HOST,maxtraffic.com,AdvertisingLite
 HOST,maxymiser.com,AdvertisingLite
@@ -12913,7 +12811,6 @@ HOST,megatronmailer.com,AdvertisingLite
 HOST,megausenet.pro,AdvertisingLite
 HOST,megausenet.services,AdvertisingLite
 HOST,meigeer.com.cn,AdvertisingLite
-HOST,meihua.adsame.com,AdvertisingLite
 HOST,meineserver.com,AdvertisingLite
 HOST,meinlist.com,AdvertisingLite
 HOST,meinlnim.com,AdvertisingLite
@@ -12941,7 +12838,6 @@ HOST,mercent.com,AdvertisingLite
 HOST,merchenta.com,AdvertisingLite
 HOST,mercuras.com,AdvertisingLite
 HOST,mercury-sdk.snssdk.com,AdvertisingLite
-HOST,mercury.jd.com,AdvertisingLite
 HOST,mercy.ga,AdvertisingLite
 HOST,meried.co,AdvertisingLite
 HOST,merlin.abc.go.com,AdvertisingLite
@@ -12960,7 +12856,6 @@ HOST,methodcash.com,AdvertisingLite
 HOST,metricool.com,AdvertisingLite
 HOST,metrics.el-mundo.net,AdvertisingLite
 HOST,metrics.io,AdvertisingLite
-HOST,metrics.washingtonpost.com,AdvertisingLite
 HOST,metricsdirect.com,AdvertisingLite
 HOST,metriweb.be,AdvertisingLite
 HOST,metrocuadro.com.ve,AdvertisingLite
@@ -13096,7 +12991,6 @@ HOST,mistat.xiaomi.com,AdvertisingLite
 HOST,mitatic.xyz,AdvertisingLite
 HOST,mitouxoo.net,AdvertisingLite
 HOST,miwhonjam.com,AdvertisingLite
-HOST,mix.adsame.com,AdvertisingLite
 HOST,mixer.sina.cn,AdvertisingLite
 HOST,mixers.sina.cn,AdvertisingLite
 HOST,mixi.media,AdvertisingLite
@@ -13161,7 +13055,6 @@ HOST,mmccint.com,AdvertisingLite
 HOST,mmfvtvdqlwxyj.com,AdvertisingLite
 HOST,mmgads.com,AdvertisingLite
 HOST,mmi-agency.com,AdvertisingLite
-HOST,mmi.bemobile.ua,AdvertisingLite
 HOST,mmile.com,AdvertisingLite
 HOST,mmismm.com,AdvertisingLite
 HOST,mmissedecon.info,AdvertisingLite
@@ -13302,7 +13195,6 @@ HOST,moneytec.com,AdvertisingLite
 HOST,moneywhisper.com,AdvertisingLite
 HOST,mongoosemetrics.com,AdvertisingLite
 HOST,monitis.com,AdvertisingLite
-HOST,monitor.music.qq.com,AdvertisingLite
 HOST,monitoringservice.co,AdvertisingLite
 HOST,monitus.net,AdvertisingLite
 HOST,monkeybroker.net,AdvertisingLite
@@ -13476,7 +13368,6 @@ HOST,multimater.com,AdvertisingLite
 HOST,multiview.com,AdvertisingLite
 HOST,mumbldnn.com,AdvertisingLite
 HOST,munchkin.brightfunnel.com,AdvertisingLite
-HOST,munchkin.marketo.com,AdvertisingLite
 HOST,mundanepollution.com,AdvertisingLite
 HOST,munero.me,AdvertisingLite
 HOST,munpprwlhric.com,AdvertisingLite
@@ -13669,10 +13560,6 @@ HOST,n388hkxg.com,AdvertisingLite
 HOST,n74s9.com,AdvertisingLite
 HOST,n8s.jp,AdvertisingLite
 HOST,n9nedegrees.com,AdvertisingLite
-HOST,na-ab21.marketo.com,AdvertisingLite
-HOST,na-ab32.marketo.com,AdvertisingLite
-HOST,na-lon05.marketo.com,AdvertisingLite
-HOST,na-lon09.marketo.com,AdvertisingLite
 HOST,naapvraf.com,AdvertisingLite
 HOST,naavxddd.com,AdvertisingLite
 HOST,naayna.com,AdvertisingLite
@@ -13929,9 +13816,7 @@ HOST,newweb.top,AdvertisingLite
 HOST,newwedads.com,AdvertisingLite
 HOST,newwiesdom.com.cn,AdvertisingLite
 HOST,newzheng.cn,AdvertisingLite
-HOST,nex.163.com,AdvertisingLite
 HOST,nex8.net,AdvertisingLite
-HOST,nexac.com,AdvertisingLite
 HOST,nexeps.com,AdvertisingLite
 HOST,nextbdom.ru,AdvertisingLite
 HOST,nextdoor.com,AdvertisingLite
@@ -14022,7 +13907,6 @@ HOST,ninaning.com,AdvertisingLite
 HOST,ninestats.com,AdvertisingLite
 HOST,ningme.ru,AdvertisingLite
 HOST,ningmengnm.cn,AdvertisingLite
-HOST,ninja.onap.io,AdvertisingLite
 HOST,ninxcwcwgvr.com,AdvertisingLite
 HOST,nirzzfseiwkq.com,AdvertisingLite
 HOST,nitmus.com,AdvertisingLite
@@ -14128,7 +14012,6 @@ HOST,notification-list.com,AdvertisingLite
 HOST,notification-time.com,AdvertisingLite
 HOST,notification.tubecup.net,AdvertisingLite
 HOST,notifiche.secoloditalia.it,AdvertisingLite
-HOST,notifpush.com,AdvertisingLite
 HOST,notify-monad.com,AdvertisingLite
 HOST,notify.51dzt.com,AdvertisingLite
 HOST,notify.hindustantimes.com,AdvertisingLite
@@ -14185,7 +14068,6 @@ HOST,nrupgnyboerssu.com,AdvertisingLite
 HOST,nryceuula.com,AdvertisingLite
 HOST,ns.jasnk.com,AdvertisingLite
 HOST,ns1.the-sinner.net,AdvertisingLite
-HOST,ns1p.net,AdvertisingLite
 HOST,ns8ds.com,AdvertisingLite
 HOST,nsaudience.pl,AdvertisingLite
 HOST,nsboaqyssquk.com,AdvertisingLite
@@ -14414,7 +14296,6 @@ HOST,odwsequjcyk.com,AdvertisingLite
 HOST,odysseus-nua.com,AdvertisingLite
 HOST,oe.tredsd.com,AdvertisingLite
 HOST,oecxrvamnvc.com,AdvertisingLite
-HOST,oeeee.adsame.com,AdvertisingLite
 HOST,oefyjdykepx.com,AdvertisingLite
 HOST,oegzbchydxbjkz.com,AdvertisingLite
 HOST,oehivgounhm.com,AdvertisingLite
@@ -14594,6 +14475,7 @@ HOST,onefeed.co.uk,AdvertisingLite
 HOST,oneimpress.io,AdvertisingLite
 HOST,onelink-translations.com,AdvertisingLite
 HOST,onemboaran.com,AdvertisingLite
+HOST,onemobile.yahoo.com,AdvertisingLite
 HOST,onenetworkdirect.com,AdvertisingLite
 HOST,onenetworkdirect.net,AdvertisingLite
 HOST,onerror.cf,AdvertisingLite
@@ -14819,7 +14701,6 @@ HOST,othere.info,AdvertisingLite
 HOST,othernedm.info,AdvertisingLite
 HOST,otherprofit.com,AdvertisingLite
 HOST,othersonline.com,AdvertisingLite
-HOST,otheve.beacon.qq.com,AdvertisingLite
 HOST,otiqknmqyibci.com,AdvertisingLite
 HOST,otkpegjvpyi.com,AdvertisingLite
 HOST,otmonog.info,AdvertisingLite
@@ -14953,7 +14834,6 @@ HOST,p.delivery.net,AdvertisingLite
 HOST,p.egou.com,AdvertisingLite
 HOST,p.estream.to,AdvertisingLite
 HOST,p.raasnet.com,AdvertisingLite
-HOST,p.s.360.cn,AdvertisingLite
 HOST,p.smartertravel.com,AdvertisingLite
 HOST,p.sug.so.com,AdvertisingLite
 HOST,p.typekit.net,AdvertisingLite
@@ -15016,7 +14896,6 @@ HOST,pakbanners.com,AdvertisingLite
 HOST,pan.dogster.com,AdvertisingLite
 HOST,pan.keyunzhan.com,AdvertisingLite
 HOST,panachetech.com,AdvertisingLite
-HOST,panda.adsame.com,AdvertisingLite
 HOST,panda.network,AdvertisingLite
 HOST,panection.co,AdvertisingLite
 HOST,panelsave.com,AdvertisingLite
@@ -15041,7 +14920,6 @@ HOST,parding.info,AdvertisingLite
 HOST,parkingcrew.net,AdvertisingLite
 HOST,parkingpremium.com,AdvertisingLite
 HOST,parklogic.com,AdvertisingLite
-HOST,parrable.com,AdvertisingLite
 HOST,parromlethowsit.info,AdvertisingLite
 HOST,parronnotandone.info,AdvertisingLite
 HOST,parse.ly,AdvertisingLite
@@ -15115,7 +14993,6 @@ HOST,pcizpawioulv.com,AdvertisingLite
 HOST,pcjkmabp.com,AdvertisingLite
 HOST,pclicks.com,AdvertisingLite
 HOST,pcpzhtdvtcqj.com,AdvertisingLite
-HOST,pcr.da.netease.com,AdvertisingLite
 HOST,pcrhfkuwp.com,AdvertisingLite
 HOST,pcruxm.xyz,AdvertisingLite
 HOST,pcskkmgjnubi.com,AdvertisingLite
@@ -15193,7 +15070,6 @@ HOST,perk0mean.com,AdvertisingLite
 HOST,perkcanada.com,AdvertisingLite
 HOST,permenor.xyz,AdvertisingLite
 HOST,permutive.com,AdvertisingLite
-HOST,perr.h-cdn.com,AdvertisingLite
 HOST,persevered.com,AdvertisingLite
 HOST,persianstat.com,AdvertisingLite
 HOST,persianstat.ir,AdvertisingLite
@@ -15205,7 +15081,6 @@ HOST,pertholin.com,AdvertisingLite
 HOST,perymiynf.com,AdvertisingLite
 HOST,pesbqkopdm.com,AdvertisingLite
 HOST,pestrike.com,AdvertisingLite
-HOST,petametrics.com,AdvertisingLite
 HOST,petiteumbrella.com,AdvertisingLite
 HOST,petsarlaaafru.com,AdvertisingLite
 HOST,petsoocm.com,AdvertisingLite
@@ -15236,7 +15111,6 @@ HOST,pgpartner.com,AdvertisingLite
 HOST,pgpfdravejq.com,AdvertisingLite
 HOST,pgpszwldfpc.com,AdvertisingLite
 HOST,pgqpibyycasfvl.com,AdvertisingLite
-HOST,pgs.aviationweek.com,AdvertisingLite
 HOST,pgs.io,AdvertisingLite
 HOST,pgssl.com,AdvertisingLite
 HOST,pguf.top,AdvertisingLite
@@ -15352,7 +15226,6 @@ HOST,pipeaota.com,AdvertisingLite
 HOST,pipfire.com,AdvertisingLite
 HOST,pipgiglea.club,AdvertisingLite
 HOST,pipiryiqu.com,AdvertisingLite
-HOST,pippio.com,AdvertisingLite
 HOST,pippity.com,AdvertisingLite
 HOST,pipsol.net,AdvertisingLite
 HOST,piqvuvqc.com,AdvertisingLite
@@ -15372,8 +15245,6 @@ HOST,pix360.co.nf,AdvertisingLite
 HOST,pixanalytics.com,AdvertisingLite
 HOST,pixazza.com,AdvertisingLite
 HOST,pixel.ad,AdvertisingLite
-HOST,pixel.condenastdigital.com,AdvertisingLite
-HOST,pixel.facebook.com,AdvertisingLite
 HOST,pixel.watch,AdvertisingLite
 HOST,pixel.xmladfeed.com,AdvertisingLite
 HOST,pixeleze.com,AdvertisingLite
@@ -15430,21 +15301,19 @@ HOST,plantaosexy.com,AdvertisingLite
 HOST,plantdigestion.com,AdvertisingLite
 HOST,platform.communicatorcorp.com,AdvertisingLite
 HOST,platform.foursquare.com,AdvertisingLite
-HOST,platform.iteratehq.com,AdvertisingLite
 HOST,platform.linkedin.com,AdvertisingLite
 HOST,platform.loyaltylion.com,AdvertisingLite
 HOST,platform.tumblr.com,AdvertisingLite
 HOST,platformpanda.com,AdvertisingLite
 HOST,plaxo.com,AdvertisingLite
+HOST,play-asia.com,AdvertisingLite
 HOST,play.besstahete.info,AdvertisingLite
 HOST,play.estream.nu,AdvertisingLite
 HOST,play.estream.to,AdvertisingLite
 HOST,play.estream.xyz,AdvertisingLite
 HOST,play.flowplayer.space,AdvertisingLite
 HOST,play.istlandoll.com,AdvertisingLite
-HOST,play.mine.gay-hotvideo.net,AdvertisingLite
 HOST,play.on.animeteatr.ru,AdvertisingLite
-HOST,play.pampopholf.com,AdvertisingLite
 HOST,play.play.estream.nu,AdvertisingLite
 HOST,play.play.estream.to,AdvertisingLite
 HOST,play.play.estream.xyz,AdvertisingLite
@@ -15452,7 +15321,6 @@ HOST,play.play1.videos.vidto.me,AdvertisingLite
 HOST,play.power.tainiesonline.pw,AdvertisingLite
 HOST,play.s01.vidtodo.pro,AdvertisingLite
 HOST,play.tainiesonline.pw,AdvertisingLite
-HOST,play.tercabilis.info,AdvertisingLite
 HOST,play.video2.stream.vidzi.tv,AdvertisingLite
 HOST,play1.flashx.pw,AdvertisingLite
 HOST,play2.flashx.pw,AdvertisingLite
@@ -15755,10 +15623,8 @@ HOST,prepareplanes.com,AdvertisingLite
 HOST,presatisfy.com,AdvertisingLite
 HOST,pressly.com,AdvertisingLite
 HOST,prestadsng.com,AdvertisingLite
-HOST,preview.adsame.com,AdvertisingLite
 HOST,preview.sharethrough.com,AdvertisingLite
 HOST,prexista.com,AdvertisingLite
-HOST,prfct.co,AdvertisingLite
 HOST,prfdesk.pro,AdvertisingLite
 HOST,prfffc.info,AdvertisingLite
 HOST,prfxrfkrvzroz.com,AdvertisingLite
@@ -16036,7 +15902,6 @@ HOST,pulleymarketing.com,AdvertisingLite
 HOST,pulpix.com,AdvertisingLite
 HOST,pulpyads.com,AdvertisingLite
 HOST,puls.lv,AdvertisingLite
-HOST,pulsar.ebay.com,AdvertisingLite
 HOST,pulse360.com,AdvertisingLite
 HOST,pulselog.com,AdvertisingLite
 HOST,pulsemaps.com,AdvertisingLite
@@ -16231,7 +16096,6 @@ HOST,pxjttrrk.com,AdvertisingLite
 HOST,pxjzhqcmuaa.com,AdvertisingLite
 HOST,pxktkwmrribg.com,AdvertisingLite
 HOST,pxl2015x1.com,AdvertisingLite
-HOST,pxlgnpgecom-a.akamaihd.net,AdvertisingLite
 HOST,pxlqyrteuuh.com,AdvertisingLite
 HOST,pxqxbkqcohsy.com,AdvertisingLite
 HOST,pxstda.com,AdvertisingLite
@@ -16366,7 +16230,6 @@ HOST,qhsyg.top,AdvertisingLite
 HOST,qhuktypo.com,AdvertisingLite
 HOST,qhupdate.com,AdvertisingLite
 HOST,qiaepasvtp.com,AdvertisingLite
-HOST,qianlong.adsame.com,AdvertisingLite
 HOST,qianwei.wang,AdvertisingLite
 HOST,qianyilamian.cn,AdvertisingLite
 HOST,qibbblerzykelr.com,AdvertisingLite
@@ -16654,7 +16517,6 @@ HOST,r.mobpartner.mobi,AdvertisingLite
 HOST,r.movad.de,AdvertisingLite
 HOST,r2.tschewang.com,AdvertisingLite
 HOST,r24-tech.com,AdvertisingLite
-HOST,r42tag.com,AdvertisingLite
 HOST,r5g.cc,AdvertisingLite
 HOST,r6.mo.baidu.com,AdvertisingLite
 HOST,r66net.com,AdvertisingLite
@@ -16727,7 +16589,6 @@ HOST,rawoarsy.com,AdvertisingLite
 HOST,rawoo.barginginfrance.net,AdvertisingLite
 HOST,rawr.at,AdvertisingLite
 HOST,raxlextehqhw.com,AdvertisingLite
-HOST,rayli.adsame.com,AdvertisingLite
 HOST,rayli.com.cn,AdvertisingLite
 HOST,rays-counter.com,AdvertisingLite
 HOST,raz-raz-mataz.com,AdvertisingLite
@@ -16840,6 +16701,7 @@ HOST,redistats.com,AdvertisingLite
 HOST,redlele.com,AdvertisingLite
 HOST,redlightcenter.com,AdvertisingLite
 HOST,redmx.cn,AdvertisingLite
+HOST,redpineapplemedia.com,AdvertisingLite
 HOST,redpsh.pro,AdvertisingLite
 HOST,redretarget.com,AdvertisingLite
 HOST,redstatcounter.com,AdvertisingLite
@@ -16855,7 +16717,6 @@ HOST,refatxhcuu.com,AdvertisingLite
 HOST,refban.com,AdvertisingLite
 HOST,refbanners.com,AdvertisingLite
 HOST,refbanners.website,AdvertisingLite
-HOST,refer.wordpress.com,AdvertisingLite
 HOST,referback.com,AdvertisingLite
 HOST,referer.org,AdvertisingLite
 HOST,referforex.com,AdvertisingLite
@@ -16953,7 +16814,6 @@ HOST,resonantbrush.com,AdvertisingLite
 HOST,resource.m0lxcdn.kukuplay.com,AdvertisingLite
 HOST,respondhq.com,AdvertisingLite
 HOST,responsetap.com,AdvertisingLite
-HOST,rest.irs01.com,AdvertisingLite
 HOST,restions-planted.com,AdvertisingLite
 HOST,resulticks.com,AdvertisingLite
 HOST,resultlinks.com,AdvertisingLite
@@ -16971,12 +16831,10 @@ HOST,retiremely.com,AdvertisingLite
 HOST,retono42.us,AdvertisingLite
 HOST,retoxo.com,AdvertisingLite
 HOST,rettica.com,AdvertisingLite
-HOST,return.adsame.com,AdvertisingLite
 HOST,returnpath.net,AdvertisingLite
 HOST,reundcwkqvctq.com,AdvertisingLite
 HOST,reussissonsensemble.fr,AdvertisingLite
 HOST,rev-stripe.com,AdvertisingLite
-HOST,rev.da.netease.com,AdvertisingLite
 HOST,rev2pub.com,AdvertisingLite
 HOST,rev4rtb.com,AdvertisingLite
 HOST,revboostprocdnadsprod.azureedge.net,AdvertisingLite
@@ -17024,7 +16882,6 @@ HOST,rexbucks.com,AdvertisingLite
 HOST,rextentingade.info,AdvertisingLite
 HOST,reyden-x.com,AdvertisingLite
 HOST,reztrack.com,AdvertisingLite
-HOST,rezync.com,AdvertisingLite
 HOST,rfazgqrdic.com,AdvertisingLite
 HOST,rfcsmdodviqhn.com,AdvertisingLite
 HOST,rfcxwidka.com,AdvertisingLite
@@ -17070,6 +16927,7 @@ HOST,richard-group.com,AdvertisingLite
 HOST,richmanapi.jxedt.com,AdvertisingLite
 HOST,richmanmain.jxedt.com,AdvertisingLite
 HOST,richmanrules.jxedt.com,AdvertisingLite
+HOST,richmedia.yahoo.com,AdvertisingLite
 HOST,richmedia247.com,AdvertisingLite
 HOST,richmetrics.com,AdvertisingLite
 HOST,richstring.com,AdvertisingLite
@@ -17113,7 +16971,6 @@ HOST,rjzwheddxjuk.com,AdvertisingLite
 HOST,rkauzlyh.com,AdvertisingLite
 HOST,rkaxivxdtws.com,AdvertisingLite
 HOST,rkcmyzxubyziek.com,AdvertisingLite
-HOST,rkdms.com,AdvertisingLite
 HOST,rkpecade.com,AdvertisingLite
 HOST,rktch.com,AdvertisingLite
 HOST,rktu.com,AdvertisingLite
@@ -17155,7 +17012,6 @@ HOST,roakicat.net,AdvertisingLite
 HOST,robocat.me,AdvertisingLite
 HOST,robotadserver.com,AdvertisingLite
 HOST,robsoaks.com,AdvertisingLite
-HOST,rock.reauthenticator.com,AdvertisingLite
 HOST,rocketgames.com,AdvertisingLite
 HOST,rocketier.net,AdvertisingLite
 HOST,rocketyield.com,AdvertisingLite
@@ -17260,7 +17116,6 @@ HOST,rsuwxqaoqpuueg.com,AdvertisingLite
 HOST,rsviqjzhvubz.com,AdvertisingLite
 HOST,rsvpgenius.com,AdvertisingLite
 HOST,rt2.m.630book.la,AdvertisingLite
-HOST,rta.dailymail.co.uk,AdvertisingLite
 HOST,rtaofgamnnfh.com,AdvertisingLite
 HOST,rtb-media.me,AdvertisingLite
 HOST,rtb-seller.com,AdvertisingLite
@@ -17305,7 +17160,6 @@ HOST,rukplaza.com,AdvertisingLite
 HOST,rukwbbwcil.com,AdvertisingLite
 HOST,rule34hentai.net,AdvertisingLite
 HOST,ruleclaim.web.fc2.com,AdvertisingLite
-HOST,rum.uptime.com,AdvertisingLite
 HOST,rumanalytics.com,AdvertisingLite
 HOST,rumimorigu.info,AdvertisingLite
 HOST,rumldlbbkhetyv.com,AdvertisingLite
@@ -17385,7 +17239,6 @@ HOST,rzizcnhoobxw.com,AdvertisingLite
 HOST,rzjhxwfbxp.com,AdvertisingLite
 HOST,rzrkrotgh.com,AdvertisingLite
 HOST,rztrkr.com,AdvertisingLite
-HOST,s-onetag.com,AdvertisingLite
 HOST,s-vop.sundaysky.com,AdvertisingLite
 HOST,s.aiweigou.top,AdvertisingLite
 HOST,s.btime.com,AdvertisingLite
@@ -17438,7 +17291,6 @@ HOST,s2d6.com,AdvertisingLite
 HOST,s2sterra.com,AdvertisingLite
 HOST,s3.flowplayer.space,AdvertisingLite
 HOST,s3.joexl.com,AdvertisingLite
-HOST,s3.pampopholf.com,AdvertisingLite
 HOST,s3.phluant.com,AdvertisingLite
 HOST,s3s-main.net,AdvertisingLite
 HOST,s4.hit.stat.pl,AdvertisingLite
@@ -17502,15 +17354,9 @@ HOST,saletrack.co.uk,AdvertisingLite
 HOST,salon.com,AdvertisingLite
 HOST,saltamendors.com,AdvertisingLite
 HOST,salvador24.com,AdvertisingLite
-HOST,samba.adsame.com,AdvertisingLite
 HOST,sambaads.com,AdvertisingLite
-HOST,sambaclk.adsame.com,AdvertisingLite
-HOST,sambasys.adsame.com,AdvertisingLite
 HOST,samboc.com,AdvertisingLite
 HOST,samevay.com.cn,AdvertisingLite
-HOST,sammax.adsame.com,AdvertisingLite
-HOST,sammix.adsame.com,AdvertisingLite
-HOST,samrt.adsame.com,AdvertisingLite
 HOST,samvaulter.com,AdvertisingLite
 HOST,samvinva.info,AdvertisingLite
 HOST,san-spr-01.net,AdvertisingLite
@@ -17562,7 +17408,6 @@ HOST,sbmdsfld.com,AdvertisingLite
 HOST,sbopaitvwpzilp.com,AdvertisingLite
 HOST,sbs-ad.com,AdvertisingLite
 HOST,sbscribeme.com,AdvertisingLite
-HOST,sc-static.net,AdvertisingLite
 HOST,scahqyriepu.com,AdvertisingLite
 HOST,scaledb.com,AdvertisingLite
 HOST,scaner-figy.tk,AdvertisingLite
@@ -17797,9 +17642,6 @@ HOST,seemybucks.com,AdvertisingLite
 HOST,seesaa.jp,AdvertisingLite
 HOST,seethisinaction.com,AdvertisingLite
 HOST,seevolution.com,AdvertisingLite
-HOST,seewhy.com,AdvertisingLite
-HOST,segment.io,AdvertisingLite
-HOST,segmentify.com,AdvertisingLite
 HOST,sehiba.com,AdvertisingLite
 HOST,seitentipp.com,AdvertisingLite
 HOST,seitwert.de,AdvertisingLite
@@ -17886,7 +17728,6 @@ HOST,server.jsecoin.com,AdvertisingLite
 HOST,server1.extra-web.cz,AdvertisingLite
 HOST,server140.com,AdvertisingLite
 HOST,serveraddr.service.kugou.com,AdvertisingLite
-HOST,serverbid.com,AdvertisingLite
 HOST,serverflox.online,AdvertisingLite
 HOST,servestats.com,AdvertisingLite
 HOST,servicegetbook.net,AdvertisingLite
@@ -17986,6 +17827,7 @@ HOST,share.gree.jp,AdvertisingLite
 HOST,share.itraffic.su,AdvertisingLite
 HOST,share.pluso.ru,AdvertisingLite
 HOST,share.static.skyrock.net,AdvertisingLite
+HOST,share.yandex.ru,AdvertisingLite
 HOST,shareaholic.com,AdvertisingLite
 HOST,shareasale.com,AdvertisingLite
 HOST,sharecash.org,AdvertisingLite
@@ -18054,6 +17896,7 @@ HOST,shouxaum.net,AdvertisingLite
 HOST,shouyili.mobi,AdvertisingLite
 HOST,shovewhe.com,AdvertisingLite
 HOST,shovi.frost-electric-supply.com,AdvertisingLite
+HOST,show.1688.com,AdvertisingLite
 HOST,show.9zwang.com,AdvertisingLite
 HOST,show.buzzcity.net,AdvertisingLite
 HOST,showcasead.com,AdvertisingLite
@@ -18351,6 +18194,7 @@ HOST,smart-traffik.com,AdvertisingLite
 HOST,smart-way2.com.cn,AdvertisingLite
 HOST,smart.allocine.fr,AdvertisingLite
 HOST,smart2.allocine.fr,AdvertisingLite
+HOST,smartad.10010.com,AdvertisingLite
 HOST,smartad.ee,AdvertisingLite
 HOST,smartadserver.mgr.consensu.org,AdvertisingLite
 HOST,smartadtags.com,AdvertisingLite
@@ -18363,7 +18207,6 @@ HOST,smartctr.com,AdvertisingLite
 HOST,smartdevicemedia.com,AdvertisingLite
 HOST,smarterhq.io,AdvertisingLite
 HOST,smarterremarketer.net,AdvertisingLite
-HOST,smartlook.com,AdvertisingLite
 HOST,smartocto.com,AdvertisingLite
 HOST,smartoffer.site,AdvertisingLite
 HOST,smartology.co,AdvertisingLite
@@ -18464,7 +18307,6 @@ HOST,social-bookmarking-tools.de,AdvertisingLite
 HOST,social-sb.com,AdvertisingLite
 HOST,social.dw.de,AdvertisingLite
 HOST,social9.com,AdvertisingLite
-HOST,socialannex.com,AdvertisingLite
 HOST,socialbirth.com,AdvertisingLite
 HOST,socialelective.com,AdvertisingLite
 HOST,socialhoney.co,AdvertisingLite
@@ -18488,7 +18330,6 @@ HOST,socialtrack.co,AdvertisingLite
 HOST,socialtrack.net,AdvertisingLite
 HOST,socialtwist.com,AdvertisingLite
 HOST,socialvibe.com,AdvertisingLite
-HOST,sociaplus.com,AdvertisingLite
 HOST,sociatedcounte.info,AdvertisingLite
 HOST,societe.mgr.consensu.org,AdvertisingLite
 HOST,societingna.info,AdvertisingLite
@@ -18503,7 +18344,6 @@ HOST,sodud.com,AdvertisingLite
 HOST,soejklzlwnj.com,AdvertisingLite
 HOST,soeovckk.com,AdvertisingLite
 HOST,sofire.baidu.com,AdvertisingLite
-HOST,sofire.bdstatic.com,AdvertisingLite
 HOST,soflopxl.com,AdvertisingLite
 HOST,soft.jiegeng.com,AdvertisingLite
 HOST,soft4dle.com,AdvertisingLite
@@ -18522,7 +18362,6 @@ HOST,solarmosa.com,AdvertisingLite
 HOST,solihullah.info,AdvertisingLite
 HOST,solocpm.com,AdvertisingLite
 HOST,solutionsadultes.com,AdvertisingLite
-HOST,solutionshindsight.net,AdvertisingLite
 HOST,solutionzip.info,AdvertisingLite
 HOST,somberscarecrow.com,AdvertisingLite
 HOST,sombersurprise.com,AdvertisingLite
@@ -18727,7 +18566,6 @@ HOST,sssyabhje.com,AdvertisingLite
 HOST,ssucvdbxxlibn.com,AdvertisingLite
 HOST,ssypntfmi.com,AdvertisingLite
 HOST,st.ipornia.com,AdvertisingLite
-HOST,stack-sonar.com,AdvertisingLite
 HOST,stackadapt.com,AdvertisingLite
 HOST,stackattacka.com,AdvertisingLite
 HOST,stadsvc.com,AdvertisingLite
@@ -18778,13 +18616,11 @@ HOST,stat.pchome.net,AdvertisingLite
 HOST,stat.pl,AdvertisingLite
 HOST,stat.ringier.cz,AdvertisingLite
 HOST,stat.social,AdvertisingLite
-HOST,stat.tf.360.cn,AdvertisingLite
 HOST,stat.timedg.com,AdvertisingLite
 HOST,stat.ts.cn,AdvertisingLite
 HOST,stat.v.17173.com,AdvertisingLite
 HOST,stat.www.fi,AdvertisingLite
 HOST,stat.xywy.com,AdvertisingLite
-HOST,stat.y.qq.com,AdvertisingLite
 HOST,stat.yunfan.com,AdvertisingLite
 HOST,stat.zbii.com,AdvertisingLite
 HOST,stat.zdnet.com.cn,AdvertisingLite
@@ -18799,10 +18635,8 @@ HOST,stat3.888.ku6.com,AdvertisingLite
 HOST,statcamp.net,AdvertisingLite
 HOST,statcount.com,AdvertisingLite
 HOST,statcounterfree.com,AdvertisingLite
-HOST,statdynamic.com,AdvertisingLite
 HOST,statelead.com,AdvertisingLite
 HOST,statesol.net,AdvertisingLite
-HOST,stathat.com,AdvertisingLite
 HOST,stathound.com,AdvertisingLite
 HOST,static-cnt.bid,AdvertisingLite
 HOST,static-sb.com,AdvertisingLite
@@ -18814,7 +18648,6 @@ HOST,static.addtoany.com,AdvertisingLite
 HOST,static.akacdn.ru,AdvertisingLite
 HOST,static.apptrack.cn,AdvertisingLite
 HOST,static.baixingcdn.com,AdvertisingLite
-HOST,static.beilamusi.com,AdvertisingLite
 HOST,static.bmob.cn,AdvertisingLite
 HOST,static.browsermine.com,AdvertisingLite
 HOST,static.cdn.gtsmobi.com,AdvertisingLite
@@ -18823,10 +18656,8 @@ HOST,static.diditaxi.com.cn,AdvertisingLite
 HOST,static.doublemax.net,AdvertisingLite
 HOST,static.estebull.com,AdvertisingLite
 HOST,static.front.xywy.com,AdvertisingLite
-HOST,static.hotjar.com,AdvertisingLite
 HOST,static.img.imagecdn.cn,AdvertisingLite
 HOST,static.live.nagezan.net,AdvertisingLite
-HOST,static.mackeeper.com,AdvertisingLite
 HOST,static.retirementcommunitiesfyi.com,AdvertisingLite
 HOST,static.sellbuyshop.cn,AdvertisingLite
 HOST,static.smi2.net,AdvertisingLite
@@ -18862,7 +18693,6 @@ HOST,stats.cn.ronghub.com,AdvertisingLite
 HOST,stats.cz,AdvertisingLite
 HOST,stats.de,AdvertisingLite
 HOST,stats.fr,AdvertisingLite
-HOST,stats.guess.tf.360.cn,AdvertisingLite
 HOST,stats.infzm.com,AdvertisingLite
 HOST,stats.lt,AdvertisingLite
 HOST,stats.pflexads.com,AdvertisingLite
@@ -18926,7 +18756,6 @@ HOST,stkqkfhlscmcuh.com,AdvertisingLite
 HOST,stkyqouwanr.com,AdvertisingLite
 HOST,stnetsdk.appstore.vivo.com.cn,AdvertisingLite
 HOST,stnetsdk.vivo.com.cn,AdvertisingLite
-HOST,stnn.adsame.com,AdvertisingLite
 HOST,stoaksie.com,AdvertisingLite
 HOST,stoashou.net,AdvertisingLite
 HOST,stocker.bonnint.net,AdvertisingLite
@@ -19098,7 +18927,6 @@ HOST,svyksa.info,AdvertisingLite
 HOST,sw1block.com,AdvertisingLite
 HOST,sw2block.com,AdvertisingLite
 HOST,swan-swan-goose.com,AdvertisingLite
-HOST,swappit.tapad.com,AdvertisingLite
 HOST,swarmjam.com,AdvertisingLite
 HOST,swbdds.com,AdvertisingLite
 HOST,swc.weather.com.cn,AdvertisingLite
@@ -19193,7 +19021,6 @@ HOST,t.58xs.com,AdvertisingLite
 HOST,t.91dijiu.com,AdvertisingLite
 HOST,t.basictool.vip,AdvertisingLite
 HOST,t.beibeia.top,AdvertisingLite
-HOST,t.dailymail.co.uk,AdvertisingLite
 HOST,t.dgm-au.com,AdvertisingLite
 HOST,t.douyaobuy.com,AdvertisingLite
 HOST,t.geedai.com,AdvertisingLite
@@ -19212,7 +19039,6 @@ HOST,t2.612.com,AdvertisingLite
 HOST,t3nlink.com,AdvertisingLite
 HOST,t4ft.de,AdvertisingLite
 HOST,t8ac8a8f8.jingfeed.com,AdvertisingLite
-HOST,ta.trs.cn,AdvertisingLite
 HOST,ta.yangkeduo.com,AdvertisingLite
 HOST,tab20.com,AdvertisingLite
 HOST,tabex.sopharma.bg,AdvertisingLite
@@ -19233,7 +19059,6 @@ HOST,tag4arm.com,AdvertisingLite
 HOST,tagbucket.cc,AdvertisingLite
 HOST,tagcade.com,AdvertisingLite
 HOST,tagcdn.com,AdvertisingLite
-HOST,tagcommander.com,AdvertisingLite
 HOST,tagdelivery.com,AdvertisingLite
 HOST,taggify.net,AdvertisingLite
 HOST,tagifydiageo.com,AdvertisingLite
@@ -19251,7 +19076,6 @@ HOST,taichi.51y5.net,AdvertisingLite
 HOST,taihe2002.cn,AdvertisingLite
 HOST,tailorcave.com,AdvertisingLite
 HOST,tailsweep.com,AdvertisingLite
-HOST,tailtarget.com,AdvertisingLite
 HOST,tainiesonline.pw,AdvertisingLite
 HOST,taiphaib.net,AdvertisingLite
 HOST,takmuany.com,AdvertisingLite
@@ -19277,13 +19101,9 @@ HOST,taotu001.com,AdvertisingLite
 HOST,taou.cn,AdvertisingLite
 HOST,taowjygwtm.com,AdvertisingLite
 HOST,taozgpkjzpdtgr.com,AdvertisingLite
-HOST,tapad.com,AdvertisingLite
 HOST,tapffdskgjr.com,AdvertisingLite
-HOST,tapfiliate.com,AdvertisingLite
-HOST,tapinfluence.com,AdvertisingLite
 HOST,tapnative.com,AdvertisingLite
 HOST,taps.io,AdvertisingLite
-HOST,tapstream.com,AdvertisingLite
 HOST,tardangro.com,AdvertisingLite
 HOST,targaubs.com,AdvertisingLite
 HOST,target.vivid.com,AdvertisingLite
@@ -19383,10 +19203,7 @@ HOST,technical-service.net,AdvertisingLite
 HOST,technorati.com,AdvertisingLite
 HOST,technoratimedia.com,AdvertisingLite
 HOST,techsolutions.com.tw,AdvertisingLite
-HOST,techweb.adsame.com,AdvertisingLite
-HOST,techweb.iv.adsame.com,AdvertisingLite
 HOST,tecslide.com,AdvertisingLite
-HOST,ted.dailymail.co.uk,AdvertisingLite
 HOST,tedioustooth.com,AdvertisingLite
 HOST,tedropkinthenligh.pro,AdvertisingLite
 HOST,teemacfznt.com,AdvertisingLite
@@ -19428,7 +19245,6 @@ HOST,teqhllxidowmi.com,AdvertisingLite
 HOST,terabytemedia.com,AdvertisingLite
 HOST,teracent.net,AdvertisingLite
 HOST,teracreative.com,AdvertisingLite
-HOST,tercabilis.info,AdvertisingLite
 HOST,tercept.com,AdvertisingLite
 HOST,terethat.ru,AdvertisingLite
 HOST,terorie.com,AdvertisingLite
@@ -19738,7 +19554,6 @@ HOST,tongji.miercn.com,AdvertisingLite
 HOST,tongji.southmoney.com,AdvertisingLite
 HOST,tongji.tt.shouji56.com,AdvertisingLite
 HOST,tongji.wlongchina.com,AdvertisingLite
-HOST,tongji.xinmin.cn,AdvertisingLite
 HOST,tongjiyu.com,AdvertisingLite
 HOST,tonsterandhantan.info,AdvertisingLite
 HOST,tonvkjxfovo.com,AdvertisingLite
@@ -19859,9 +19674,7 @@ HOST,tracdelight.io,AdvertisingLite
 HOST,trace-2000.com,AdvertisingLite
 HOST,trace.events,AdvertisingLite
 HOST,trace.m1905.cn,AdvertisingLite
-HOST,trace.rtbasia.com,AdvertisingLite
 HOST,trace.ynet.com,AdvertisingLite
-HOST,trace2.rtbasia.com,AdvertisingLite
 HOST,traceadmanager.com,AdvertisingLite
 HOST,traceless.me,AdvertisingLite
 HOST,tracelytics.com,AdvertisingLite
@@ -19881,8 +19694,6 @@ HOST,track.effiliation.com,AdvertisingLite
 HOST,track.laredoute.fr,AdvertisingLite
 HOST,track.mypcbackup.com,AdvertisingLite
 HOST,track.rediff.com,AdvertisingLite
-HOST,track.tiara.daum.net,AdvertisingLite
-HOST,track.tiara.kakao.com,AdvertisingLite
 HOST,track.tkbo.com,AdvertisingLite
 HOST,track.totalav.com,AdvertisingLite
 HOST,track.xtrasize.nl,AdvertisingLite
@@ -19900,7 +19711,6 @@ HOST,trackdiscovery.net,AdvertisingLite
 HOST,trackeame.com,AdvertisingLite
 HOST,trackedlink.net,AdvertisingLite
 HOST,trackedweb.net,AdvertisingLite
-HOST,tracker.ai.xiaomi.com,AdvertisingLite
 HOST,tracker.stats.in.th,AdvertisingLite
 HOST,tracker.tgbus.com,AdvertisingLite
 HOST,trackercollect.ddxq.mobi,AdvertisingLite
@@ -19924,8 +19734,6 @@ HOST,tracking.practicefusion.com,AdvertisingLite
 HOST,tracking.sembox.it,AdvertisingLite
 HOST,tracking.skyword.com,AdvertisingLite
 HOST,tracking.to,AdvertisingLite
-HOST,tracking.unrealengine.com,AdvertisingLite
-HOST,tracking.v.tf.360.cn,AdvertisingLite
 HOST,tracking.worldmedia.net,AdvertisingLite
 HOST,tracking100.com,AdvertisingLite
 HOST,tracking101.com,AdvertisingLite
@@ -20089,7 +19897,6 @@ HOST,trkjmp.com,AdvertisingLite
 HOST,trklnks.com,AdvertisingLite
 HOST,trklvs.com,AdvertisingLite
 HOST,trkme.net,AdvertisingLite
-HOST,trkn.us,AdvertisingLite
 HOST,trkpointcloud.com,AdvertisingLite
 HOST,trkrdel.com,AdvertisingLite
 HOST,trks.us,AdvertisingLite
@@ -20103,7 +19910,6 @@ HOST,troytempest.com,AdvertisingLite
 HOST,trroawdnmt.com,AdvertisingLite
 HOST,trs.cn,AdvertisingLite
 HOST,trtl.ws,AdvertisingLite
-HOST,tru.am,AdvertisingLite
 HOST,truconversion.com,AdvertisingLite
 HOST,true2file.com,AdvertisingLite
 HOST,truefilen32.com,AdvertisingLite
@@ -20123,7 +19929,6 @@ HOST,trustarc.com,AdvertisingLite
 HOST,trustedadserver.com,AdvertisingLite
 HOST,trw12.com,AdvertisingLite
 HOST,trwbkkxk.com,AdvertisingLite
-HOST,try.abtasty.com,AdvertisingLite
 HOST,try9.com,AdvertisingLite
 HOST,trymynewspirit.com,AdvertisingLite
 HOST,trys5.com,AdvertisingLite
@@ -20152,7 +19957,6 @@ HOST,tswxyvxm.com,AdvertisingLite
 HOST,tsyndicate.com,AdvertisingLite
 HOST,tszritnomuy.com,AdvertisingLite
 HOST,tt.douyaobuy.com,AdvertisingLite
-HOST,tt114.net,AdvertisingLite
 HOST,tt123.hao0202.com,AdvertisingLite
 HOST,ttdtuwbxgyveg.com,AdvertisingLite
 HOST,ttgazjzsdotiy.com,AdvertisingLite
@@ -20280,7 +20084,6 @@ HOST,tvkgdonh.com,AdvertisingLite
 HOST,tvmzvqoudtj.com,AdvertisingLite
 HOST,tvnqeshbs.com,AdvertisingLite
 HOST,tvopcxtf.com,AdvertisingLite
-HOST,tvpixel.com,AdvertisingLite
 HOST,tvprocessing.com,AdvertisingLite
 HOST,tvriqjez.com,AdvertisingLite
 HOST,tvrom.cn,AdvertisingLite
@@ -20290,7 +20093,7 @@ HOST,tvvnxcwqwzv.com,AdvertisingLite
 HOST,tvvozxml.com,AdvertisingLite
 HOST,tvxpwhnrhsyfj.com,AdvertisingLite
 HOST,tvzhe.com,AdvertisingLite
-HOST,tw.cx,AdvertisingLite
+HOST,tw.rd.yahoo.com,AdvertisingLite
 HOST,twackle.com,AdvertisingLite
 HOST,twcount.com,AdvertisingLite
 HOST,twcouponcenter.com,AdvertisingLite
@@ -20471,7 +20274,6 @@ HOST,ug.snssdk.com,AdvertisingLite
 HOST,ugahbedypf.com,AdvertisingLite
 HOST,ugaral.com,AdvertisingLite
 HOST,ugbadcqsqep.com,AdvertisingLite
-HOST,ugdturner.com,AdvertisingLite
 HOST,uggepqevz.com,AdvertisingLite
 HOST,uggvuuquxj.com,AdvertisingLite
 HOST,ughdqpwtfabsqg.com,AdvertisingLite
@@ -20794,7 +20596,6 @@ HOST,uukqisdwolzsjd.com,AdvertisingLite
 HOST,uulvtpbx.com,AdvertisingLite
 HOST,uunak.cn,AdvertisingLite
 HOST,uunriutbi.com,AdvertisingLite
-HOST,uusee.adsame.com,AdvertisingLite
 HOST,uusftafycvolbk.com,AdvertisingLite
 HOST,uux79.com,AdvertisingLite
 HOST,uuxnwoevyb.com,AdvertisingLite
@@ -20872,7 +20673,6 @@ HOST,v.originz.cn,AdvertisingLite
 HOST,v.qhruixin.cn,AdvertisingLite
 HOST,v.qudwrj.cn,AdvertisingLite
 HOST,v.sixiuwl.cn,AdvertisingLite
-HOST,v.tf.360.cn,AdvertisingLite
 HOST,v.u22l.cc,AdvertisingLite
 HOST,v.uc.cn,AdvertisingLite
 HOST,v.xi666.com,AdvertisingLite
@@ -20882,10 +20682,8 @@ HOST,v0.stat.ku6.com,AdvertisingLite
 HOST,v1.stat.ku6.com,AdvertisingLite
 HOST,v11media.com,AdvertisingLite
 HOST,v12group.com,AdvertisingLite
-HOST,v13-6173431.z.irs01.com,AdvertisingLite
 HOST,v16.56.com,AdvertisingLite
 HOST,v1n7c.com,AdvertisingLite
-HOST,v2.gdt.qq.com,AdvertisingLite
 HOST,v2.phb123.com,AdvertisingLite
 HOST,v2.stat.ku6.com,AdvertisingLite
 HOST,v2cigs.com,AdvertisingLite
@@ -20927,7 +20725,6 @@ HOST,vapedia.com,AdvertisingLite
 HOST,vapgfhsecbit.com,AdvertisingLite
 HOST,variablefitness.com,AdvertisingLite
 HOST,variti.net,AdvertisingLite
-HOST,vars.hotjar.com,AdvertisingLite
 HOST,vartoken.com,AdvertisingLite
 HOST,vasfxpribls.com,AdvertisingLite
 HOST,vashoot.com,AdvertisingLite
@@ -20964,7 +20761,6 @@ HOST,vdacizdywoe.com,AdvertisingLite
 HOST,vdains.info,AdvertisingLite
 HOST,vdbasihbxwea.com,AdvertisingLite
 HOST,vdbhe7ti.com,AdvertisingLite
-HOST,vdcci.adsame.com,AdvertisingLite
 HOST,vdfoejtqimcgog.com,AdvertisingLite
 HOST,vdhufs.com,AdvertisingLite
 HOST,vdna-assets.com,AdvertisingLite
@@ -21092,7 +20888,6 @@ HOST,videoegg.com,AdvertisingLite
 HOST,videohub.com,AdvertisingLite
 HOST,videoindigen.com,AdvertisingLite
 HOST,videologygroup.com,AdvertisingLite
-HOST,videoplayerhub.com,AdvertisingLite
 HOST,videoplaza.com,AdvertisingLite
 HOST,videoplaza.tv,AdvertisingLite
 HOST,videoroll.net,AdvertisingLite
@@ -21133,6 +20928,7 @@ HOST,vip.catcs.cn,AdvertisingLite
 HOST,vip.pai76.com,AdvertisingLite
 HOST,vip.winfisc.com,AdvertisingLite
 HOST,vipcpms.com,AdvertisingLite
+HOST,vipdn123.blackapplehost.com,AdvertisingLite
 HOST,vipwm.cc,AdvertisingLite
 HOST,vira.ru,AdvertisingLite
 HOST,viral782.com,AdvertisingLite
@@ -21292,6 +21088,7 @@ HOST,voodooalerts.com,AdvertisingLite
 HOST,voqdswwgrheo.com,AdvertisingLite
 HOST,voqkuiowjtkwgc.com,AdvertisingLite
 HOST,vortex-win-sandbox.data.microsoft.com,AdvertisingLite
+HOST,votes.buzz.yahoo.com,AdvertisingLite
 HOST,votistics.com,AdvertisingLite
 HOST,vounoany.net,AdvertisingLite
 HOST,vouzgwau.com,AdvertisingLite
@@ -21338,7 +21135,6 @@ HOST,vqkkbbivznoso.com,AdvertisingLite
 HOST,vqmdezgkkklcc.com,AdvertisingLite
 HOST,vqsggzvcaujh.com,AdvertisingLite
 HOST,vqzqkhumdad.com,AdvertisingLite
-HOST,vr.gdt.qq.com,AdvertisingLite
 HOST,vrewpywootyu.com,AdvertisingLite
 HOST,vriwjpzvh.com,AdvertisingLite
 HOST,vrmuyscnqgsg.com,AdvertisingLite
@@ -21366,7 +21162,6 @@ HOST,vsupeokq.com,AdvertisingLite
 HOST,vswvbbegnyxxx.com,AdvertisingLite
 HOST,vsyqexksz.com,AdvertisingLite
 HOST,vtbyvtmabpclx.com,AdvertisingLite
-HOST,vtechweb.adsame.com,AdvertisingLite
 HOST,vtemaaftwexu.com,AdvertisingLite
 HOST,vtfdfdldethe.com,AdvertisingLite
 HOST,vtgcvsmzxiyoz.com,AdvertisingLite
@@ -21459,7 +21254,6 @@ HOST,w3exit.com,AdvertisingLite
 HOST,w4.com,AdvertisingLite
 HOST,w4statistics.info,AdvertisingLite
 HOST,w55c.net,AdvertisingLite
-HOST,w88.espn.com,AdvertisingLite
 HOST,w9statistics.info,AdvertisingLite
 HOST,wa4etw9l.top,AdvertisingLite
 HOST,waavnpkn.com,AdvertisingLite
@@ -21827,6 +21621,7 @@ HOST,widgets.fccinteractive.com,AdvertisingLite
 HOST,widgets.fie.futurecdn.net,AdvertisingLite
 HOST,widgets.getpocket.com,AdvertisingLite
 HOST,widgets.itaringa.net,AdvertisingLite
+HOST,widgets.itunes.apple.com,AdvertisingLite
 HOST,widgets.junction.co.za,AdvertisingLite
 HOST,widgets.lendingtree.com,AdvertisingLite
 HOST,widgets.mobilelocalnews.com,AdvertisingLite
@@ -21907,7 +21702,6 @@ HOST,wlrzptntiqez.com,AdvertisingLite
 HOST,wlszodcfwqk.com,AdvertisingLite
 HOST,wlwootzzijp.com,AdvertisingLite
 HOST,wlzdghlzjewbwv.com,AdvertisingLite
-HOST,wm.makeding.com,AdvertisingLite
 HOST,wm.yololike.space,AdvertisingLite
 HOST,wma.io,AdvertisingLite
 HOST,wmaqrkguf.com,AdvertisingLite
@@ -21954,9 +21748,7 @@ HOST,wonderpush.com,AdvertisingLite
 HOST,woobox.com,AdvertisingLite
 HOST,wood-pen.com,AdvertisingLite
 HOST,woopra-ns.com,AdvertisingLite
-HOST,woopra.com,AdvertisingLite
 HOST,wootmedia.net,AdvertisingLite
-HOST,wootric.com,AdvertisingLite
 HOST,wordego.com,AdvertisingLite
 HOST,workably.club,AdvertisingLite
 HOST,worlddatinghere.com,AdvertisingLite
@@ -22018,7 +21810,6 @@ HOST,wroclawski.com.pl,AdvertisingLite
 HOST,wrpmyymqowytz.com,AdvertisingLite
 HOST,wrxivlclw.com,AdvertisingLite
 HOST,ws.browsermine.com,AdvertisingLite
-HOST,ws2.hbssjd.cn,AdvertisingLite
 HOST,wsd.guonongllc.com,AdvertisingLite
 HOST,wsds.cn,AdvertisingLite
 HOST,wsemqlxmmhp.com,AdvertisingLite
@@ -22096,7 +21887,6 @@ HOST,www.111ol.com,AdvertisingLite
 HOST,www.11599jgj.com,AdvertisingLite
 HOST,www.1990tu.com,AdvertisingLite
 HOST,www.3peaks.co.jp,AdvertisingLite
-HOST,www.4009997658.com,AdvertisingLite
 HOST,www.56yk.com,AdvertisingLite
 HOST,www.61677.com,AdvertisingLite
 HOST,www.7ldou.com,AdvertisingLite
@@ -22104,11 +21894,9 @@ HOST,www.83692.com,AdvertisingLite
 HOST,www.8jzw.com,AdvertisingLite
 HOST,www.9llm.com,AdvertisingLite
 HOST,www.aabbttuu.com,AdvertisingLite
-HOST,www.abbyychina.com,AdvertisingLite
 HOST,www.acquisizionevideo.com,AdvertisingLite
 HOST,www.actiagroup.com,AdvertisingLite
 HOST,www.adm668.com,AdvertisingLite
-HOST,www.adsame.com,AdvertisingLite
 HOST,www.advancesrl.eu,AdvertisingLite
 HOST,www.aerreravasi.com,AdvertisingLite
 HOST,www.airsonett.se,AdvertisingLite
@@ -22121,13 +21909,9 @@ HOST,www.arkinsoftware.in,AdvertisingLite
 HOST,www.atousoft.com,AdvertisingLite
 HOST,www.authedwebmine.cz,AdvertisingLite
 HOST,www.baidujs.vip,AdvertisingLite
-HOST,www.bartender.cc,AdvertisingLite
+HOST,www.baidushifen.com,AdvertisingLite
 HOST,www.bcservice.it,AdvertisingLite
 HOST,www.besocial.online,AdvertisingLite
-HOST,www.betterzip.net,AdvertisingLite
-HOST,www.betterzipcn.com,AdvertisingLite
-HOST,www.beyondcompare.cc,AdvertisingLite
-HOST,www.bingdianhuanyuan.cn,AdvertisingLite
 HOST,www.brafsc.top,AdvertisingLite
 HOST,www.brightadnetwork.com,AdvertisingLite
 HOST,www.bsrkt.com,AdvertisingLite
@@ -22136,19 +21920,15 @@ HOST,www.ceisystems.it,AdvertisingLite
 HOST,www.cellularbeton.it,AdvertisingLite
 HOST,www.cerquasas.it,AdvertisingLite
 HOST,www.chapesx.site,AdvertisingLite
-HOST,www.chemdraw.com.cn,AdvertisingLite
 HOST,www.chiaperottipaolo.it,AdvertisingLite
 HOST,www.cifor.com,AdvertisingLite
 HOST,www.cm-analysis.com,AdvertisingLite
 HOST,www.cmmob.cn,AdvertisingLite
-HOST,www.codesoftchina.com,AdvertisingLite
 HOST,www.coinimp.com,AdvertisingLite
 HOST,www.coinimp.net,AdvertisingLite
 HOST,www.coloritpak.by,AdvertisingLite
 HOST,www.consumeralternatives.org,AdvertisingLite
-HOST,www.coreldrawchina.com,AdvertisingLite
 HOST,www.cortesidesign.com,AdvertisingLite
-HOST,www.crossoverchina.com,AdvertisingLite
 HOST,www.cryptonoter.com,AdvertisingLite
 HOST,www.datasecu.download,AdvertisingLite
 HOST,www.del-marine.com,AdvertisingLite
@@ -22158,8 +21938,6 @@ HOST,www.donneuropa.it,AdvertisingLite
 HOST,www.downloaddirect.com,AdvertisingLite
 HOST,www.drteachme.com,AdvertisingLite
 HOST,www.duote.com,AdvertisingLite
-HOST,www.easyrecoverychina.com,AdvertisingLite
-HOST,www.ediuschina.com,AdvertisingLite
 HOST,www.eivamos.com,AdvertisingLite
 HOST,www.eltrafiko.com,AdvertisingLite
 HOST,www.emrlogistics.com,AdvertisingLite
@@ -22173,11 +21951,8 @@ HOST,www.fasadobygg.com,AdvertisingLite
 HOST,www.feiyang163.com,AdvertisingLite
 HOST,www.fgmtv.org,AdvertisingLite
 HOST,www.fiduciariobajio.com.mx,AdvertisingLite
-HOST,www.fjlqqc.com,AdvertisingLite
-HOST,www.flash.cn,AdvertisingLite
 HOST,www.flipf.cn,AdvertisingLite
 HOST,www.flowtec.com.br,AdvertisingLite
-HOST,www.flstudiochina.com,AdvertisingLite
 HOST,www.fotoidea.com,AdvertisingLite
 HOST,www.freecontent.bid,AdvertisingLite
 HOST,www.freecontent.date,AdvertisingLite
@@ -22196,11 +21971,8 @@ HOST,www.geakr.com,AdvertisingLite
 HOST,www.gennaroespositomilano.it,AdvertisingLite
 HOST,www.gmcjjh.org,AdvertisingLite
 HOST,www.gold-city.it,AdvertisingLite
-HOST,www.googletagmanager.com,AdvertisingLite
 HOST,www.grjs01.com,AdvertisingLite
-HOST,www.growingio.com,AdvertisingLite
 HOST,www.guanyitanggy.com,AdvertisingLite
-HOST,www.guitarpro.cc,AdvertisingLite
 HOST,www.hausnet.ru,AdvertisingLite
 HOST,www.hitekshop.vn,AdvertisingLite
 HOST,www.hjaoopoa.top,AdvertisingLite
@@ -22209,20 +21981,14 @@ HOST,www.hostcontent.live,AdvertisingLite
 HOST,www.hostingcloud.party,AdvertisingLite
 HOST,www.hostingcloud.racing,AdvertisingLite
 HOST,www.hostingcloud.science,AdvertisingLite
-HOST,www.huishenghuiying.com.cn,AdvertisingLite
 HOST,www.hxcav77.com,AdvertisingLite
-HOST,www.hypersnap.net,AdvertisingLite
-HOST,www.iconworkshop.cn,AdvertisingLite
 HOST,www.icybrand.eu,AdvertisingLite
 HOST,www.ilkwork.com,AdvertisingLite
-HOST,www.imindmap.cc,AdvertisingLite
 HOST,www.infra.by,AdvertisingLite
 HOST,www.iscrv.com,AdvertisingLite
 HOST,www.isitone.com,AdvertisingLite
 HOST,www.jazdoxthxiv.com,AdvertisingLite
 HOST,www.jcmarcadolib.com,AdvertisingLite
-HOST,www.jihehuaban.com.cn,AdvertisingLite
-HOST,www.jiubuhua.com,AdvertisingLite
 HOST,www.jiudianxing.cn,AdvertisingLite
 HOST,www.jiudianxing.com,AdvertisingLite
 HOST,www.joomlalivechat.com,AdvertisingLite
@@ -22230,14 +21996,11 @@ HOST,www.jqassets.download,AdvertisingLite
 HOST,www.jqcdn.download,AdvertisingLite
 HOST,www.jquery-cdn.download,AdvertisingLite
 HOST,www.jqwww.download,AdvertisingLite
-HOST,www.jscoinminer.com,AdvertisingLite
 HOST,www.jshonghuadq.com,AdvertisingLite
 HOST,www.jwmwtcmexc.com,AdvertisingLite
 HOST,www.kanjiantu.com,AdvertisingLite
 HOST,www.kanshuapp.com,AdvertisingLite
 HOST,www.kcta.or.kr,AdvertisingLite
-HOST,www.keyshot.cc,AdvertisingLite
-HOST,www.kingdeecn.cn,AdvertisingLite
 HOST,www.kj1p.com,AdvertisingLite
 HOST,www.kjbbc.net,AdvertisingLite
 HOST,www.kngcjx.com,AdvertisingLite
@@ -22248,25 +22011,16 @@ HOST,www.lifelabs.vn,AdvertisingLite
 HOST,www.lightminer.co,AdvertisingLite
 HOST,www.liteapp.mobi,AdvertisingLite
 HOST,www.litra.com.mk,AdvertisingLite
-HOST,www.logoshejishi.com,AdvertisingLite
 HOST,www.lostartofbeingadame.com,AdvertisingLite
 HOST,www.lowes-pianos-and-organs.com,AdvertisingLite
 HOST,www.lyzgs.com,AdvertisingLite
 HOST,www.m-barati.de,AdvertisingLite
-HOST,www.mairuan.cn,AdvertisingLite
-HOST,www.mairuan.com,AdvertisingLite
-HOST,www.mairuan.com.cn,AdvertisingLite
-HOST,www.mairuan.net,AdvertisingLite
-HOST,www.mairuanwang.com,AdvertisingLite
-HOST,www.makeding.com,AdvertisingLite
 HOST,www.makohela.tk,AdvertisingLite
 HOST,www.marinoderosas.com,AdvertisingLite
 HOST,www.marss.eu,AdvertisingLite
-HOST,www.mathtype.cn,AdvertisingLite
 HOST,www.media.net,AdvertisingLite
 HOST,www.meipian7.cn,AdvertisingLite
 HOST,www.milardi.it,AdvertisingLite
-HOST,www.mindmanager.cc,AdvertisingLite
 HOST,www.mmnetwork.mobi,AdvertisingLite
 HOST,www.mondoperaio.net,AdvertisingLite
 HOST,www.monero-miner.com,AdvertisingLite
@@ -22274,13 +22028,9 @@ HOST,www.monkeyminer.net,AdvertisingLite
 HOST,www.montacarichi.it,AdvertisingLite
 HOST,www.motivacionyrelajacion.com,AdvertisingLite
 HOST,www.moviedownloader.net,AdvertisingLite
-HOST,www.mycleanmymac.com,AdvertisingLite
-HOST,www.nicelabel.cc,AdvertisingLite
 HOST,www.notaverde.com,AdvertisingLite
 HOST,www.nothingcompares.co.uk,AdvertisingLite
 HOST,www.notmining.org,AdvertisingLite
-HOST,www.ntfsformac.cc,AdvertisingLite
-HOST,www.ntfsformac.cn,AdvertisingLite
 HOST,www.nuvon.com,AdvertisingLite
 HOST,www.obyz.de,AdvertisingLite
 HOST,www.offerent.com,AdvertisingLite
@@ -22289,15 +22039,12 @@ HOST,www.ohiomm.com,AdvertisingLite
 HOST,www.oiluk.net,AdvertisingLite
 HOST,www.ostsee-schnack.de,AdvertisingLite
 HOST,www.outlinearray.com,AdvertisingLite
-HOST,www.overturechina.com,AdvertisingLite
 HOST,www.owueis.com,AdvertisingLite
 HOST,www.panazan.ro,AdvertisingLite
-HOST,www.pdfexpert.cc,AdvertisingLite
 HOST,www.perupuntocom.com,AdvertisingLite
 HOST,www.petpleasers.ca,AdvertisingLite
 HOST,www.pflexads.com,AdvertisingLite
 HOST,www.pgathailand.com,AdvertisingLite
-HOST,www.photozoomchina.com,AdvertisingLite
 HOST,www.pieiron.co.uk,AdvertisingLite
 HOST,www.pj38330.bet,AdvertisingLite
 HOST,www.pj39330.bet,AdvertisingLite
@@ -22307,7 +22054,6 @@ HOST,www.professionalblackbook.com,AdvertisingLite
 HOST,www.profill-smd.com,AdvertisingLite
 HOST,www.propan.ru,AdvertisingLite
 HOST,www.purplehorses.net,AdvertisingLite
-HOST,www.qinchugudao.com,AdvertisingLite
 HOST,www.racingandclassic.com,AdvertisingLite
 HOST,www.rangzhuai.com,AdvertisingLite
 HOST,www.realinnovation.com,AdvertisingLite
@@ -22328,7 +22074,6 @@ HOST,www.scantanzania.com,AdvertisingLite
 HOST,www.seal-technicsag.ch,AdvertisingLite
 HOST,www.secondome.com,AdvertisingLite
 HOST,www.secretchina.com,AdvertisingLite
-HOST,www.shankejingling.com,AdvertisingLite
 HOST,www.shenyun.com,AdvertisingLite
 HOST,www.shenyunperformingarts.org,AdvertisingLite
 HOST,www.sieltre.it,AdvertisingLite
@@ -22341,13 +22086,11 @@ HOST,www.sonnoli.com,AdvertisingLite
 HOST,www.sparechange.io,AdvertisingLite
 HOST,www.spris.com,AdvertisingLite
 HOST,www.ssstuitui1999.com,AdvertisingLite
-HOST,www.stack-sonar.com,AdvertisingLite
 HOST,www.star-media.cn,AdvertisingLite
 HOST,www.studiochiarelli.eu,AdvertisingLite
 HOST,www.studiolegaleabbruzzese.com,AdvertisingLite
 HOST,www.super8service.de,AdvertisingLite
 HOST,www.t-gas.co.uk,AdvertisingLite
-HOST,www.talkingdata.com,AdvertisingLite
 HOST,www.tdms.saglik.gov.tr,AdvertisingLite
 HOST,www.technix.it,AdvertisingLite
 HOST,www.terethat.ru,AdvertisingLite
@@ -22363,7 +22106,6 @@ HOST,www.two-of-us.at,AdvertisingLite
 HOST,www.unicaitaly.it,AdvertisingLite
 HOST,www.uriyuri.com,AdvertisingLite
 HOST,www.usaenterprise.com,AdvertisingLite
-HOST,www.vegaschina.cn,AdvertisingLite
 HOST,www.vertourmer.com,AdvertisingLite
 HOST,www.vinyljazzrecords.com,AdvertisingLite
 HOST,www.vipcpms.com,AdvertisingLite
@@ -22387,19 +22129,14 @@ HOST,www.wyroki.eu,AdvertisingLite
 HOST,www.xingchenjia.com,AdvertisingLite
 HOST,www.xinsheng.net,AdvertisingLite
 HOST,www.xiruz.kit.net,AdvertisingLite
-HOST,www.xmindchina.net,AdvertisingLite
-HOST,www.xshellcn.com,AdvertisingLite
 HOST,www.xsl280.com,AdvertisingLite
 HOST,www.xsl281.com,AdvertisingLite
-HOST,www.yuanchengxiezuo.com,AdvertisingLite
 HOST,www.ywvcomputerprocess.info,AdvertisingLite
 HOST,www.z8o.cn,AdvertisingLite
 HOST,www.zatzy.com,AdvertisingLite
-HOST,www.zbrushcn.com,AdvertisingLite
 HOST,www.zctei.com,AdvertisingLite
 HOST,www.zhengjian.org,AdvertisingLite
 HOST,www.zhuichaguoji.org,AdvertisingLite
-HOST,www.zhzzx.com,AdvertisingLite
 HOST,www.zjsyawqj.cn,AdvertisingLite
 HOST,www.zyxyfy.com,AdvertisingLite
 HOST,www2.adfreetv.ch,AdvertisingLite
@@ -22509,7 +22246,6 @@ HOST,xbxcwhtgx.com,AdvertisingLite
 HOST,xbynkkqi.com,AdvertisingLite
 HOST,xbzakxofyhdy.com,AdvertisingLite
 HOST,xbzwwsagli.com,AdvertisingLite
-HOST,xcar.adsame.com,AdvertisingLite
 HOST,xcbteuhokmcj.com,AdvertisingLite
 HOST,xcelltech.com,AdvertisingLite
 HOST,xcelsiusadserver.com,AdvertisingLite
@@ -22595,13 +22331,6 @@ HOST,xhlrlyygx.com,AdvertisingLite
 HOST,xhnt.snqrk.cn,AdvertisingLite
 HOST,xhstxnpemardz.com,AdvertisingLite
 HOST,xi9p.com,AdvertisingLite
-HOST,xia.abbyychina.com,AdvertisingLite
-HOST,xia.bartender.cc,AdvertisingLite
-HOST,xia.easyrecoverychina.com,AdvertisingLite
-HOST,xia.mathtype.cn,AdvertisingLite
-HOST,xia.mycleanmymac.com,AdvertisingLite
-HOST,xia.ntfsformac.cn,AdvertisingLite
-HOST,xia.xshellcn.com,AdvertisingLite
 HOST,xiamiss.wap.xsbiquge.com,AdvertisingLite
 HOST,xiankandy.com,AdvertisingLite
 HOST,xiaocai-rookie.info,AdvertisingLite
@@ -22623,7 +22352,6 @@ HOST,xineday.com,AdvertisingLite
 HOST,xing-share.com,AdvertisingLite
 HOST,xing678.com,AdvertisingLite
 HOST,xingmengxia.cn,AdvertisingLite
-HOST,xinhuanet.adsame.com,AdvertisingLite
 HOST,xinkuaiyu.com,AdvertisingLite
 HOST,xinshengchuanmei.cn,AdvertisingLite
 HOST,xinyikeji.red,AdvertisingLite
@@ -22777,7 +22505,6 @@ HOST,xrpcbukuwdvkc.com,AdvertisingLite
 HOST,xrsfwclojycu.com,AdvertisingLite
 HOST,xruuohzpxmmw.com,AdvertisingLite
 HOST,xrvyetdriwzp.com,AdvertisingLite
-HOST,xs.gdt.qq.com,AdvertisingLite
 HOST,xs.mochiads.com,AdvertisingLite
 HOST,xs.searchacg.org,AdvertisingLite
 HOST,xsapp.cdn.bcebos.com,AdvertisingLite
@@ -22919,7 +22646,7 @@ HOST,yallarec.com,AdvertisingLite
 HOST,yamanoha.com,AdvertisingLite
 HOST,yanhao.red,AdvertisingLite
 HOST,yanskweqyuma.com,AdvertisingLite
-HOST,yaolan.adsame.com,AdvertisingLite
+HOST,yap.yahoo.com,AdvertisingLite
 HOST,yardr.net,AdvertisingLite
 HOST,yashi.com,AdvertisingLite
 HOST,yatab.net,AdvertisingLite
@@ -23139,8 +22866,6 @@ HOST,yottacash.com,AdvertisingLite
 HOST,yottos.com,AdvertisingLite
 HOST,youbet8.com,AdvertisingLite
 HOST,youbora.com,AdvertisingLite
-HOST,youborafds01.com,AdvertisingLite
-HOST,youboranqs01.com,AdvertisingLite
 HOST,yougube.com,AdvertisingLite
 HOST,youhuiguan.com,AdvertisingLite
 HOST,youlamedia.com,AdvertisingLite
@@ -23183,6 +22908,7 @@ HOST,yqcmuxkd.com,AdvertisingLite
 HOST,yqecjuoxiquvr.com,AdvertisingLite
 HOST,yqezqofkb1nnmz.com,AdvertisingLite
 HOST,yqkxutfjzbdbml.com,AdvertisingLite
+HOST,yql.yahoo.com,AdvertisingLite
 HOST,yqmhrvvlbm.com,AdvertisingLite
 HOST,yqmzhilyjzw.com,AdvertisingLite
 HOST,yr9n47004g.com,AdvertisingLite
@@ -23327,7 +23053,6 @@ HOST,yzyalgnxo.com,AdvertisingLite
 HOST,yzytjgdrz.com,AdvertisingLite
 HOST,yzyycjzfkpveu.com,AdvertisingLite
 HOST,yzzvsnbten.com,AdvertisingLite
-HOST,z.irs01.com,AdvertisingLite
 HOST,z.opmnstr.com,AdvertisingLite
 HOST,z0252.x2jpz.xyz,AdvertisingLite
 HOST,z1.cnywst.com,AdvertisingLite
@@ -23395,7 +23120,6 @@ HOST,zcwjasfrog.com,AdvertisingLite
 HOST,zcyclbncgubccl.com,AdvertisingLite
 HOST,zd6789.com,AdvertisingLite
 HOST,zdajdudqfq.com,AdvertisingLite
-HOST,zdbb.net,AdvertisingLite
 HOST,zddxlih.com,AdvertisingLite
 HOST,zdgmhsahttsj.com,AdvertisingLite
 HOST,zdhnepeadrwetg.com,AdvertisingLite
@@ -23596,7 +23320,6 @@ HOST,zompmedia.com,AdvertisingLite
 HOST,zomsfhgj.com,AdvertisingLite
 HOST,zonealta.com,AdvertisingLite
 HOST,zonhpljclov.com,AdvertisingLite
-HOST,zononi.com,AdvertisingLite
 HOST,zontera.com,AdvertisingLite
 HOST,zoocauvo.net,AdvertisingLite
 HOST,zoofaupt.net,AdvertisingLite
@@ -23645,7 +23368,6 @@ HOST,zqnfvoucjscjmq.com,AdvertisingLite
 HOST,zqqyhcqf.com,AdvertisingLite
 HOST,zqseasmu.com,AdvertisingLite
 HOST,zqswmyzlkcvrtu.com,AdvertisingLite
-HOST,zqtk.net,AdvertisingLite
 HOST,zqxmeahcm.com,AdvertisingLite
 HOST,zqydozajw.com,AdvertisingLite
 HOST,zqzuiomba.com,AdvertisingLite
@@ -23660,7 +23382,6 @@ HOST,zroitracker.com,AdvertisingLite
 HOST,zronsunopja.com,AdvertisingLite
 HOST,zrosbqwecw.com,AdvertisingLite
 HOST,zrvnhlwypqpwjw.com,AdvertisingLite
-HOST,zryydi.com,AdvertisingLite
 HOST,zrzeewya.com,AdvertisingLite
 HOST,zrzrpxzvsk.com,AdvertisingLite
 HOST,zsdqemzzzbtn.com,AdvertisingLite
@@ -23680,7 +23401,6 @@ HOST,ztdsp.com,AdvertisingLite
 HOST,ztpqbrzjp.com,AdvertisingLite
 HOST,ztsletmncez.com,AdvertisingLite
 HOST,ztslmijniaoqip.com,AdvertisingLite
-HOST,ztsrv.com,AdvertisingLite
 HOST,ztstwgxjhkuwj.com,AdvertisingLite
 HOST,ztylfmoxqnafl.com,AdvertisingLite
 HOST,ztzilyso.com,AdvertisingLite
@@ -24704,8 +24424,6 @@ HOST-SUFFIX,a.baidu.com,AdvertisingLite
 HOST-SUFFIX,a.baiy.net,AdvertisingLite
 HOST-SUFFIX,a.bake818.cn,AdvertisingLite
 HOST-SUFFIX,a.baomihua.com,AdvertisingLite
-HOST-SUFFIX,a.beilamusi.com,AdvertisingLite
-HOST-SUFFIX,a.benshiw.net,AdvertisingLite
 HOST-SUFFIX,a.bshu.com,AdvertisingLite
 HOST-SUFFIX,a.cctv.com,AdvertisingLite
 HOST-SUFFIX,a.cdngeek.net,AdvertisingLite
@@ -24729,7 +24447,6 @@ HOST-SUFFIX,a.hl.mi.com,AdvertisingLite
 HOST-SUFFIX,a.holagames.com,AdvertisingLite
 HOST-SUFFIX,a.icdol.com,AdvertisingLite
 HOST-SUFFIX,a.imgso.cn,AdvertisingLite
-HOST-SUFFIX,a.irs01.com,AdvertisingLite
 HOST-SUFFIX,a.itiexue.net,AdvertisingLite
 HOST-SUFFIX,a.jing55.com,AdvertisingLite
 HOST-SUFFIX,a.jyeoo.com,AdvertisingLite
@@ -24863,6 +24580,7 @@ HOST-SUFFIX,ab.meishiba.com.cn,AdvertisingLite
 HOST-SUFFIX,ab.pincai.com,AdvertisingLite
 HOST-SUFFIX,ab.sc115.com,AdvertisingLite
 HOST-SUFFIX,abakus.freenet.de,AdvertisingLite
+HOST-SUFFIX,abbp1.space,AdvertisingLite
 HOST-SUFFIX,abc.dooccn.com,AdvertisingLite
 HOST-SUFFIX,abc.douguo.com,AdvertisingLite
 HOST-SUFFIX,abc.eastlady.cn,AdvertisingLite
@@ -24915,7 +24633,6 @@ HOST-SUFFIX,access.njherald.com,AdvertisingLite
 HOST-SUFFIX,accompathych.site,AdvertisingLite
 HOST-SUFFIX,achig.com,AdvertisingLite
 HOST-SUFFIX,acint.net,AdvertisingLite
-HOST-SUFFIX,acjs.aliyun.com,AdvertisingLite
 HOST-SUFFIX,acl.stayfriends.de,AdvertisingLite
 HOST-SUFFIX,aclickads.com,AdvertisingLite
 HOST-SUFFIX,acm.dzwww.com,AdvertisingLite
@@ -24924,6 +24641,7 @@ HOST-SUFFIX,acodes.b2b.cn,AdvertisingLite
 HOST-SUFFIX,acookie.alibaba.com,AdvertisingLite
 HOST-SUFFIX,acookie.alimama.com,AdvertisingLite
 HOST-SUFFIX,acrabakasaka.com,AdvertisingLite
+HOST-SUFFIX,acs4baichuan.m.taobao.com,AdvertisingLite
 HOST-SUFFIX,acs86.com,AdvertisingLite
 HOST-SUFFIX,acsystem.wasu.cn,AdvertisingLite
 HOST-SUFFIX,acsystem.wasu.tv,AdvertisingLite
@@ -25418,8 +25136,10 @@ HOST-SUFFIX,ads.videosz.com,AdvertisingLite
 HOST-SUFFIX,ads.wakamoment.tk,AdvertisingLite
 HOST-SUFFIX,ads.wasu.tv,AdvertisingLite
 HOST-SUFFIX,ads.weilitoutiao.net,AdvertisingLite
+HOST-SUFFIX,ads.yahoo.com,AdvertisingLite
 HOST-SUFFIX,ads.yam.com,AdvertisingLite
 HOST-SUFFIX,ads.yimg.com,AdvertisingLite
+HOST-SUFFIX,ads.youtube.com,AdvertisingLite
 HOST-SUFFIX,ads.zynga.com,AdvertisingLite
 HOST-SUFFIX,ads1.lfengmobile.com,AdvertisingLite
 HOST-SUFFIX,ads1.msn.com,AdvertisingLite
@@ -25460,6 +25180,7 @@ HOST-SUFFIX,adserver-ad.321mh.com,AdvertisingLite
 HOST-SUFFIX,adserver.pandora.com,AdvertisingLite
 HOST-SUFFIX,adserver.snapads.com,AdvertisingLite
 HOST-SUFFIX,adserver.xpanama.net,AdvertisingLite
+HOST-SUFFIX,adserver.yahoo.com,AdvertisingLite
 HOST-SUFFIX,adservi.com,AdvertisingLite
 HOST-SUFFIX,adsfactor.net,AdvertisingLite
 HOST-SUFFIX,adsfile.qq.com,AdvertisingLite
@@ -25488,6 +25209,7 @@ HOST-SUFFIX,adsrich.qq.com,AdvertisingLite
 HOST-SUFFIX,adsrv.me,AdvertisingLite
 HOST-SUFFIX,adsrvr.org,AdvertisingLite
 HOST-SUFFIX,adss.dotdo.net,AdvertisingLite
+HOST-SUFFIX,adss.yahoo.com,AdvertisingLite
 HOST-SUFFIX,adstat.cp11.ott.cibntv.net,AdvertisingLite
 HOST-SUFFIX,adstextview.qq.com,AdvertisingLite
 HOST-SUFFIX,adstil.indiatimes.com,AdvertisingLite
@@ -25574,7 +25296,6 @@ HOST-SUFFIX,aeoprw.cn,AdvertisingLite
 HOST-SUFFIX,aercxy.com,AdvertisingLite
 HOST-SUFFIX,aerserv.com,AdvertisingLite
 HOST-SUFFIX,aes01.com,AdvertisingLite
-HOST-SUFFIX,aeventlog.beacon.qq.com,AdvertisingLite
 HOST-SUFFIX,aevents.izooto.com,AdvertisingLite
 HOST-SUFFIX,afd.baidu.cn,AdvertisingLite
 HOST-SUFFIX,afd.baidu.com,AdvertisingLite
@@ -25688,6 +25409,7 @@ HOST-SUFFIX,airsanguages.info,AdvertisingLite
 HOST-SUFFIX,airstossiplarge.info,AdvertisingLite
 HOST-SUFFIX,ais.abacast.com,AdvertisingLite
 HOST-SUFFIX,aiseet.aa.atianqi.com,AdvertisingLite
+HOST-SUFFIX,aiseet.atianqi.com,AdvertisingLite
 HOST-SUFFIX,aishake.cn,AdvertisingLite
 HOST-SUFFIX,aishang.bid,AdvertisingLite
 HOST-SUFFIX,aishangcan.com,AdvertisingLite
@@ -25742,6 +25464,7 @@ HOST-SUFFIX,aliticalpassister.info,AdvertisingLite
 HOST-SUFFIX,alitui.weibo.com,AdvertisingLite
 HOST-SUFFIX,alitui.weibo.com.cn,AdvertisingLite
 HOST-SUFFIX,alitx963.com,AdvertisingLite
+HOST-SUFFIX,aliunion.cn.yahoo.com,AdvertisingLite
 HOST-SUFFIX,aliyoo999.com,AdvertisingLite
 HOST-SUFFIX,aliyuncss.com,AdvertisingLite
 HOST-SUFFIX,aliyunxin.com,AdvertisingLite
@@ -25781,40 +25504,76 @@ HOST-SUFFIX,ams.lenovomm.com,AdvertisingLite
 HOST-SUFFIX,amung.us,AdvertisingLite
 HOST-SUFFIX,amz.steamprices.com,AdvertisingLite
 HOST-SUFFIX,an.m.liebao.cn,AdvertisingLite
+HOST-SUFFIX,an.yandex.ru,AdvertisingLite
 HOST-SUFFIX,analy.qq.com,AdvertisingLite
 HOST-SUFFIX,analyse.weather.com.cn,AdvertisingLite
 HOST-SUFFIX,analysis.shinobi.jp,AdvertisingLite
+HOST-SUFFIX,analysys.cn,AdvertisingLite
 HOST-SUFFIX,analytic.imlive.com,AdvertisingLite
 HOST-SUFFIX,analytic.pho.fm,AdvertisingLite
 HOST-SUFFIX,analyticapi.pho.fm,AdvertisingLite
 HOST-SUFFIX,analytics-rhwg.rhcloud.com,AdvertisingLite
 HOST-SUFFIX,analytics-static.ugc.bazaarvoice.com,AdvertisingLite
 HOST-SUFFIX,analytics.126.net,AdvertisingLite
+HOST-SUFFIX,analytics.163.com,AdvertisingLite
 HOST-SUFFIX,analytics.21cn.com,AdvertisingLite
+HOST-SUFFIX,analytics.30m.com,AdvertisingLite
 HOST-SUFFIX,analytics.aasaam.com,AdvertisingLite
-HOST-SUFFIX,analytics.ad.daum.net,AdvertisingLite
 HOST-SUFFIX,analytics.adfreetime.com,AdvertisingLite
+HOST-SUFFIX,analytics.allovoisins.com,AdvertisingLite
+HOST-SUFFIX,analytics.amakings.com,AdvertisingLite
 HOST-SUFFIX,analytics.anvato.net,AdvertisingLite
+HOST-SUFFIX,analytics.apnewsregistry.com,AdvertisingLite
+HOST-SUFFIX,analytics.archive.org,AdvertisingLite
 HOST-SUFFIX,analytics.arz.at,AdvertisingLite
 HOST-SUFFIX,analytics.atomiconline.com,AdvertisingLite
+HOST-SUFFIX,analytics.audioeye.com,AdvertisingLite
+HOST-SUFFIX,analytics.audionow.de,AdvertisingLite
+HOST-SUFFIX,analytics.avanser.com.au,AdvertisingLite
+HOST-SUFFIX,analytics.aweber.com,AdvertisingLite
+HOST-SUFFIX,analytics.belgacom.be,AdvertisingLite
 HOST-SUFFIX,analytics.bhaskar.com,AdvertisingLite
 HOST-SUFFIX,analytics.bigcommerce.com,AdvertisingLite
 HOST-SUFFIX,analytics.bloomberg.com,AdvertisingLite
 HOST-SUFFIX,analytics.brandcrumb.com,AdvertisingLite
+HOST-SUFFIX,analytics.brave.com,AdvertisingLite
+HOST-SUFFIX,analytics.carambatv.ru,AdvertisingLite
+HOST-SUFFIX,analytics.carambo.la,AdvertisingLite
+HOST-SUFFIX,analytics.ceneo.pl,AdvertisingLite
+HOST-SUFFIX,analytics.chase.com,AdvertisingLite
+HOST-SUFFIX,analytics.cincopa.com,AdvertisingLite
 HOST-SUFFIX,analytics.clickpathmedia.com,AdvertisingLite
 HOST-SUFFIX,analytics.cmg.net,AdvertisingLite
+HOST-SUFFIX,analytics.cocolog-nifty.com,AdvertisingLite
+HOST-SUFFIX,analytics.codigo.se,AdvertisingLite
 HOST-SUFFIX,analytics.cohesionapps.com,AdvertisingLite
+HOST-SUFFIX,analytics.competitoor.com,AdvertisingLite
 HOST-SUFFIX,analytics.conmio.com,AdvertisingLite
+HOST-SUFFIX,analytics.convertlanguage.com,AdvertisingLite
 HOST-SUFFIX,analytics.cynapse.com,AdvertisingLite
 HOST-SUFFIX,analytics.datahc.com,AdvertisingLite
 HOST-SUFFIX,analytics.dev.springboardvideo.com,AdvertisingLite
+HOST-SUFFIX,analytics.developer.riotgames.com,AdvertisingLite
+HOST-SUFFIX,analytics.disneyinternational.com,AdvertisingLite
 HOST-SUFFIX,analytics.dol.gr,AdvertisingLite
+HOST-SUFFIX,analytics.dvidshub.net,AdvertisingLite
 HOST-SUFFIX,analytics.ecosia.org,AdvertisingLite
+HOST-SUFFIX,analytics.eip.telegraph.co.uk,AdvertisingLite
 HOST-SUFFIX,analytics.epi.es,AdvertisingLite
 HOST-SUFFIX,analytics.fairfax.com.au,AdvertisingLite
+HOST-SUFFIX,analytics.favcy.com,AdvertisingLite
+HOST-SUFFIX,analytics.footballdb.com,AdvertisingLite
+HOST-SUFFIX,analytics.foresee.com,AdvertisingLite
+HOST-SUFFIX,analytics.freespee.com,AdvertisingLite
+HOST-SUFFIX,analytics.gameforge.de,AdvertisingLite
 HOST-SUFFIX,analytics.ganji.com,AdvertisingLite
+HOST-SUFFIX,analytics.gazeta.pl,AdvertisingLite
+HOST-SUFFIX,analytics.getshogun.com,AdvertisingLite
+HOST-SUFFIX,analytics.global.sky.com,AdvertisingLite
 HOST-SUFFIX,analytics.gorillanation.com,AdvertisingLite
+HOST-SUFFIX,analytics.groupe-seb.com,AdvertisingLite
 HOST-SUFFIX,analytics.grupogodo.com,AdvertisingLite
+HOST-SUFFIX,analytics.gvim.mobi,AdvertisingLite
 HOST-SUFFIX,analytics.hindustantimes.com,AdvertisingLite
 HOST-SUFFIX,analytics.humanautomation.ai,AdvertisingLite
 HOST-SUFFIX,analytics.hz.netease.com,AdvertisingLite
@@ -25822,25 +25581,65 @@ HOST-SUFFIX,analytics.ifood.tv,AdvertisingLite
 HOST-SUFFIX,analytics.industriemagazin.net,AdvertisingLite
 HOST-SUFFIX,analytics.infobae.com,AdvertisingLite
 HOST-SUFFIX,analytics.inform.com,AdvertisingLite
+HOST-SUFFIX,analytics.iraiser.eu,AdvertisingLite
 HOST-SUFFIX,analytics.islamicfinder.org,AdvertisingLite
 HOST-SUFFIX,analytics.jabong.com,AdvertisingLite
+HOST-SUFFIX,analytics.kaggle.io,AdvertisingLite
+HOST-SUFFIX,analytics.kaltura.com,AdvertisingLite
+HOST-SUFFIX,analytics.kapost.com,AdvertisingLite
 HOST-SUFFIX,analytics.ladmedia.fr,AdvertisingLite
 HOST-SUFFIX,analytics.live.com,AdvertisingLite
+HOST-SUFFIX,analytics.liveact.cri-mw.jp,AdvertisingLite
+HOST-SUFFIX,analytics.livestream.com,AdvertisingLite
+HOST-SUFFIX,analytics.mailmunch.co,AdvertisingLite
+HOST-SUFFIX,analytics.matchbin.com,AdvertisingLite
 HOST-SUFFIX,analytics.meaww.com,AdvertisingLite
+HOST-SUFFIX,analytics.meituan.net,AdvertisingLite
+HOST-SUFFIX,analytics.midwesternmac.com,AdvertisingLite
 HOST-SUFFIX,analytics.mindjolt.com,AdvertisingLite
+HOST-SUFFIX,analytics.mlstatic.com,AdvertisingLite
+HOST-SUFFIX,analytics.mouthshut.com,AdvertisingLite
+HOST-SUFFIX,analytics.moviepilot.de,AdvertisingLite
 HOST-SUFFIX,analytics.msn.com,AdvertisingLite
+HOST-SUFFIX,analytics.myfidevs.io,AdvertisingLite
+HOST-SUFFIX,analytics.myfinance.com,AdvertisingLite
+HOST-SUFFIX,analytics.newscred.com,AdvertisingLite
 HOST-SUFFIX,analytics.ngfiles.com,AdvertisingLite
+HOST-SUFFIX,analytics.onlyonlinemarketing.com,AdvertisingLite
+HOST-SUFFIX,analytics.optilead.co.uk,AdvertisingLite
+HOST-SUFFIX,analytics.orenshmu.com,AdvertisingLite
+HOST-SUFFIX,analytics.ostr.io,AdvertisingLite
+HOST-SUFFIX,analytics.paddle.com,AdvertisingLite
 HOST-SUFFIX,analytics.performable.com,AdvertisingLite
 HOST-SUFFIX,analytics.photorank.me,AdvertisingLite
+HOST-SUFFIX,analytics.piksel.com,AdvertisingLite
 HOST-SUFFIX,analytics.pinpoll.com,AdvertisingLite
 HOST-SUFFIX,analytics.plex.tv,AdvertisingLite
 HOST-SUFFIX,analytics.posttv.com,AdvertisingLite
+HOST-SUFFIX,analytics.prezly.com,AdvertisingLite
 HOST-SUFFIX,analytics.prod.aws.ecnext.net,AdvertisingLite
+HOST-SUFFIX,analytics.productreview.com.au,AdvertisingLite
 HOST-SUFFIX,analytics.proxer.me,AdvertisingLite
+HOST-SUFFIX,analytics.query.yahoo.com,AdvertisingLite
 HOST-SUFFIX,analytics.r17.com,AdvertisingLite
+HOST-SUFFIX,analytics.radiatemedia.com,AdvertisingLite
+HOST-SUFFIX,analytics.rambla.be,AdvertisingLite
+HOST-SUFFIX,analytics.rechtslupe.org,AdvertisingLite
+HOST-SUFFIX,analytics.recruitics.com,AdvertisingLite
+HOST-SUFFIX,analytics.redlink.com.ar,AdvertisingLite
+HOST-SUFFIX,analytics.reyrey.net,AdvertisingLite
+HOST-SUFFIX,analytics.rogersmedia.com,AdvertisingLite
+HOST-SUFFIX,analytics.salesanalytics.io,AdvertisingLite
+HOST-SUFFIX,analytics.sanoma.fi,AdvertisingLite
 HOST-SUFFIX,analytics.schoolwires.com,AdvertisingLite
+HOST-SUFFIX,analytics.shareaholic.com,AdvertisingLite
+HOST-SUFFIX,analytics.shop.hisense.com,AdvertisingLite
+HOST-SUFFIX,analytics.shorte.st,AdvertisingLite
+HOST-SUFFIX,analytics.sitewit.com,AdvertisingLite
 HOST-SUFFIX,analytics.sketchup.com,AdvertisingLite
 HOST-SUFFIX,analytics.skyscanner.net,AdvertisingLite
+HOST-SUFFIX,analytics.slashdotmedia.com,AdvertisingLite
+HOST-SUFFIX,analytics.sleeknote.com,AdvertisingLite
 HOST-SUFFIX,analytics.smallpdf.com,AdvertisingLite
 HOST-SUFFIX,analytics.snssdk.com,AdvertisingLite
 HOST-SUFFIX,analytics.socialblade.com,AdvertisingLite
@@ -25851,25 +25650,46 @@ HOST-SUFFIX,analytics.spotify.com,AdvertisingLite
 HOST-SUFFIX,analytics.springboardvideo.com,AdvertisingLite
 HOST-SUFFIX,analytics.staticiv.com,AdvertisingLite
 HOST-SUFFIX,analytics.stg.springboardvideo.com,AdvertisingLite
+HOST-SUFFIX,analytics.strangeloopnetworks.com,AdvertisingLite
 HOST-SUFFIX,analytics.styria.hr,AdvertisingLite
 HOST-SUFFIX,analytics.suggestv.io,AdvertisingLite
+HOST-SUFFIX,analytics.supplyframe.com,AdvertisingLite
 HOST-SUFFIX,analytics.teespring.com,AdvertisingLite
 HOST-SUFFIX,analytics.thegedsection.com,AdvertisingLite
+HOST-SUFFIX,analytics.themarketiq.com,AdvertisingLite
 HOST-SUFFIX,analytics.thenest.com,AdvertisingLite
 HOST-SUFFIX,analytics.thenewslens.com,AdvertisingLite
 HOST-SUFFIX,analytics.thetab.com,AdvertisingLite
+HOST-SUFFIX,analytics.tiktok.com,AdvertisingLite
+HOST-SUFFIX,analytics.tio.ch,AdvertisingLite
 HOST-SUFFIX,analytics.tool.lu,AdvertisingLite
+HOST-SUFFIX,analytics.tout.com,AdvertisingLite
+HOST-SUFFIX,analytics.tradedoubler.com,AdvertisingLite
+HOST-SUFFIX,analytics.traderlink.com,AdvertisingLite
 HOST-SUFFIX,analytics.tribeca.vidavee.com,AdvertisingLite
 HOST-SUFFIX,analytics.twitter.com,AdvertisingLite
 HOST-SUFFIX,analytics.upworthy.com,AdvertisingLite
 HOST-SUFFIX,analytics.urx.io,AdvertisingLite
 HOST-SUFFIX,analytics.us.archive.org,AdvertisingLite
+HOST-SUFFIX,analytics.valiuz.com,AdvertisingLite
+HOST-SUFFIX,analytics.vanillaforums.com,AdvertisingLite
+HOST-SUFFIX,analytics.vendemore.com,AdvertisingLite
 HOST-SUFFIX,analytics.wanmei.com,AdvertisingLite
+HOST-SUFFIX,analytics.webgains.io,AdvertisingLite
+HOST-SUFFIX,analytics.websolute.it,AdvertisingLite
+HOST-SUFFIX,analytics.wildtangent.com,AdvertisingLite
+HOST-SUFFIX,analytics.witglobal.net,AdvertisingLite
 HOST-SUFFIX,analytics.worldtable.co,AdvertisingLite
 HOST-SUFFIX,analytics.ws.126.net,AdvertisingLite
 HOST-SUFFIX,analytics.xgimi.com,AdvertisingLite
+HOST-SUFFIX,analytics.yahoo.com,AdvertisingLite
 HOST-SUFFIX,analytics.yam.com,AdvertisingLite
+HOST-SUFFIX,analytics.yola.net,AdvertisingLite
+HOST-SUFFIX,analytics.yolacdn.net,AdvertisingLite
+HOST-SUFFIX,analytics.yomedia.vn,AdvertisingLite
 HOST-SUFFIX,analytics.zg-api.com,AdvertisingLite
+HOST-SUFFIX,analytics.zhihu.com,AdvertisingLite
+HOST-SUFFIX,analytics.ziftsolutions.com,AdvertisingLite
 HOST-SUFFIX,analytics2.socialblade.com,AdvertisingLite
 HOST-SUFFIX,analytics3.starschina.com,AdvertisingLite
 HOST-SUFFIX,analyticsengine.s3.amazonaws.com,AdvertisingLite
@@ -25943,11 +25763,11 @@ HOST-SUFFIX,api.cupid.qiyi.com,AdvertisingLite
 HOST-SUFFIX,api.dewmobile.net,AdvertisingLite
 HOST-SUFFIX,api.dsp.yhd.com,AdvertisingLite
 HOST-SUFFIX,api.goulegu.com,AdvertisingLite
-HOST-SUFFIX,api.growingio.com,AdvertisingLite
 HOST-SUFFIX,api.iapps.ifeng.com,AdvertisingLite
 HOST-SUFFIX,api.iimedia.cn,AdvertisingLite
 HOST-SUFFIX,api.ijunhai.com,AdvertisingLite
 HOST-SUFFIX,api.joybj.com,AdvertisingLite
+HOST-SUFFIX,api.jr.mi.com,AdvertisingLite
 HOST-SUFFIX,api.ketedata.com,AdvertisingLite
 HOST-SUFFIX,api.koudaikj.com,AdvertisingLite
 HOST-SUFFIX,api.mp.uc.cn,AdvertisingLite
@@ -25960,8 +25780,8 @@ HOST-SUFFIX,api.primecaster.net,AdvertisingLite
 HOST-SUFFIX,api.push.le.com,AdvertisingLite
 HOST-SUFFIX,api.ra2.xlmc.sec.miui.com,AdvertisingLite
 HOST-SUFFIX,api.rees46.com,AdvertisingLite
+HOST-SUFFIX,api.sec.miui.com,AdvertisingLite
 HOST-SUFFIX,api.shuaji.360.cn,AdvertisingLite
-HOST-SUFFIX,api.talkingdata.com,AdvertisingLite
 HOST-SUFFIX,api.tongji.today,AdvertisingLite
 HOST-SUFFIX,api.tw06.xlmc.sec.miui.com,AdvertisingLite
 HOST-SUFFIX,api.union.vip.com,AdvertisingLite
@@ -25973,7 +25793,6 @@ HOST-SUFFIX,api.xk.miui.com,AdvertisingLite
 HOST-SUFFIX,api.youqian.baidu.com,AdvertisingLite
 HOST-SUFFIX,api.zol.com,AdvertisingLite
 HOST-SUFFIX,api2.play.cn,AdvertisingLite
-HOST-SUFFIX,apihk.growingio.com,AdvertisingLite
 HOST-SUFFIX,apisoft.df0535.com,AdvertisingLite
 HOST-SUFFIX,apjiangte.com,AdvertisingLite
 HOST-SUFFIX,apk.idate520.com,AdvertisingLite
@@ -26027,6 +25846,7 @@ HOST-SUFFIX,appgift.sinaapp.com,AdvertisingLite
 HOST-SUFFIX,appier.net,AdvertisingLite
 HOST-SUFFIX,appimg.0575bbs.com,AdvertisingLite
 HOST-SUFFIX,appjiagu.com,AdvertisingLite
+HOST-SUFFIX,applequan.com,AdvertisingLite
 HOST-SUFFIX,appliedsemantics.com,AdvertisingLite
 HOST-SUFFIX,applifier.com,AdvertisingLite
 HOST-SUFFIX,applift.com,AdvertisingLite
@@ -26057,7 +25877,6 @@ HOST-SUFFIX,aqgyju.cn,AdvertisingLite
 HOST-SUFFIX,aqqgli3vle.bid,AdvertisingLite
 HOST-SUFFIX,aquarius8.cn,AdvertisingLite
 HOST-SUFFIX,aqugame.com,AdvertisingLite
-HOST-SUFFIX,aqw.quanliyouxi.cn,AdvertisingLite
 HOST-SUFFIX,aralego.com,AdvertisingLite
 HOST-SUFFIX,arana.pw,AdvertisingLite
 HOST-SUFFIX,archrug.com,AdvertisingLite
@@ -26074,6 +25893,7 @@ HOST-SUFFIX,ark.cp21.ott.cibntv.net,AdvertisingLite
 HOST-SUFFIX,ark.letv.com,AdvertisingLite
 HOST-SUFFIX,arketscolourse.site,AdvertisingLite
 HOST-SUFFIX,armashair.site,AdvertisingLite
+HOST-SUFFIX,arms-retcode.aliyuncs.com,AdvertisingLite
 HOST-SUFFIX,arnessaudie.site,AdvertisingLite
 HOST-SUFFIX,arpromiserinte.site,AdvertisingLite
 HOST-SUFFIX,arrowbucket.co,AdvertisingLite
@@ -26101,10 +25921,10 @@ HOST-SUFFIX,asearch.alicdn.com,AdvertisingLite
 HOST-SUFFIX,aserve.directorym.com,AdvertisingLite
 HOST-SUFFIX,ashaidart.site,AdvertisingLite
 HOST-SUFFIX,ashamparm.site,AdvertisingLite
+HOST-SUFFIX,ashifen.com,AdvertisingLite
 HOST-SUFFIX,ashiping.com,AdvertisingLite
 HOST-SUFFIX,ashot.txxx.com,AdvertisingLite
 HOST-SUFFIX,ashow.pcpop.com,AdvertisingLite
-HOST-SUFFIX,asia.marketo.com,AdvertisingLite
 HOST-SUFFIX,asimgs.pplive.cn,AdvertisingLite
 HOST-SUFFIX,asir.vip,AdvertisingLite
 HOST-SUFFIX,askaspalb.online,AdvertisingLite
@@ -26117,7 +25937,6 @@ HOST-SUFFIX,assets.servedby-buysellads.com,AdvertisingLite
 HOST-SUFFIX,assigned.cn,AdvertisingLite
 HOST-SUFFIX,assume8.com,AdvertisingLite
 HOST-SUFFIX,assumineuron.site,AdvertisingLite
-HOST-SUFFIX,astrategy.beacon.qq.com,AdvertisingLite
 HOST-SUFFIX,asv.nuggad.net,AdvertisingLite
 HOST-SUFFIX,aswgbzsw.xingtangshuo.com,AdvertisingLite
 HOST-SUFFIX,aswl.d3kdh34.pw,AdvertisingLite
@@ -26214,6 +26033,7 @@ HOST-SUFFIX,b.9dreams.net,AdvertisingLite
 HOST-SUFFIX,b.aowugame.com,AdvertisingLite
 HOST-SUFFIX,b.babylon.com,AdvertisingLite
 HOST-SUFFIX,b.baiy.net,AdvertisingLite
+HOST-SUFFIX,b.bdstatic.com,AdvertisingLite
 HOST-SUFFIX,b.boyfriendtv.com,AdvertisingLite
 HOST-SUFFIX,b.bst.126.net,AdvertisingLite
 HOST-SUFFIX,b.cyone.com.cn,AdvertisingLite
@@ -26226,7 +26046,6 @@ HOST-SUFFIX,b.localpages.com,AdvertisingLite
 HOST-SUFFIX,b.myspace.com,AdvertisingLite
 HOST-SUFFIX,b.pornoxo.com,AdvertisingLite
 HOST-SUFFIX,b.rifub.com,AdvertisingLite
-HOST-SUFFIX,b.scorecardresearch.com,AdvertisingLite
 HOST-SUFFIX,b.smartvideo.youku.com,AdvertisingLite
 HOST-SUFFIX,b.thefile.me,AdvertisingLite
 HOST-SUFFIX,b.tukucc.com,AdvertisingLite
@@ -26300,13 +26119,13 @@ HOST-SUFFIX,baiduzhidahao.cc,AdvertisingLite
 HOST-SUFFIX,baifen.music.baidu.com,AdvertisingLite
 HOST-SUFFIX,baifendian.com,AdvertisingLite
 HOST-SUFFIX,baigm.com,AdvertisingLite
+HOST-SUFFIX,baikebcs.bdimg.com,AdvertisingLite
 HOST-SUFFIX,baisuijk.com,AdvertisingLite
 HOST-SUFFIX,baitaoidc.com,AdvertisingLite
 HOST-SUFFIX,baiyangzs.com,AdvertisingLite
 HOST-SUFFIX,baiyuandian.cc,AdvertisingLite
 HOST-SUFFIX,bajieyy.cc,AdvertisingLite
 HOST-SUFFIX,balanderramed.site,AdvertisingLite
-HOST-SUFFIX,bam.nr-data.net,AdvertisingLite
 HOST-SUFFIX,ban.seriesonlinex.org,AdvertisingLite
 HOST-SUFFIX,bangbang521.com,AdvertisingLite
 HOST-SUFFIX,banjuanmao.com,AdvertisingLite
@@ -26485,7 +26304,6 @@ HOST-SUFFIX,beacon.heliumnetwork.com,AdvertisingLite
 HOST-SUFFIX,beacon.indieclick.com,AdvertisingLite
 HOST-SUFFIX,beacon.indieclicktv.com,AdvertisingLite
 HOST-SUFFIX,beacon.itmedia.jp,AdvertisingLite
-HOST-SUFFIX,beacon.krxd.net,AdvertisingLite
 HOST-SUFFIX,beacon.livefyre.com,AdvertisingLite
 HOST-SUFFIX,beacon.lycos.com,AdvertisingLite
 HOST-SUFFIX,beacon.netflix.com,AdvertisingLite
@@ -26500,6 +26318,7 @@ HOST-SUFFIX,beacon.viewlift.com,AdvertisingLite
 HOST-SUFFIX,beacon.www.theguardian.com,AdvertisingLite
 HOST-SUFFIX,beacon2.indieclick.com,AdvertisingLite
 HOST-SUFFIX,beacons.brandads.net,AdvertisingLite
+HOST-SUFFIX,beap-bc.yahoo.com,AdvertisingLite
 HOST-SUFFIX,beatriceeatr.com,AdvertisingLite
 HOST-SUFFIX,bebadu.com,AdvertisingLite
 HOST-SUFFIX,bebelait.com,AdvertisingLite
@@ -26785,7 +26604,6 @@ HOST-SUFFIX,business.92wy.com,AdvertisingLite
 HOST-SUFFIX,business.inveno.com,AdvertisingLite
 HOST-SUFFIX,butashasp.site,AdvertisingLite
 HOST-SUFFIX,buydee.org,AdvertisingLite
-HOST-SUFFIX,buyimg.bianxianmao.com,AdvertisingLite
 HOST-SUFFIX,buysellads.com,AdvertisingLite
 HOST-SUFFIX,buyu8001.com,AdvertisingLite
 HOST-SUFFIX,bv8888.com,AdvertisingLite
@@ -26827,7 +26645,6 @@ HOST-SUFFIX,c.cyhx98.com,AdvertisingLite
 HOST-SUFFIX,c.dokrmob.com,AdvertisingLite
 HOST-SUFFIX,c.dzytjqcc.com,AdvertisingLite
 HOST-SUFFIX,c.f1zd.com,AdvertisingLite
-HOST-SUFFIX,c.gdt.qq.com,AdvertisingLite
 HOST-SUFFIX,c.gj.qq.com,AdvertisingLite
 HOST-SUFFIX,c.gzsanxiaomingshi.cn,AdvertisingLite
 HOST-SUFFIX,c.iogous.com,AdvertisingLite
@@ -26838,7 +26655,6 @@ HOST-SUFFIX,c.kbf365.cn,AdvertisingLite
 HOST-SUFFIX,c.kuwo.cn,AdvertisingLite
 HOST-SUFFIX,c.lianwangtech.com,AdvertisingLite
 HOST-SUFFIX,c.metrigo.com,AdvertisingLite
-HOST-SUFFIX,c.minisplat.cn,AdvertisingLite
 HOST-SUFFIX,c.mkmp365.com,AdvertisingLite
 HOST-SUFFIX,c.mnjkw.cn,AdvertisingLite
 HOST-SUFFIX,c.mobishu.com,AdvertisingLite
@@ -26881,7 +26697,6 @@ HOST-SUFFIX,c1.668559.com,AdvertisingLite
 HOST-SUFFIX,c1.china.cn,AdvertisingLite
 HOST-SUFFIX,c1.ifengimg.com,AdvertisingLite
 HOST-SUFFIX,c1.lianwangtech.com,AdvertisingLite
-HOST-SUFFIX,c1.minisplat.cn,AdvertisingLite
 HOST-SUFFIX,c16cp358.com,AdvertisingLite
 HOST-SUFFIX,c19f2.cn,AdvertisingLite
 HOST-SUFFIX,c1wx.lianwangtech.com,AdvertisingLite
@@ -26934,7 +26749,6 @@ HOST-SUFFIX,cangnews.com,AdvertisingLite
 HOST-SUFFIX,canonch.pro,AdvertisingLite
 HOST-SUFFIX,canvas-ping.conduit-data.com,AdvertisingLite
 HOST-SUFFIX,canvas-usage-v2.conduit-data.com,AdvertisingLite
-HOST-SUFFIX,canvas.gdt.qq.com,AdvertisingLite
 HOST-SUFFIX,canvas.thenextweb.com,AdvertisingLite
 HOST-SUFFIX,canyboysho.info,AdvertisingLite
 HOST-SUFFIX,caob5.info,AdvertisingLite
@@ -26990,6 +26804,7 @@ HOST-SUFFIX,ccbaihehq.com,AdvertisingLite
 HOST-SUFFIX,ccbccb.cn,AdvertisingLite
 HOST-SUFFIX,cccab.club,AdvertisingLite
 HOST-SUFFIX,cccccd.com,AdvertisingLite
+HOST-SUFFIX,ccclub.cmbchina.com,AdvertisingLite
 HOST-SUFFIX,cccrir.com,AdvertisingLite
 HOST-SUFFIX,cccwwwr.com,AdvertisingLite
 HOST-SUFFIX,cchfjz.com,AdvertisingLite
@@ -27016,7 +26831,6 @@ HOST-SUFFIX,cdn-ads.oss-cn-shanghai.aliyuncs.com,AdvertisingLite
 HOST-SUFFIX,cdn-alliancegravity.s3.amazonaws.com,AdvertisingLite
 HOST-SUFFIX,cdn-analytics.ladmedia.fr,AdvertisingLite
 HOST-SUFFIX,cdn-gcs.outfit7.com,AdvertisingLite
-HOST-SUFFIX,cdn-settings.segment.com,AdvertisingLite
 HOST-SUFFIX,cdn.0i-i0.com,AdvertisingLite
 HOST-SUFFIX,cdn.5bong.com,AdvertisingLite
 HOST-SUFFIX,cdn.adapi.fotoable.com,AdvertisingLite
@@ -27027,6 +26841,7 @@ HOST-SUFFIX,cdn.aegins.com,AdvertisingLite
 HOST-SUFFIX,cdn.aiclicash.com,AdvertisingLite
 HOST-SUFFIX,cdn.app.kachapt.cn,AdvertisingLite
 HOST-SUFFIX,cdn.app.liuxingyul.cn,AdvertisingLite
+HOST-SUFFIX,cdn.ark.qq.com,AdvertisingLite
 HOST-SUFFIX,cdn.districtm.io,AdvertisingLite
 HOST-SUFFIX,cdn.dragonstatic.com,AdvertisingLite
 HOST-SUFFIX,cdn.earnify.com,AdvertisingLite
@@ -27037,12 +26852,10 @@ HOST-SUFFIX,cdn.img.liuxingyul.cn,AdvertisingLite
 HOST-SUFFIX,cdn.jiuzhilan.com,AdvertisingLite
 HOST-SUFFIX,cdn.jllstudio.com,AdvertisingLite
 HOST-SUFFIX,cdn.komentary.aol.com,AdvertisingLite
-HOST-SUFFIX,cdn.krxd.net,AdvertisingLite
 HOST-SUFFIX,cdn.mingmingtehui.com,AdvertisingLite
 HOST-SUFFIX,cdn.moji.com,AdvertisingLite
 HOST-SUFFIX,cdn.moji002.com,AdvertisingLite
 HOST-SUFFIX,cdn.ndapp.com,AdvertisingLite
-HOST-SUFFIX,cdn.newapi.com,AdvertisingLite
 HOST-SUFFIX,cdn.outfit7.com,AdvertisingLite
 HOST-SUFFIX,cdn.popmyads.com,AdvertisingLite
 HOST-SUFFIX,cdn.puata.info,AdvertisingLite
@@ -27114,6 +26927,7 @@ HOST-SUFFIX,cgtueid.cn,AdvertisingLite
 HOST-SUFFIX,cgxxmy.com,AdvertisingLite
 HOST-SUFFIX,chadegongxiao.com,AdvertisingLite
 HOST-SUFFIX,championmachinery-cn.com,AdvertisingLite
+HOST-SUFFIX,chanalytics.merchantadvantage.com,AdvertisingLite
 HOST-SUFFIX,chance-ad.com,AdvertisingLite
 HOST-SUFFIX,chanelets-aurning.com,AdvertisingLite
 HOST-SUFFIX,chanet.com.cn,AdvertisingLite
@@ -27233,6 +27047,7 @@ HOST-SUFFIX,clcknpop.com,AdvertisingLite
 HOST-SUFFIX,cleaner.baidu.com,AdvertisingLite
 HOST-SUFFIX,clearadnetwork.com,AdvertisingLite
 HOST-SUFFIX,click.ali213.net,AdvertisingLite
+HOST-SUFFIX,click.aliyun.com,AdvertisingLite
 HOST-SUFFIX,click.bes.baidu.com,AdvertisingLite
 HOST-SUFFIX,click.cheshi-img.com,AdvertisingLite
 HOST-SUFFIX,click.cheshi.com,AdvertisingLite
@@ -27241,13 +27056,14 @@ HOST-SUFFIX,click.engage.xbox.com,AdvertisingLite
 HOST-SUFFIX,click.eyk.net,AdvertisingLite
 HOST-SUFFIX,click.ganji.com,AdvertisingLite
 HOST-SUFFIX,click.hd.sohu.com,AdvertisingLite
-HOST-SUFFIX,click.hm.baidu.com,AdvertisingLite
 HOST-SUFFIX,click.hunantv.com,AdvertisingLite
 HOST-SUFFIX,click.jasmin.com,AdvertisingLite
 HOST-SUFFIX,click.livedoor.com,AdvertisingLite
 HOST-SUFFIX,click.livejasmin.com,AdvertisingLite
+HOST-SUFFIX,click.mz.simba.taobao.com,AdvertisingLite
 HOST-SUFFIX,click.oneplus.com,AdvertisingLite
 HOST-SUFFIX,click.qianqian.com,AdvertisingLite
+HOST-SUFFIX,click.simba.taobao.com,AdvertisingLite
 HOST-SUFFIX,click.stat.hao.360.cn,AdvertisingLite
 HOST-SUFFIX,click.suning.cn,AdvertisingLite
 HOST-SUFFIX,click.tianya.cn,AdvertisingLite
@@ -27272,6 +27088,7 @@ HOST-SUFFIX,clicki.cn,AdvertisingLite
 HOST-SUFFIX,clicklog.moviebox.baofeng.net,AdvertisingLite
 HOST-SUFFIX,clickm.fang.com,AdvertisingLite
 HOST-SUFFIX,clickn.fang.com,AdvertisingLite
+HOST-SUFFIX,clicks.beap.bc.yahoo.com,AdvertisingLite
 HOST-SUFFIX,clicks.hurriyet.com.tr,AdvertisingLite
 HOST-SUFFIX,clicks.superpages.com,AdvertisingLite
 HOST-SUFFIX,clicks.traffictrader.net,AdvertisingLite
@@ -27279,6 +27096,7 @@ HOST-SUFFIX,clickstrip.6wav.es,AdvertisingLite
 HOST-SUFFIX,clicktale.pantherssl.com,AdvertisingLite
 HOST-SUFFIX,clicktracks.com,AdvertisingLite
 HOST-SUFFIX,clickzs.com,AdvertisingLite
+HOST-SUFFIX,client-analytics.braintreegateway.com,AdvertisingLite
 HOST-SUFFIX,client-api.ele.me,AdvertisingLite
 HOST-SUFFIX,client-event-reporter.twitch.tv,AdvertisingLite
 HOST-SUFFIX,client.88tours.com,AdvertisingLite
@@ -27324,6 +27142,7 @@ HOST-SUFFIX,cm.jd.com,AdvertisingLite
 HOST-SUFFIX,cm.kwad.com,AdvertisingLite
 HOST-SUFFIX,cm.mct01.com,AdvertisingLite
 HOST-SUFFIX,cm.netseer.com,AdvertisingLite
+HOST-SUFFIX,cm.p4p.cn.yahoo.com,AdvertisingLite
 HOST-SUFFIX,cm.passport.iqiyi.com,AdvertisingLite
 HOST-SUFFIX,cm.track.biligame.bilibili.com,AdvertisingLite
 HOST-SUFFIX,cm8.lycos.com,AdvertisingLite
@@ -27355,7 +27174,6 @@ HOST-SUFFIX,cmp288.com,AdvertisingLite
 HOST-SUFFIX,cms.fx678.com,AdvertisingLite
 HOST-SUFFIX,cms.fx678img.com,AdvertisingLite
 HOST-SUFFIX,cms.laifeng.com,AdvertisingLite
-HOST-SUFFIX,cms.quantserve.com,AdvertisingLite
 HOST-SUFFIX,cms.ucweb.com,AdvertisingLite
 HOST-SUFFIX,cmsapi.wifi8.com,AdvertisingLite
 HOST-SUFFIX,cmshow.gtimg.cn,AdvertisingLite
@@ -27380,6 +27198,9 @@ HOST-SUFFIX,cniuv.com,AdvertisingLite
 HOST-SUFFIX,cnkok.com,AdvertisingLite
 HOST-SUFFIX,cnlhg.cn,AdvertisingLite
 HOST-SUFFIX,cnn.dyn.cnn.com,AdvertisingLite
+HOST-SUFFIX,cnnic.cn,AdvertisingLite
+HOST-SUFFIX,cnnic.net,AdvertisingLite
+HOST-SUFFIX,cnnic.net.cn,AdvertisingLite
 HOST-SUFFIX,cnpinzhuo.com,AdvertisingLite
 HOST-SUFFIX,cnscdj.com,AdvertisingLite
 HOST-SUFFIX,cnshef.com,AdvertisingLite
@@ -27451,9 +27272,9 @@ HOST-SUFFIX,collectrom.com,AdvertisingLite
 HOST-SUFFIX,com-eonsun-owl-user.oss-cn-hangzhou.aliyuncs.com,AdvertisingLite
 HOST-SUFFIX,com-eonsun-owl.oss-cn-hangzhou.aliyuncs.com,AdvertisingLite
 HOST-SUFFIX,comberry.cn,AdvertisingLite
-HOST-SUFFIX,combine.urbanairship.com,AdvertisingLite
 HOST-SUFFIX,comesgo.com,AdvertisingLite
 HOST-SUFFIX,comet.ibsrv.net,AdvertisingLite
+HOST-SUFFIX,comet.yahoo.com,AdvertisingLite
 HOST-SUFFIX,commercedirections.com,AdvertisingLite
 HOST-SUFFIX,commsvc.stern.de,AdvertisingLite
 HOST-SUFFIX,companiedoml.site,AdvertisingLite
@@ -27467,7 +27288,6 @@ HOST-SUFFIX,config.baofeng.net,AdvertisingLite
 HOST-SUFFIX,config.ioam.de,AdvertisingLite
 HOST-SUFFIX,config.kuyun.com,AdvertisingLite
 HOST-SUFFIX,config.push.sogou.com,AdvertisingLite
-HOST-SUFFIX,config2.mparticle.com,AdvertisingLite
 HOST-SUFFIX,confirm-referer.glrsales.com,AdvertisingLite
 HOST-SUFFIX,congregorysun.site,AdvertisingLite
 HOST-SUFFIX,conjeller-chikemon.com,AdvertisingLite
@@ -27614,10 +27434,8 @@ HOST-SUFFIX,cqlxscdc.top,AdvertisingLite
 HOST-SUFFIX,cqsta.com,AdvertisingLite
 HOST-SUFFIX,cqyhd.com,AdvertisingLite
 HOST-SUFFIX,cqytjzgc.com,AdvertisingLite
-HOST-SUFFIX,cr-p16.ladsp.com,AdvertisingLite
 HOST-SUFFIX,cr.m.liebao.cn,AdvertisingLite
 HOST-SUFFIX,cralp.cn,AdvertisingLite
-HOST-SUFFIX,crashapi.growingio.com,AdvertisingLite
 HOST-SUFFIX,crashes.mo.wps.cn,AdvertisingLite
 HOST-SUFFIX,crasheye.cn,AdvertisingLite
 HOST-SUFFIX,crashlytics.163.com,AdvertisingLite
@@ -27629,8 +27447,6 @@ HOST-SUFFIX,cre.dp.sina.cn,AdvertisingLite
 HOST-SUFFIX,cre.mix.sina.com.cn,AdvertisingLite
 HOST-SUFFIX,cre99.com,AdvertisingLite
 HOST-SUFFIX,creative.1111cpc.com,AdvertisingLite
-HOST-SUFFIX,creative.jdkic.com,AdvertisingLite
-HOST-SUFFIX,creative.ltheanine.cn,AdvertisingLite
 HOST-SUFFIX,creatives.cliphunter.com,AdvertisingLite
 HOST-SUFFIX,creatives.ftchinese.com,AdvertisingLite
 HOST-SUFFIX,creatives.inmotionhosting.com,AdvertisingLite
@@ -27644,6 +27460,7 @@ HOST-SUFFIX,criminglynuk.pro,AdvertisingLite
 HOST-SUFFIX,criteo.com,AdvertisingLite
 HOST-SUFFIX,criteo.net,AdvertisingLite
 HOST-SUFFIX,crl.microsoft.com,AdvertisingLite
+HOST-SUFFIX,crm-analytics.imweb.ru,AdvertisingLite
 HOST-SUFFIX,crm-eve.b2b.alibaba-inc.com,AdvertisingLite
 HOST-SUFFIX,crocopop.com,AdvertisingLite
 HOST-SUFFIX,crosschannel.com,AdvertisingLite
@@ -27693,6 +27510,7 @@ HOST-SUFFIX,cultwithough.info,AdvertisingLite
 HOST-SUFFIX,cuoas.com,AdvertisingLite
 HOST-SUFFIX,cuoss.com,AdvertisingLite
 HOST-SUFFIX,cupallask.site,AdvertisingLite
+HOST-SUFFIX,cupid.iqiyi.com,AdvertisingLite
 HOST-SUFFIX,current.sina.com.cn,AdvertisingLite
 HOST-SUFFIX,customad.cnn.com,AdvertisingLite
 HOST-SUFFIX,customer-security.online,AdvertisingLite
@@ -27743,7 +27561,6 @@ HOST-SUFFIX,d.1391.com,AdvertisingLite
 HOST-SUFFIX,d.39.net,AdvertisingLite
 HOST-SUFFIX,d.ab126.com,AdvertisingLite
 HOST-SUFFIX,d.adrolays.de,AdvertisingLite
-HOST-SUFFIX,d.agkn.com,AdvertisingLite
 HOST-SUFFIX,d.annarbor.com,AdvertisingLite
 HOST-SUFFIX,d.beigedi.com,AdvertisingLite
 HOST-SUFFIX,d.businessinsider.com,AdvertisingLite
@@ -27752,7 +27569,6 @@ HOST-SUFFIX,d.dgzj.com,AdvertisingLite
 HOST-SUFFIX,d.elong.cn,AdvertisingLite
 HOST-SUFFIX,d.finative.eu,AdvertisingLite
 HOST-SUFFIX,d.g.mi.com,AdvertisingLite
-HOST-SUFFIX,d.gdt.qq.com,AdvertisingLite
 HOST-SUFFIX,d.ghostery.com,AdvertisingLite
 HOST-SUFFIX,d.gossipcenter.com,AdvertisingLite
 HOST-SUFFIX,d.kugou.com,AdvertisingLite
@@ -27914,8 +27730,10 @@ HOST-SUFFIX,data.danmu.baofeng.com,AdvertisingLite
 HOST-SUFFIX,data.doodlemobile.com,AdvertisingLite
 HOST-SUFFIX,data.haoma.sogou.com,AdvertisingLite
 HOST-SUFFIX,data.mic.com,AdvertisingLite
+HOST-SUFFIX,data.mistat.xiaomi.com,AdvertisingLite
 HOST-SUFFIX,data.neuroxmedia.com,AdvertisingLite
 HOST-SUFFIX,data.studybreakmedia.com,AdvertisingLite
+HOST-SUFFIX,data.vod.itc.cn,AdvertisingLite
 HOST-SUFFIX,data.waptime.cn,AdvertisingLite
 HOST-SUFFIX,data2.doodlemobile.com,AdvertisingLite
 HOST-SUFFIX,datafastguru.info,AdvertisingLite
@@ -27946,7 +27764,6 @@ HOST-SUFFIX,dbregistration.cuteftp.com,AdvertisingLite
 HOST-SUFFIX,dbs.autolatest.ro,AdvertisingLite
 HOST-SUFFIX,dbvault.net,AdvertisingLite
 HOST-SUFFIX,dbwmjj.com,AdvertisingLite
-HOST-SUFFIX,dc.ads.linkedin.com,AdvertisingLite
 HOST-SUFFIX,dc.cp21.ott.cibntv.net,AdvertisingLite
 HOST-SUFFIX,dc.csdn.net,AdvertisingLite
 HOST-SUFFIX,dc.letv.com,AdvertisingLite
@@ -27972,7 +27789,6 @@ HOST-SUFFIX,dd.iask.cn,AdvertisingLite
 HOST-SUFFIX,dd.iaskgo.com,AdvertisingLite
 HOST-SUFFIX,dd.mangofortune.net,AdvertisingLite
 HOST-SUFFIX,dd.sina.com.cn,AdvertisingLite
-HOST-SUFFIX,dd.wx16999.com,AdvertisingLite
 HOST-SUFFIX,dd1.diymianmo.com,AdvertisingLite
 HOST-SUFFIX,ddanq.com,AdvertisingLite
 HOST-SUFFIX,ddapp.cn,AdvertisingLite
@@ -28045,9 +27861,11 @@ HOST-SUFFIX,df666.pzhttaax.cn,AdvertisingLite
 HOST-SUFFIX,df77.com,AdvertisingLite
 HOST-SUFFIX,df888.eastday.com,AdvertisingLite
 HOST-SUFFIX,dfad.dfdaily.com,AdvertisingLite
+HOST-SUFFIX,dfanalytics.dealerfire.com,AdvertisingLite
 HOST-SUFFIX,dfc1.benbaisteel.com,AdvertisingLite
 HOST-SUFFIX,dfcwg.com,AdvertisingLite
 HOST-SUFFIX,dflooring.com,AdvertisingLite
+HOST-SUFFIX,dfp.suning.com,AdvertisingLite
 HOST-SUFFIX,dfx.shhuixiangwuliu.com,AdvertisingLite
 HOST-SUFFIX,dgafgadsgkjg.top,AdvertisingLite
 HOST-SUFFIX,dgaoz.com,AdvertisingLite
@@ -28106,7 +27924,6 @@ HOST-SUFFIX,discoverapp.xyz,AdvertisingLite
 HOST-SUFFIX,discuz.gtimg.cn,AdvertisingLite
 HOST-SUFFIX,dispatcher.upmc.uc.cn,AdvertisingLite
 HOST-SUFFIX,display.360totalsecurity.com,AdvertisingLite
-HOST-SUFFIX,display.ad.daum.net,AdvertisingLite
 HOST-SUFFIX,display.adhudong.com,AdvertisingLite
 HOST-SUFFIX,display.digitalriver.com,AdvertisingLite
 HOST-SUFFIX,display.superbay.net,AdvertisingLite
@@ -28259,6 +28076,7 @@ HOST-SUFFIX,doubleclick.net,AdvertisingLite
 HOST-SUFFIX,doubleclick.tv002.com,AdvertisingLite
 HOST-SUFFIX,doubledeepclick.com,AdvertisingLite
 HOST-SUFFIX,doublelimpup.com,AdvertisingLite
+HOST-SUFFIX,doubleplay-conf-yql.media.yahoo.com,AdvertisingLite
 HOST-SUFFIX,doubleverify.com,AdvertisingLite
 HOST-SUFFIX,doudao.cn,AdvertisingLite
 HOST-SUFFIX,doudouguo.com,AdvertisingLite
@@ -28279,7 +28097,6 @@ HOST-SUFFIX,download.2345.com,AdvertisingLite
 HOST-SUFFIX,download.350.com,AdvertisingLite
 HOST-SUFFIX,download.bav.baidu.com,AdvertisingLite
 HOST-SUFFIX,download.fuyuncc.com,AdvertisingLite
-HOST-SUFFIX,download.mackeeper.com,AdvertisingLite
 HOST-SUFFIX,download.mediaget.com,AdvertisingLite
 HOST-SUFFIX,download.qianka.com,AdvertisingLite
 HOST-SUFFIX,download.sd.baidu.com,AdvertisingLite
@@ -28295,7 +28112,6 @@ HOST-SUFFIX,dp3.qq.com,AdvertisingLite
 HOST-SUFFIX,dpc6.cn,AdvertisingLite
 HOST-SUFFIX,dpjszs.com,AdvertisingLite
 HOST-SUFFIX,dpm.bluray-disc.de,AdvertisingLite
-HOST-SUFFIX,dpm.demdex.net,AdvertisingLite
 HOST-SUFFIX,dps.499.cn,AdvertisingLite
 HOST-SUFFIX,dps.shouji56.com,AdvertisingLite
 HOST-SUFFIX,dps.wtdtjs.com,AdvertisingLite
@@ -28373,6 +28189,7 @@ HOST-SUFFIX,duclick.baidu.com,AdvertisingLite
 HOST-SUFFIX,dudm.qingsj.cn,AdvertisingLite
 HOST-SUFFIX,dugbvb.com,AdvertisingLite
 HOST-SUFFIX,duhochid.net,AdvertisingLite
+HOST-SUFFIX,duiba.com.cn,AdvertisingLite
 HOST-SUFFIX,duiwai.baidu.com,AdvertisingLite
 HOST-SUFFIX,dumbpop.com,AdvertisingLite
 HOST-SUFFIX,dumedia.ru,AdvertisingLite
@@ -28481,7 +28298,6 @@ HOST-SUFFIX,e.mrtuo.com,AdvertisingLite
 HOST-SUFFIX,e.mushizhubao.com,AdvertisingLite
 HOST-SUFFIX,e.nbhaosheng168.com,AdvertisingLite
 HOST-SUFFIX,e.nejup.com,AdvertisingLite
-HOST-SUFFIX,e.nexac.com,AdvertisingLite
 HOST-SUFFIX,e.okfhn.com,AdvertisingLite
 HOST-SUFFIX,e.oyrim.com,AdvertisingLite
 HOST-SUFFIX,e.poonscn.com,AdvertisingLite
@@ -28575,7 +28391,6 @@ HOST-SUFFIX,eddjf.com,AdvertisingLite
 HOST-SUFFIX,eddong.com,AdvertisingLite
 HOST-SUFFIX,edencourtbrita.info,AdvertisingLite
 HOST-SUFFIX,edesf.xyzxmark.cn,AdvertisingLite
-HOST-SUFFIX,edge.quantserve.com,AdvertisingLite
 HOST-SUFFIX,edge.sqweb.com,AdvertisingLite
 HOST-SUFFIX,edhappearer.info,AdvertisingLite
 HOST-SUFFIX,edigitalsurvey.com,AdvertisingLite
@@ -28659,8 +28474,6 @@ HOST-SUFFIX,encountryf.pro,AdvertisingLite
 HOST-SUFFIX,encoursejaso.site,AdvertisingLite
 HOST-SUFFIX,endpo.in,AdvertisingLite
 HOST-SUFFIX,engage-cdn.schibsted.media,AdvertisingLite
-HOST-SUFFIX,engine.lvehaisen.com,AdvertisingLite
-HOST-SUFFIX,engine.tuia.cn,AdvertisingLite
 HOST-SUFFIX,enjuk.com,AdvertisingLite
 HOST-SUFFIX,enjuw.com,AdvertisingLite
 HOST-SUFFIX,enlightenment.secureshoppingbasket.com,AdvertisingLite
@@ -28685,6 +28498,7 @@ HOST-SUFFIX,epresententifi.info,AdvertisingLite
 HOST-SUFFIX,epro.sogou.com,AdvertisingLite
 HOST-SUFFIX,epro.sohu.com,AdvertisingLite
 HOST-SUFFIX,epsilon.com,AdvertisingLite
+HOST-SUFFIX,eq.10jqka.com.cn,AdvertisingLite
 HOST-SUFFIX,eqads.com,AdvertisingLite
 HOST-SUFFIX,eqiuy.com,AdvertisingLite
 HOST-SUFFIX,eralsstroying.info,AdvertisingLite
@@ -28750,8 +28564,6 @@ HOST-SUFFIX,event-reporting-dot-webylytics.appspot.com,AdvertisingLite
 HOST-SUFFIX,event.dkb.de,AdvertisingLite
 HOST-SUFFIX,event.getblue.io,AdvertisingLite
 HOST-SUFFIX,event.ksosoft.com,AdvertisingLite
-HOST-SUFFIX,event.mackeeper.com,AdvertisingLite
-HOST-SUFFIX,eventlog.beacon.qq.com,AdvertisingLite
 HOST-SUFFIX,eventlog.hd.baofeng.com,AdvertisingLite
 HOST-SUFFIX,eventlogger.soundcloud.com,AdvertisingLite
 HOST-SUFFIX,events-api.outfit7.net,AdvertisingLite
@@ -29041,6 +28853,7 @@ HOST-SUFFIX,fp.nanrenwo.net,AdvertisingLite
 HOST-SUFFIX,fpb.51edu.com,AdvertisingLite
 HOST-SUFFIX,fpb.kuhou.com,AdvertisingLite
 HOST-SUFFIX,fpb.mn586.com,AdvertisingLite
+HOST-SUFFIX,fpb1.apple886.com,AdvertisingLite
 HOST-SUFFIX,fpbb.aizhan.com,AdvertisingLite
 HOST-SUFFIX,fpbbdx1.51240.com,AdvertisingLite
 HOST-SUFFIX,fpbjiansuo.mn586.com,AdvertisingLite
@@ -29086,6 +28899,7 @@ HOST-SUFFIX,fun.content.ninjakiwi.com,AdvertisingLite
 HOST-SUFFIX,fun.wormania.io,AdvertisingLite
 HOST-SUFFIX,fun.ynet.com,AdvertisingLite
 HOST-SUFFIX,fun1.arcadeprehacks.com,AdvertisingLite
+HOST-SUFFIX,fund.10jqka.com.cn,AdvertisingLite
 HOST-SUFFIX,funn.graphiq.com,AdvertisingLite
 HOST-SUFFIX,funshion.net.cn,AdvertisingLite
 HOST-SUFFIX,furmnas.com,AdvertisingLite
@@ -29177,7 +28991,6 @@ HOST-SUFFIX,g52bl.cn,AdvertisingLite
 HOST-SUFFIX,g6rfh.cn,AdvertisingLite
 HOST-SUFFIX,ga.canoe.ca,AdvertisingLite
 HOST-SUFFIX,ga.kvideo.io,AdvertisingLite
-HOST-SUFFIX,gaandroid.talkingdata.net,AdvertisingLite
 HOST-SUFFIX,gad.kugou.com,AdvertisingLite
 HOST-SUFFIX,gadhx.cn,AdvertisingLite
 HOST-SUFFIX,gadsabz.com,AdvertisingLite
@@ -29214,6 +29027,7 @@ HOST-SUFFIX,game.pps.tv,AdvertisingLite
 HOST-SUFFIX,game.qidian.com,AdvertisingLite
 HOST-SUFFIX,game.res.meizu.com,AdvertisingLite
 HOST-SUFFIX,game.rising.cn,AdvertisingLite
+HOST-SUFFIX,game.subway.uu.cc,AdvertisingLite
 HOST-SUFFIX,game.weibo.cn,AdvertisingLite
 HOST-SUFFIX,game.weibo.com,AdvertisingLite
 HOST-SUFFIX,game.weibo.com.cn,AdvertisingLite
@@ -29292,6 +29106,7 @@ HOST-SUFFIX,geili.co,AdvertisingLite
 HOST-SUFFIX,geiyujieda.com,AdvertisingLite
 HOST-SUFFIX,gekko.spiceworks.com,AdvertisingLite
 HOST-SUFFIX,gelinboer.cn,AdvertisingLite
+HOST-SUFFIX,gemini.yahoo.com,AdvertisingLite
 HOST-SUFFIX,gen.alicdn.com,AdvertisingLite
 HOST-SUFFIX,gen.etherscan.io,AdvertisingLite
 HOST-SUFFIX,gentags.com,AdvertisingLite
@@ -29496,6 +29311,7 @@ HOST-SUFFIX,gontent.steamplay.me,AdvertisingLite
 HOST-SUFFIX,goodgz.cn,AdvertisingLite
 HOST-SUFFIX,goods.tudou.com,AdvertisingLite
 HOST-SUFFIX,goodwold.top,AdvertisingLite
+HOST-SUFFIX,google-analytics.com,AdvertisingLite
 HOST-SUFFIX,googlealiyun.cn,AdvertisingLite
 HOST-SUFFIX,googlecommerce.com,AdvertisingLite
 HOST-SUFFIX,googlespider1.cn,AdvertisingLite
@@ -29545,6 +29361,7 @@ HOST-SUFFIX,grementessenti.info,AdvertisingLite
 HOST-SUFFIX,grenatorkovsh.site,AdvertisingLite
 HOST-SUFFIX,grexoacu.com,AdvertisingLite
 HOST-SUFFIX,gridsum-vd.cntv.cn,AdvertisingLite
+HOST-SUFFIX,gridsum.com,AdvertisingLite
 HOST-SUFFIX,gridsumdissector.cn,AdvertisingLite
 HOST-SUFFIX,gridsumdissector.com,AdvertisingLite
 HOST-SUFFIX,gringrin.cn,AdvertisingLite
@@ -29559,6 +29376,7 @@ HOST-SUFFIX,gsasqa.cn,AdvertisingLite
 HOST-SUFFIX,gshtrl.top,AdvertisingLite
 HOST-SUFFIX,gso0.com,AdvertisingLite
 HOST-SUFFIX,gsp1.baidu.com,AdvertisingLite
+HOST-SUFFIX,gss0.bdstatic.com,AdvertisingLite
 HOST-SUFFIX,gssxb.com,AdvertisingLite
 HOST-SUFFIX,gstat.bitauto.com,AdvertisingLite
 HOST-SUFFIX,gstralpolita.info,AdvertisingLite
@@ -29655,7 +29473,6 @@ HOST-SUFFIX,h.canmg.cn,AdvertisingLite
 HOST-SUFFIX,h.cliphunter.com,AdvertisingLite
 HOST-SUFFIX,h.holder.com.ua,AdvertisingLite
 HOST-SUFFIX,h.imedia.cz,AdvertisingLite
-HOST-SUFFIX,h.irs01.com,AdvertisingLite
 HOST-SUFFIX,h.msn.com,AdvertisingLite
 HOST-SUFFIX,h01ce.cn,AdvertisingLite
 HOST-SUFFIX,h0o33.cn,AdvertisingLite
@@ -30071,7 +29888,6 @@ HOST-SUFFIX,hyjyjc.com,AdvertisingLite
 HOST-SUFFIX,hylyl.club,AdvertisingLite
 HOST-SUFFIX,hyperpromote.com,AdvertisingLite
 HOST-SUFFIX,hypers.com,AdvertisingLite
-HOST-SUFFIX,hypersnap.mairuan.com,AdvertisingLite
 HOST-SUFFIX,hypoot.com,AdvertisingLite
 HOST-SUFFIX,hypzv.com,AdvertisingLite
 HOST-SUFFIX,hys4.com,AdvertisingLite
@@ -30104,7 +29920,6 @@ HOST-SUFFIX,i.flow.browser.oppomobile.com,AdvertisingLite
 HOST-SUFFIX,i.holalauncher.com,AdvertisingLite
 HOST-SUFFIX,i.huilixieye.net,AdvertisingLite
 HOST-SUFFIX,i.l.cnn.net,AdvertisingLite
-HOST-SUFFIX,i.liadm.com,AdvertisingLite
 HOST-SUFFIX,i.mmcdn.cn,AdvertisingLite
 HOST-SUFFIX,i.stat.nearme.com.cn,AdvertisingLite
 HOST-SUFFIX,i.syasn.com,AdvertisingLite
@@ -30126,6 +29941,7 @@ HOST-SUFFIX,i87b3.cn,AdvertisingLite
 HOST-SUFFIX,i92xue.com,AdvertisingLite
 HOST-SUFFIX,ia.ctags.cn,AdvertisingLite
 HOST-SUFFIX,ia22.com,AdvertisingLite
+HOST-SUFFIX,iacc.qq.com,AdvertisingLite
 HOST-SUFFIX,iad-01.braze.com,AdvertisingLite
 HOST-SUFFIX,iad-02.braze.com,AdvertisingLite
 HOST-SUFFIX,iad-03.braze.com,AdvertisingLite
@@ -30141,6 +29957,7 @@ HOST-SUFFIX,iadmatvideo.nosdn.127.net,AdvertisingLite
 HOST-SUFFIX,iadmusicmat.music.126.net,AdvertisingLite
 HOST-SUFFIX,iadmusicmatvideo.music.126.net,AdvertisingLite
 HOST-SUFFIX,iads.xinmin.cn,AdvertisingLite
+HOST-SUFFIX,iadsdk.apple.com,AdvertisingLite
 HOST-SUFFIX,iamqqo85467.cn,AdvertisingLite
 HOST-SUFFIX,iangp.com,AdvertisingLite
 HOST-SUFFIX,iangs.com,AdvertisingLite
@@ -30207,6 +30024,7 @@ HOST-SUFFIX,ifacelog.iqiyi.com,AdvertisingLite
 HOST-SUFFIX,ifeib.com,AdvertisingLite
 HOST-SUFFIX,ifengad.3g.ifeng.com,AdvertisingLite
 HOST-SUFFIX,iflow.minfo.baofeng.net,AdvertisingLite
+HOST-SUFFIX,iframe.travel.yahoo.com,AdvertisingLite
 HOST-SUFFIX,ifufen.com,AdvertisingLite
 HOST-SUFFIX,ig.nukefans.net,AdvertisingLite
 HOST-SUFFIX,igexin.com,AdvertisingLite
@@ -30428,7 +30246,6 @@ HOST-SUFFIX,inmobi.cn,AdvertisingLite
 HOST-SUFFIX,inmobi.com,AdvertisingLite
 HOST-SUFFIX,inmobi.net,AdvertisingLite
 HOST-SUFFIX,inmobicdn.cn,AdvertisingLite
-HOST-SUFFIX,inmobicdn.net,AdvertisingLite
 HOST-SUFFIX,inner-active.mobi,AdvertisingLite
 HOST-SUFFIX,innity.com,AdvertisingLite
 HOST-SUFFIX,innity.net,AdvertisingLite
@@ -30491,7 +30308,6 @@ HOST-SUFFIX,ipinyou.com.cn,AdvertisingLite
 HOST-SUFFIX,ipredictive.com,AdvertisingLite
 HOST-SUFFIX,ipsoorel.com,AdvertisingLite
 HOST-SUFFIX,iq24ne.cn,AdvertisingLite
-HOST-SUFFIX,iqiyi.irs01.com,AdvertisingLite
 HOST-SUFFIX,iqiyi.kim,AdvertisingLite
 HOST-SUFFIX,iqiyi.pub,AdvertisingLite
 HOST-SUFFIX,iqiyi.space,AdvertisingLite
@@ -30693,7 +30509,6 @@ HOST-SUFFIX,jiayi1.oss-cn-shanghai.aliyuncs.com,AdvertisingLite
 HOST-SUFFIX,jiayi2019.top,AdvertisingLite
 HOST-SUFFIX,jiazihao.cn,AdvertisingLite
 HOST-SUFFIX,jibn12.jintang114.org,AdvertisingLite
-HOST-SUFFIX,jic.talkingdata.com,AdvertisingLite
 HOST-SUFFIX,jicmutse.com,AdvertisingLite
 HOST-SUFFIX,jidukeji.com,AdvertisingLite
 HOST-SUFFIX,jiedaibao.com,AdvertisingLite
@@ -30812,7 +30627,6 @@ HOST-SUFFIX,jqz9.com,AdvertisingLite
 HOST-SUFFIX,jrclick.jd.com,AdvertisingLite
 HOST-SUFFIX,jrdkc.com,AdvertisingLite
 HOST-SUFFIX,jrhaigou.com,AdvertisingLite
-HOST-SUFFIX,jrlt.beacon.qq.com,AdvertisingLite
 HOST-SUFFIX,jrpt.jrptweb.org,AdvertisingLite
 HOST-SUFFIX,js-1.pchome.net,AdvertisingLite
 HOST-SUFFIX,js.05sun.com,AdvertisingLite
@@ -30862,6 +30676,7 @@ HOST-SUFFIX,js.xiansuper.com,AdvertisingLite
 HOST-SUFFIX,js.xiao7cdn.com,AdvertisingLite
 HOST-SUFFIX,js.xuexila.com,AdvertisingLite
 HOST-SUFFIX,js.yanyue.cn,AdvertisingLite
+HOST-SUFFIX,js.zol.com.cn,AdvertisingLite
 HOST-SUFFIX,js1.2abc8.com,AdvertisingLite
 HOST-SUFFIX,js1.xbaixing.com,AdvertisingLite
 HOST-SUFFIX,js1.zuocai.tv,AdvertisingLite
@@ -31070,7 +30885,6 @@ HOST-SUFFIX,kinesisproxy.hearstlabs.com,AdvertisingLite
 HOST-SUFFIX,kinglian.cn,AdvertisingLite
 HOST-SUFFIX,kingpolo.com.cn,AdvertisingLite
 HOST-SUFFIX,kingwam.com,AdvertisingLite
-HOST-SUFFIX,kio.quanliyouxi.cn,AdvertisingLite
 HOST-SUFFIX,kirilaboola.com,AdvertisingLite
 HOST-SUFFIX,kiss.blockplus.cc,AdvertisingLite
 HOST-SUFFIX,kitchenfurniture.cc,AdvertisingLite
@@ -31205,7 +31019,6 @@ HOST-SUFFIX,kyzhecmvpiaw.com,AdvertisingLite
 HOST-SUFFIX,kz8tr2.cn,AdvertisingLite
 HOST-SUFFIX,l.adiers.com,AdvertisingLite
 HOST-SUFFIX,l.betrad.com,AdvertisingLite
-HOST-SUFFIX,l.minisplat.cn,AdvertisingLite
 HOST-SUFFIX,l.mnjkw.cn,AdvertisingLite
 HOST-SUFFIX,l.qq.com,AdvertisingLite
 HOST-SUFFIX,l.yidianzixun.com,AdvertisingLite
@@ -31310,7 +31123,6 @@ HOST-SUFFIX,lessite.pro,AdvertisingLite
 HOST-SUFFIX,lessplay.com,AdvertisingLite
 HOST-SUFFIX,let83.cn,AdvertisingLite
 HOST-SUFFIX,letaojuan68.com,AdvertisingLite
-HOST-SUFFIX,letv.irs01.com,AdvertisingLite
 HOST-SUFFIX,lexyhome.com,AdvertisingLite
 HOST-SUFFIX,leztc.com,AdvertisingLite
 HOST-SUFFIX,lfcepgb.cn,AdvertisingLite
@@ -31326,6 +31138,7 @@ HOST-SUFFIX,lgjygg.com,AdvertisingLite
 HOST-SUFFIX,lglady.cn,AdvertisingLite
 HOST-SUFFIX,lglkqm.cn,AdvertisingLite
 HOST-SUFFIX,lguir.com,AdvertisingLite
+HOST-SUFFIX,lh.secure.yahoo.com,AdvertisingLite
 HOST-SUFFIX,lhafy.com,AdvertisingLite
 HOST-SUFFIX,lhcyii.cn,AdvertisingLite
 HOST-SUFFIX,lhengilin.com,AdvertisingLite
@@ -31335,6 +31148,7 @@ HOST-SUFFIX,liacyne.pw,AdvertisingLite
 HOST-SUFFIX,lianfuhuang.cn,AdvertisingLite
 HOST-SUFFIX,liangao.com,AdvertisingLite
 HOST-SUFFIX,liangziweixg.com,AdvertisingLite
+HOST-SUFFIX,lianmeng.360.cn,AdvertisingLite
 HOST-SUFFIX,lianyicq.cn,AdvertisingLite
 HOST-SUFFIX,liaoren85.com,AdvertisingLite
 HOST-SUFFIX,liaoruochen.cn,AdvertisingLite
@@ -31387,6 +31201,7 @@ HOST-SUFFIX,lisconcertain.site,AdvertisingLite
 HOST-SUFFIX,lishuanghao.com,AdvertisingLite
 HOST-SUFFIX,listenother.com,AdvertisingLite
 HOST-SUFFIX,listlog.baofeng.net,AdvertisingLite
+HOST-SUFFIX,literally-analytics.appspot.com,AdvertisingLite
 HOST-SUFFIX,litlif.net,AdvertisingLite
 HOST-SUFFIX,littlementok.site,AdvertisingLite
 HOST-SUFFIX,liufang1994.top,AdvertisingLite
@@ -31450,10 +31265,10 @@ HOST-SUFFIX,localnetwork.uop,AdvertisingLite
 HOST-SUFFIX,localytics.com,AdvertisingLite
 HOST-SUFFIX,location.bloomberg.com,AdvertisingLite
 HOST-SUFFIX,location.ximalaya.com,AdvertisingLite
+HOST-SUFFIX,locdrop.query.yahoo.com,AdvertisingLite
 HOST-SUFFIX,locothet.com,AdvertisingLite
 HOST-SUFFIX,log-yex.youdao.com,AdvertisingLite
 HOST-SUFFIX,log.51cto.com,AdvertisingLite
-HOST-SUFFIX,log.aliyuncs.com,AdvertisingLite
 HOST-SUFFIX,log.b612kaji.com,AdvertisingLite
 HOST-SUFFIX,log.collect.yinyuetai.com,AdvertisingLite
 HOST-SUFFIX,log.hunantv.com,AdvertisingLite
@@ -31513,7 +31328,6 @@ HOST-SUFFIX,logs.chelaile.net.cn,AdvertisingLite
 HOST-SUFFIX,logs.dashlane.com,AdvertisingLite
 HOST-SUFFIX,logs.gaana.com,AdvertisingLite
 HOST-SUFFIX,logs.ggweb.nl,AdvertisingLite
-HOST-SUFFIX,logs.newapi.com,AdvertisingLite
 HOST-SUFFIX,logs.thebloggernetwork.com,AdvertisingLite
 HOST-SUFFIX,logs.vmixcore.com,AdvertisingLite
 HOST-SUFFIX,logstat.caixin.com,AdvertisingLite
@@ -31631,6 +31445,7 @@ HOST-SUFFIX,lzkjsj.com,AdvertisingLite
 HOST-SUFFIX,lzmm8.com,AdvertisingLite
 HOST-SUFFIX,lzwla.top,AdvertisingLite
 HOST-SUFFIX,lzytt.com,AdvertisingLite
+HOST-SUFFIX,m-78.jp,AdvertisingLite
 HOST-SUFFIX,m-adash.m.taobao.com,AdvertisingLite
 HOST-SUFFIX,m.027blzs.com,AdvertisingLite
 HOST-SUFFIX,m.107279.com,AdvertisingLite
@@ -31653,14 +31468,12 @@ HOST-SUFFIX,m.axsre.com,AdvertisingLite
 HOST-SUFFIX,m.baidu.com.yiqisee.cn,AdvertisingLite
 HOST-SUFFIX,m.baidu.com.zhiduo.org,AdvertisingLite
 HOST-SUFFIX,m.bailingjiankang.com,AdvertisingLite
-HOST-SUFFIX,m.beacon.sina.com.cn,AdvertisingLite
 HOST-SUFFIX,m.biquge5200.cc,AdvertisingLite
 HOST-SUFFIX,m.bsnnk.com,AdvertisingLite
 HOST-SUFFIX,m.cbeif.com,AdvertisingLite
 HOST-SUFFIX,m.cenrs.com,AdvertisingLite
 HOST-SUFFIX,m.chenhuia.com,AdvertisingLite
 HOST-SUFFIX,m.clubske.com,AdvertisingLite
-HOST-SUFFIX,m.cudaojia.com,AdvertisingLite
 HOST-SUFFIX,m.dbaiz.com,AdvertisingLite
 HOST-SUFFIX,m.doodlemobile.com,AdvertisingLite
 HOST-SUFFIX,m.du1du.org,AdvertisingLite
@@ -31722,6 +31535,7 @@ HOST-SUFFIX,m.puooi.com,AdvertisingLite
 HOST-SUFFIX,m.qcw.com,AdvertisingLite
 HOST-SUFFIX,m.qianka.com,AdvertisingLite
 HOST-SUFFIX,m.qiyunmuye.com,AdvertisingLite
+HOST-SUFFIX,m.qpic.cn,AdvertisingLite
 HOST-SUFFIX,m.qulishi.com,AdvertisingLite
 HOST-SUFFIX,m.qusub.com,AdvertisingLite
 HOST-SUFFIX,m.qvxyz.com,AdvertisingLite
@@ -31752,6 +31566,7 @@ HOST-SUFFIX,m.xingxd.com,AdvertisingLite
 HOST-SUFFIX,m.xkqpco.com.com,AdvertisingLite
 HOST-SUFFIX,m.yalayi.com,AdvertisingLite
 HOST-SUFFIX,m.yangjingbang.net,AdvertisingLite
+HOST-SUFFIX,m.yap.yahoo.com,AdvertisingLite
 HOST-SUFFIX,m.yes.youku.com,AdvertisingLite
 HOST-SUFFIX,m.yingchengtou.com,AdvertisingLite
 HOST-SUFFIX,m.yuandajiayuan.com,AdvertisingLite
@@ -31786,7 +31601,6 @@ HOST-SUFFIX,ma.baidu.com,AdvertisingLite
 HOST-SUFFIX,ma1.meishij.net,AdvertisingLite
 HOST-SUFFIX,ma2.meishij.net,AdvertisingLite
 HOST-SUFFIX,maccms.tan5858.com,AdvertisingLite
-HOST-SUFFIX,mackeeperapp.mackeeper.com,AdvertisingLite
 HOST-SUFFIX,macplatform.wondershare.com,AdvertisingLite
 HOST-SUFFIX,mad.m.maxthon.cn,AdvertisingLite
 HOST-SUFFIX,madhouse.cn,AdvertisingLite
@@ -31828,6 +31642,7 @@ HOST-SUFFIX,mao1.jsnovel.com,AdvertisingLite
 HOST-SUFFIX,maokdata.com,AdvertisingLite
 HOST-SUFFIX,maomaotang.com,AdvertisingLite
 HOST-SUFFIX,maoyumao.net,AdvertisingLite
+HOST-SUFFIX,map-mobile-opnimg.cdn.bcebos.com,AdvertisingLite
 HOST-SUFFIX,map.media6degrees.com,AdvertisingLite
 HOST-SUFFIX,maphuahin.com,AdvertisingLite
 HOST-SUFFIX,mapp.qzone.qq.com,AdvertisingLite
@@ -31842,6 +31657,7 @@ HOST-SUFFIX,marketing.888.com,AdvertisingLite
 HOST-SUFFIX,marketing.etouch.cn,AdvertisingLite
 HOST-SUFFIX,marketing.kalahari.net,AdvertisingLite
 HOST-SUFFIX,marketing.nodesource.com,AdvertisingLite
+HOST-SUFFIX,marketingsolutions.yahoo.com,AdvertisingLite
 HOST-SUFFIX,marketo.net,AdvertisingLite
 HOST-SUFFIX,marwinhitted.site,AdvertisingLite
 HOST-SUFFIX,masdk.3g.qq.com,AdvertisingLite
@@ -31885,6 +31701,7 @@ HOST-SUFFIX,mbusdw.cn,AdvertisingLite
 HOST-SUFFIX,mc.hujiang.com,AdvertisingLite
 HOST-SUFFIX,mc.tvzhe.com,AdvertisingLite
 HOST-SUFFIX,mc.weather.com.cn,AdvertisingLite
+HOST-SUFFIX,mc.yandex.ru,AdvertisingLite
 HOST-SUFFIX,mcaik.com,AdvertisingLite
 HOST-SUFFIX,mcdhshlsboom.com,AdvertisingLite
 HOST-SUFFIX,mcgi.v.qq.com,AdvertisingLite
@@ -32014,7 +31831,6 @@ HOST-SUFFIX,mhj765.xyz,AdvertisingLite
 HOST-SUFFIX,mhjk.1391.com,AdvertisingLite
 HOST-SUFFIX,mhuodong.elong.com,AdvertisingLite
 HOST-SUFFIX,mhuos.com,AdvertisingLite
-HOST-SUFFIX,mi.gdt.qq.com,AdvertisingLite
 HOST-SUFFIX,miaiche.cn,AdvertisingLite
 HOST-SUFFIX,miakalyn.pw,AdvertisingLite
 HOST-SUFFIX,miam4.cn,AdvertisingLite
@@ -32180,7 +31996,6 @@ HOST-SUFFIX,mobclix.com,AdvertisingLite
 HOST-SUFFIX,mobfox.com,AdvertisingLite
 HOST-SUFFIX,mobgi.com,AdvertisingLite
 HOST-SUFFIX,mobile-pubt.ele.me,AdvertisingLite
-HOST-SUFFIX,mobile-service.segment.com,AdvertisingLite
 HOST-SUFFIX,mobileads.dx.cn,AdvertisingLite
 HOST-SUFFIX,mobileads.google.com,AdvertisingLite
 HOST-SUFFIX,mobileads.msn.com,AdvertisingLite
@@ -32261,7 +32076,7 @@ HOST-SUFFIX,mqqad.cs0309.html5.qq.com,AdvertisingLite
 HOST-SUFFIX,mqqad.html5.qq.com,AdvertisingLite
 HOST-SUFFIX,mqqadr.reader.qq.com,AdvertisingLite
 HOST-SUFFIX,mqs.ioam.de,AdvertisingLite
-HOST-SUFFIX,mr.da.netease.com,AdvertisingLite
+HOST-SUFFIX,mqtt.zhihu.com,AdvertisingLite
 HOST-SUFFIX,mr087.cn,AdvertisingLite
 HOST-SUFFIX,mr5aqoqlegsp.com,AdvertisingLite
 HOST-SUFFIX,mrelko.com,AdvertisingLite
@@ -32410,7 +32225,6 @@ HOST-SUFFIX,nbsdk-baichuan.alicdn.com,AdvertisingLite
 HOST-SUFFIX,nbsdk-baichuan.taobao.com,AdvertisingLite
 HOST-SUFFIX,nby360.com,AdvertisingLite
 HOST-SUFFIX,nbzq.net,AdvertisingLite
-HOST-SUFFIX,nc.gdt.qq.com,AdvertisingLite
 HOST-SUFFIX,nc004x.corp.youdao.com,AdvertisingLite
 HOST-SUFFIX,nc045x.corp.youdao.com,AdvertisingLite
 HOST-SUFFIX,ncachear.com,AdvertisingLite
@@ -32455,7 +32269,6 @@ HOST-SUFFIX,network.sofeminine.co.uk,AdvertisingLite
 HOST-SUFFIX,networkbench.com,AdvertisingLite
 HOST-SUFFIX,never.ovh,AdvertisingLite
 HOST-SUFFIX,new.htcui.com,AdvertisingLite
-HOST-SUFFIX,new.ltheanine.cn,AdvertisingLite
 HOST-SUFFIX,new.taobc.com,AdvertisingLite
 HOST-SUFFIX,new.yokaunion.com,AdvertisingLite
 HOST-SUFFIX,new.zhqiu.com,AdvertisingLite
@@ -32630,7 +32443,6 @@ HOST-SUFFIX,ntpddq.com,AdvertisingLite
 HOST-SUFFIX,ntsartingaccura.info,AdvertisingLite
 HOST-SUFFIX,ntsimprovide.info,AdvertisingLite
 HOST-SUFFIX,ntvcld-a.akamaihd.net,AdvertisingLite
-HOST-SUFFIX,ntx.quanliyouxi.cn,AdvertisingLite
 HOST-SUFFIX,ntxiangtai.com,AdvertisingLite
 HOST-SUFFIX,nunc-china.com,AdvertisingLite
 HOST-SUFFIX,nuonuo1.icu,AdvertisingLite
@@ -32667,7 +32479,6 @@ HOST-SUFFIX,nzydzsw.com,AdvertisingLite
 HOST-SUFFIX,o.08jm.cn,AdvertisingLite
 HOST-SUFFIX,o.if.qidian.com,AdvertisingLite
 HOST-SUFFIX,o.jy135.com,AdvertisingLite
-HOST-SUFFIX,o.minisplat.cn,AdvertisingLite
 HOST-SUFFIX,o.phb123.com,AdvertisingLite
 HOST-SUFFIX,o091i.com,AdvertisingLite
 HOST-SUFFIX,o1.jyjyj.cn,AdvertisingLite
@@ -32781,6 +32592,7 @@ HOST-SUFFIX,onclicktop.com,AdvertisingLite
 HOST-SUFFIX,onclkds.com,AdvertisingLite
 HOST-SUFFIX,one.520319.cn,AdvertisingLite
 HOST-SUFFIX,oneapm.com,AdvertisingLite
+HOST-SUFFIX,onepush.query.yahoo.com,AdvertisingLite
 HOST-SUFFIX,onesegreativec.site,AdvertisingLite
 HOST-SUFFIX,onesoft.im,AdvertisingLite
 HOST-SUFFIX,onetad.com,AdvertisingLite
@@ -32883,6 +32695,7 @@ HOST-SUFFIX,owusxlr.cn,AdvertisingLite
 HOST-SUFFIX,ox-i.cordillera.tv,AdvertisingLite
 HOST-SUFFIX,ox.furaffinity.net,AdvertisingLite
 HOST-SUFFIX,oyzsverimywg.com,AdvertisingLite
+HOST-SUFFIX,ozone.10jqka.com.cn,AdvertisingLite
 HOST-SUFFIX,p-log.ykimg.com,AdvertisingLite
 HOST-SUFFIX,p.7060.la,AdvertisingLite
 HOST-SUFFIX,p.99mssj.com,AdvertisingLite
@@ -32923,6 +32736,7 @@ HOST-SUFFIX,p242.plainwrk.name,AdvertisingLite
 HOST-SUFFIX,p2p.huya.com,AdvertisingLite
 HOST-SUFFIX,p2pmid.baofeng.com,AdvertisingLite
 HOST-SUFFIX,p3p.sogou.com,AdvertisingLite
+HOST-SUFFIX,p3p.yahoo.com,AdvertisingLite
 HOST-SUFFIX,p3tt.com,AdvertisingLite
 HOST-SUFFIX,p4p.sina.com.cn,AdvertisingLite
 HOST-SUFFIX,p4psearch.china.alibaba.com,AdvertisingLite
@@ -32947,7 +32761,6 @@ HOST-SUFFIX,pagead.l.google.com,AdvertisingLite
 HOST-SUFFIX,pagechoice.com,AdvertisingLite
 HOST-SUFFIX,pagechoice.net,AdvertisingLite
 HOST-SUFFIX,pageinfo.motorsport.com,AdvertisingLite
-HOST-SUFFIX,pages2.marketo.com,AdvertisingLite
 HOST-SUFFIX,pageshow.dftoutiao.com,AdvertisingLite
 HOST-SUFFIX,pagiwp.com,AdvertisingLite
 HOST-SUFFIX,pagnookr.net,AdvertisingLite
@@ -32972,14 +32785,12 @@ HOST-SUFFIX,papajia55.com,AdvertisingLite
 HOST-SUFFIX,parallelsdesktop.cn,AdvertisingLite
 HOST-SUFFIX,paratingsulik.site,AdvertisingLite
 HOST-SUFFIX,parketbedde.info,AdvertisingLite
-HOST-SUFFIX,parking.zunmi.cn,AdvertisingLite
 HOST-SUFFIX,parsely.com,AdvertisingLite
 HOST-SUFFIX,partner-safe.men,AdvertisingLite
 HOST-SUFFIX,partner.bargaindomains.com,AdvertisingLite
 HOST-SUFFIX,partner.bargainhosts.com,AdvertisingLite
 HOST-SUFFIX,partner.catchy.com,AdvertisingLite
 HOST-SUFFIX,partner.cynapse.com,AdvertisingLite
-HOST-SUFFIX,partner.permutive.app,AdvertisingLite
 HOST-SUFFIX,partner.premiumdomains.com,AdvertisingLite
 HOST-SUFFIX,partner.premiumhosts.com,AdvertisingLite
 HOST-SUFFIX,partner.toutiao.com,AdvertisingLite
@@ -32999,6 +32810,7 @@ HOST-SUFFIX,partnerwork.men,AdvertisingLite
 HOST-SUFFIX,party-nngvitbizn.now.sh,AdvertisingLite
 HOST-SUFFIX,pasaigul.com,AdvertisingLite
 HOST-SUFFIX,pasco.cc,AdvertisingLite
+HOST-SUFFIX,pass.1688.com,AdvertisingLite
 HOST-SUFFIX,pass1.soogif.com,AdvertisingLite
 HOST-SUFFIX,pass2.soogif.com,AdvertisingLite
 HOST-SUFFIX,passport-log.youku.com,AdvertisingLite
@@ -33029,11 +32841,13 @@ HOST-SUFFIX,pc.107788.com,AdvertisingLite
 HOST-SUFFIX,pc.uf.ksosoft.com,AdvertisingLite
 HOST-SUFFIX,pc.videoclick.baidu.com,AdvertisingLite
 HOST-SUFFIX,pcaoo.com,AdvertisingLite
-HOST-SUFFIX,pcauto.irs01.com,AdvertisingLite
 HOST-SUFFIX,pcbrowser.dd.qq.com,AdvertisingLite
 HOST-SUFFIX,pcd.autohome.com.cn,AdvertisingLite
 HOST-SUFFIX,pcfg.wps.cn,AdvertisingLite
 HOST-SUFFIX,pcjdyp.com,AdvertisingLite
+HOST-SUFFIX,pclick.europe.yahoo.com,AdvertisingLite
+HOST-SUFFIX,pclick.internal.yahoo.com,AdvertisingLite
+HOST-SUFFIX,pclick.yahoo.com,AdvertisingLite
 HOST-SUFFIX,pclog.dftoutiao.com,AdvertisingLite
 HOST-SUFFIX,pclog.suishenyun.net,AdvertisingLite
 HOST-SUFFIX,pcminitj.dftoutiao.com,AdvertisingLite
@@ -33043,7 +32857,6 @@ HOST-SUFFIX,pcommaging.site,AdvertisingLite
 HOST-SUFFIX,pcsoftwords.dftoutiao.com,AdvertisingLite
 HOST-SUFFIX,pcvideoaliyun.titan.mgtv.com,AdvertisingLite
 HOST-SUFFIX,pcvideoyd.titan.mgtv.com,AdvertisingLite
-HOST-SUFFIX,pcweb-v1.log.mgtv.com,AdvertisingLite
 HOST-SUFFIX,pcweb.v1.mgtv.com,AdvertisingLite
 HOST-SUFFIX,pcxzo.pluto.sogou.com,AdvertisingLite
 HOST-SUFFIX,pd-news.com,AdvertisingLite
@@ -33185,23 +32998,19 @@ HOST-SUFFIX,pixel-static.spotify.com,AdvertisingLite
 HOST-SUFFIX,pixel.1und1.de,AdvertisingLite
 HOST-SUFFIX,pixel.4players.de,AdvertisingLite
 HOST-SUFFIX,pixel.bild.de,AdvertisingLite
-HOST-SUFFIX,pixel.cdnwidget.com,AdvertisingLite
 HOST-SUFFIX,pixel.digitalspy.co.uk,AdvertisingLite
 HOST-SUFFIX,pixel.dorehernowi.pro,AdvertisingLite
 HOST-SUFFIX,pixel.fanbridge.com,AdvertisingLite
-HOST-SUFFIX,pixel.glimr.io,AdvertisingLite
 HOST-SUFFIX,pixel.honestjohn.co.uk,AdvertisingLite
 HOST-SUFFIX,pixel.naij.com,AdvertisingLite
 HOST-SUFFIX,pixel.newscgp.com,AdvertisingLite
 HOST-SUFFIX,pixel.newsdiscover.com.au,AdvertisingLite
 HOST-SUFFIX,pixel.pcworld.com,AdvertisingLite
 HOST-SUFFIX,pixel.prosieben.de,AdvertisingLite
-HOST-SUFFIX,pixel.quantserve.com,AdvertisingLite
 HOST-SUFFIX,pixel.reddit.com,AdvertisingLite
 HOST-SUFFIX,pixel.solvemedia.com,AdvertisingLite
 HOST-SUFFIX,pixel.spotify.com,AdvertisingLite
 HOST-SUFFIX,pixel.staging.tree.com,AdvertisingLite
-HOST-SUFFIX,pixel.tapad.com,AdvertisingLite
 HOST-SUFFIX,pixel.tree.com,AdvertisingLite
 HOST-SUFFIX,pixel.vihub.ru,AdvertisingLite
 HOST-SUFFIX,pixel.widgetly.com,AdvertisingLite
@@ -33321,7 +33130,6 @@ HOST-SUFFIX,pqnlorg.cn,AdvertisingLite
 HOST-SUFFIX,pqwtrq.xyz,AdvertisingLite
 HOST-SUFFIX,pr-static.empflix.com,AdvertisingLite
 HOST-SUFFIX,pr-static.tnaflix.com,AdvertisingLite
-HOST-SUFFIX,pr.da.netease.com,AdvertisingLite
 HOST-SUFFIX,pr00001.com,AdvertisingLite
 HOST-SUFFIX,pr33.cn,AdvertisingLite
 HOST-SUFFIX,practivate.adobe.com,AdvertisingLite
@@ -33352,7 +33160,6 @@ HOST-SUFFIX,production.mcs.delve.cust.lldns.net,AdvertisingLite
 HOST-SUFFIX,productorbash.info,AdvertisingLite
 HOST-SUFFIX,productorsy.pro,AdvertisingLite
 HOST-SUFFIX,profbigo.com,AdvertisingLite
-HOST-SUFFIX,profile.ssp.rambler.ru,AdvertisingLite
 HOST-SUFFIX,prographiciko.site,AdvertisingLite
 HOST-SUFFIX,prohibited.cn,AdvertisingLite
 HOST-SUFFIX,projectwonderful.com,AdvertisingLite
@@ -33464,6 +33271,7 @@ HOST-SUFFIX,pv.enet.com.cn,AdvertisingLite
 HOST-SUFFIX,pv.focus.cn,AdvertisingLite
 HOST-SUFFIX,pv.funshion.com,AdvertisingLite
 HOST-SUFFIX,pv.sogou.com,AdvertisingLite
+HOST-SUFFIX,pv.sohu.com,AdvertisingLite
 HOST-SUFFIX,pv.udn.com,AdvertisingLite
 HOST-SUFFIX,pv.zdnet.com.cn,AdvertisingLite
 HOST-SUFFIX,pv.zol.com.cn,AdvertisingLite
@@ -33484,7 +33292,6 @@ HOST-SUFFIX,pwa.telephoneannuaire.fr,AdvertisingLite
 HOST-SUFFIX,pwj.biqugezw.com,AdvertisingLite
 HOST-SUFFIX,pwjhg.com,AdvertisingLite
 HOST-SUFFIX,pwjmzqx.cn,AdvertisingLite
-HOST-SUFFIX,px.ads.linkedin.com,AdvertisingLite
 HOST-SUFFIX,px.boundhub.com,AdvertisingLite
 HOST-SUFFIX,px.excitedigitalmedia.com,AdvertisingLite
 HOST-SUFFIX,px.media-serving.com,AdvertisingLite
@@ -33505,7 +33312,6 @@ HOST-SUFFIX,pzhygu.cn,AdvertisingLite
 HOST-SUFFIX,pzrj6.top,AdvertisingLite
 HOST-SUFFIX,pzuth.cn,AdvertisingLite
 HOST-SUFFIX,pzvlnh.cn,AdvertisingLite
-HOST-SUFFIX,q.i.gdt.qq.com,AdvertisingLite
 HOST-SUFFIX,q.ox11.com,AdvertisingLite
 HOST-SUFFIX,q0uz4c.cn,AdvertisingLite
 HOST-SUFFIX,q1.yyxwzx.com,AdvertisingLite
@@ -33611,9 +33417,7 @@ HOST-SUFFIX,qo26.com,AdvertisingLite
 HOST-SUFFIX,qoiusky.com,AdvertisingLite
 HOST-SUFFIX,qooic.com,AdvertisingLite
 HOST-SUFFIX,qoredi.com,AdvertisingLite
-HOST-SUFFIX,qosp.msg.71.am,AdvertisingLite
 HOST-SUFFIX,qpokok.com,AdvertisingLite
-HOST-SUFFIX,qq.irs01.com,AdvertisingLite
 HOST-SUFFIX,qq.tapiche.cn,AdvertisingLite
 HOST-SUFFIX,qq0au.cn,AdvertisingLite
 HOST-SUFFIX,qq2.co,AdvertisingLite
@@ -33649,6 +33453,7 @@ HOST-SUFFIX,quandangdang.net,AdvertisingLite
 HOST-SUFFIX,quanjiapp.cn,AdvertisingLite
 HOST-SUFFIX,quansj.cn,AdvertisingLite
 HOST-SUFFIX,quavomi.com,AdvertisingLite
+HOST-SUFFIX,qubitanalytics.appspot.com,AdvertisingLite
 HOST-SUFFIX,qucaigg.com,AdvertisingLite
 HOST-SUFFIX,queene.cn,AdvertisingLite
 HOST-SUFFIX,questionmarket.com,AdvertisingLite
@@ -33751,7 +33556,6 @@ HOST-SUFFIX,rcv.iclicash.com,AdvertisingLite
 HOST-SUFFIX,rcynoe.cn,AdvertisingLite
 HOST-SUFFIX,rcyy3.kaopuwangjz.com,AdvertisingLite
 HOST-SUFFIX,rd.autohome.com.cn,AdvertisingLite
-HOST-SUFFIX,rd.da.netease.com,AdvertisingLite
 HOST-SUFFIX,rd.e.sogou.com,AdvertisingLite
 HOST-SUFFIX,rd.kuaigames.com,AdvertisingLite
 HOST-SUFFIX,rdbd.xsread.com,AdvertisingLite
@@ -33902,7 +33706,6 @@ HOST-SUFFIX,rl.heise.de,AdvertisingLite
 HOST-SUFFIX,rl972.cn,AdvertisingLite
 HOST-SUFFIX,rlcdn.com,AdvertisingLite
 HOST-SUFFIX,rlinks.one.in,AdvertisingLite
-HOST-SUFFIX,rm.gdt.qq.com,AdvertisingLite
 HOST-SUFFIX,rm.sina.com.cn,AdvertisingLite
 HOST-SUFFIX,rmads.eu.msn.com,AdvertisingLite
 HOST-SUFFIX,rmads.msn.com,AdvertisingLite
@@ -33991,7 +33794,6 @@ HOST-SUFFIX,ruxmc.cn,AdvertisingLite
 HOST-SUFFIX,ruyidk.com,AdvertisingLite
 HOST-SUFFIX,ruyiqufu.com,AdvertisingLite
 HOST-SUFFIX,rv.modanisa.com,AdvertisingLite
-HOST-SUFFIX,rvb.quanliyouxi.cn,AdvertisingLite
 HOST-SUFFIX,rwjfs.com,AdvertisingLite
 HOST-SUFFIX,rx616.cn,AdvertisingLite
 HOST-SUFFIX,rxwan.com,AdvertisingLite
@@ -34013,13 +33815,11 @@ HOST-SUFFIX,s.baidu.com,AdvertisingLite
 HOST-SUFFIX,s.cdn.u17t.com,AdvertisingLite
 HOST-SUFFIX,s.clickability.com,AdvertisingLite
 HOST-SUFFIX,s.com2us.net,AdvertisingLite
-HOST-SUFFIX,s.cr-nielsen.com,AdvertisingLite
 HOST-SUFFIX,s.ddstu.com,AdvertisingLite
 HOST-SUFFIX,s.de123.net,AdvertisingLite
 HOST-SUFFIX,s.doyo.cn,AdvertisingLite
 HOST-SUFFIX,s.dpcq1.net,AdvertisingLite
 HOST-SUFFIX,s.edeka.de,AdvertisingLite
-HOST-SUFFIX,s.gdt.qq.com,AdvertisingLite
 HOST-SUFFIX,s.go2yd.com,AdvertisingLite
 HOST-SUFFIX,s.haiyunx.com,AdvertisingLite
 HOST-SUFFIX,s.img.mix.sina.com.cn,AdvertisingLite
@@ -34153,7 +33953,6 @@ HOST-SUFFIX,saxn.sina.com.cn,AdvertisingLite
 HOST-SUFFIX,saxs.sina.com.cn,AdvertisingLite
 HOST-SUFFIX,saxxaz.taohuayuan8888.com,AdvertisingLite
 HOST-SUFFIX,sayac.hurriyettv.com,AdvertisingLite
-HOST-SUFFIX,sb.scorecardresearch.com,AdvertisingLite
 HOST-SUFFIX,sb88b.com,AdvertisingLite
 HOST-SUFFIX,sbbd1.qulishi.com,AdvertisingLite
 HOST-SUFFIX,sbenx.com,AdvertisingLite
@@ -34164,7 +33963,6 @@ HOST-SUFFIX,sbpb1.chuiyue.com,AdvertisingLite
 HOST-SUFFIX,sbpb1.qulishi.com,AdvertisingLite
 HOST-SUFFIX,sbroughhig.info,AdvertisingLite
 HOST-SUFFIX,sbrqp.com,AdvertisingLite
-HOST-SUFFIX,sc.58mingtian.cn,AdvertisingLite
 HOST-SUFFIX,sc.cc.com,AdvertisingLite
 HOST-SUFFIX,sc.chinaiiss.com,AdvertisingLite
 HOST-SUFFIX,sc.csai.cn,AdvertisingLite
@@ -34266,7 +34064,6 @@ HOST-SUFFIX,sec-cdn.static.xiaomi.net,AdvertisingLite
 HOST-SUFFIX,sec-cloud.cn,AdvertisingLite
 HOST-SUFFIX,secpay.wostore.cn,AdvertisingLite
 HOST-SUFFIX,secretmedia.s3.amazonaws.com,AdvertisingLite
-HOST-SUFFIX,secure.quantserve.com,AdvertisingLite
 HOST-SUFFIX,securecloud-dt.com,AdvertisingLite
 HOST-SUFFIX,secured-iphone.club,AdvertisingLite
 HOST-SUFFIX,secured-phone.club,AdvertisingLite
@@ -34353,6 +34150,7 @@ HOST-SUFFIX,shglegle.com,AdvertisingLite
 HOST-SUFFIX,shibagongfang.com,AdvertisingLite
 HOST-SUFFIX,shibeiou.com,AdvertisingLite
 HOST-SUFFIX,shidailw.com,AdvertisingLite
+HOST-SUFFIX,shifen.com,AdvertisingLite
 HOST-SUFFIX,shiftrro.com,AdvertisingLite
 HOST-SUFFIX,shijiezhidao.com,AdvertisingLite
 HOST-SUFFIX,shili.downxia.com,AdvertisingLite
@@ -34375,6 +34173,7 @@ HOST-SUFFIX,shop.yinyuetai.com,AdvertisingLite
 HOST-SUFFIX,shop265.com,AdvertisingLite
 HOST-SUFFIX,shoppingpartners2.futurenet.com,AdvertisingLite
 HOST-SUFFIX,shorug.cn,AdvertisingLite
+HOST-SUFFIX,shouji.360.cn,AdvertisingLite
 HOST-SUFFIX,shouji.sougou.com,AdvertisingLite
 HOST-SUFFIX,shouwangba.cn,AdvertisingLite
 HOST-SUFFIX,shouyoutan.com,AdvertisingLite
@@ -34452,6 +34251,7 @@ HOST-SUFFIX,sitescout.com,AdvertisingLite
 HOST-SUFFIX,sitetag.us,AdvertisingLite
 HOST-SUFFIX,sitetoway.com,AdvertisingLite
 HOST-SUFFIX,sixgen.cn,AdvertisingLite
+HOST-SUFFIX,sj.uukanshu.com,AdvertisingLite
 HOST-SUFFIX,sj1.3987.com,AdvertisingLite
 HOST-SUFFIX,sjaidu.com,AdvertisingLite
 HOST-SUFFIX,sjarvis.taobao.com,AdvertisingLite
@@ -34524,7 +34324,6 @@ HOST-SUFFIX,soft.data.weather.360.cn,AdvertisingLite
 HOST-SUFFIX,soft.tbs.imtt.qq.com,AdvertisingLite
 HOST-SUFFIX,softtest.vip,AdvertisingLite
 HOST-SUFFIX,softxbutt.com,AdvertisingLite
-HOST-SUFFIX,sohu.irs01.com,AdvertisingLite
 HOST-SUFFIX,sohu999.com,AdvertisingLite
 HOST-SUFFIX,sokoyo-fq.com,AdvertisingLite
 HOST-SUFFIX,solicensusuntf.site,AdvertisingLite
@@ -34725,8 +34524,6 @@ HOST-SUFFIX,ssix.io,AdvertisingLite
 HOST-SUFFIX,ssjpx.com,AdvertisingLite
 HOST-SUFFIX,ssjy168.com,AdvertisingLite
 HOST-SUFFIX,ssl-cdn.static.browser.mi-img.com,AdvertisingLite
-HOST-SUFFIX,ssl-youtube.2cnt.net,AdvertisingLite
-HOST-SUFFIX,ssl.google-analytics.com,AdvertisingLite
 HOST-SUFFIX,ssl.hyhzy.cn,AdvertisingLite
 HOST-SUFFIX,ssmuse1314.cn,AdvertisingLite
 HOST-SUFFIX,ssorsophicla.info,AdvertisingLite
@@ -34759,7 +34556,6 @@ HOST-SUFFIX,st.holaworld.cn,AdvertisingLite
 HOST-SUFFIX,st.targetix.net,AdvertisingLite
 HOST-SUFFIX,st.tmgrup.com.tr,AdvertisingLite
 HOST-SUFFIX,st.vq.ku6.cn,AdvertisingLite
-HOST-SUFFIX,st.yandexadexchange.net,AdvertisingLite
 HOST-SUFFIX,st.zzhyyj.com,AdvertisingLite
 HOST-SUFFIX,st123.info,AdvertisingLite
 HOST-SUFFIX,sta.ganji.com,AdvertisingLite
@@ -34768,7 +34564,6 @@ HOST-SUFFIX,sta.holagames.com,AdvertisingLite
 HOST-SUFFIX,sta.jcjk0451.com,AdvertisingLite
 HOST-SUFFIX,stadig0.ifeng.com,AdvertisingLite
 HOST-SUFFIX,staging.admin.e.mi.com,AdvertisingLite
-HOST-SUFFIX,stags.bluekai.com,AdvertisingLite
 HOST-SUFFIX,stakenpolise.site,AdvertisingLite
 HOST-SUFFIX,staqnet.com,AdvertisingLite
 HOST-SUFFIX,star8.net,AdvertisingLite
@@ -34808,7 +34603,6 @@ HOST-SUFFIX,stat.pandora.xiaomi.com,AdvertisingLite
 HOST-SUFFIX,stat.ppstream.com,AdvertisingLite
 HOST-SUFFIX,stat.pptv.com,AdvertisingLite
 HOST-SUFFIX,stat.prsmedia.fr,AdvertisingLite
-HOST-SUFFIX,stat.radar.imgsmail.ru,AdvertisingLite
 HOST-SUFFIX,stat.ruvr.ru,AdvertisingLite
 HOST-SUFFIX,stat.simba.taobao.com,AdvertisingLite
 HOST-SUFFIX,stat.tianya.cn,AdvertisingLite
@@ -34871,7 +34665,6 @@ HOST-SUFFIX,stats.chinaz.com,AdvertisingLite
 HOST-SUFFIX,stats.christianpost.com,AdvertisingLite
 HOST-SUFFIX,stats.clear-media.com,AdvertisingLite
 HOST-SUFFIX,stats.clickability.com,AdvertisingLite
-HOST-SUFFIX,stats.cloudwp.io,AdvertisingLite
 HOST-SUFFIX,stats.developingperspective.com,AdvertisingLite
 HOST-SUFFIX,stats.digg.com,AdvertisingLite
 HOST-SUFFIX,stats.dmp.ghac.cn,AdvertisingLite
@@ -34951,7 +34744,6 @@ HOST-SUFFIX,store.xl.api.3g.youku.com,AdvertisingLite
 HOST-SUFFIX,storeconfig.mistat.xiaomi.com,AdvertisingLite
 HOST-SUFFIX,storewidget.pcauthority.com.au,AdvertisingLite
 HOST-SUFFIX,storygize.net,AdvertisingLite
-HOST-SUFFIX,strategy.beacon.qq.com,AdvertisingLite
 HOST-SUFFIX,stream.heavenmedia.net,AdvertisingLite
 HOST-SUFFIX,streamclub.best,AdvertisingLite
 HOST-SUFFIX,streamclub.fun,AdvertisingLite
@@ -34969,6 +34761,7 @@ HOST-SUFFIX,styheremo.site,AdvertisingLite
 HOST-SUFFIX,su.bdimg.com,AdvertisingLite
 HOST-SUFFIX,su.bdstatic.com,AdvertisingLite
 HOST-SUFFIX,su9orw.cn,AdvertisingLite
+HOST-SUFFIX,sub.powerapple.com,AdvertisingLite
 HOST-SUFFIX,sub.topber.com,AdvertisingLite
 HOST-SUFFIX,subshall.cn,AdvertisingLite
 HOST-SUFFIX,substandferex.site,AdvertisingLite
@@ -34997,7 +34790,6 @@ HOST-SUFFIX,supfast.net,AdvertisingLite
 HOST-SUFFIX,surfacecharo.info,AdvertisingLite
 HOST-SUFFIX,surgermystem.site,AdvertisingLite
 HOST-SUFFIX,surv.xbizmedia.com,AdvertisingLite
-HOST-SUFFIX,survey.watson.microsoft.com,AdvertisingLite
 HOST-SUFFIX,surveys.cnet.com,AdvertisingLite
 HOST-SUFFIX,susapi.dev.surepush.cn,AdvertisingLite
 HOST-SUFFIX,susapi.lenovomm.com,AdvertisingLite
@@ -35005,6 +34797,7 @@ HOST-SUFFIX,suukcn.com,AdvertisingLite
 HOST-SUFFIX,suvset.sohu.com,AdvertisingLite
 HOST-SUFFIX,suwo0n.com,AdvertisingLite
 HOST-SUFFIX,suzihaza.com,AdvertisingLite
+HOST-SUFFIX,sv.map.baidu.com,AdvertisingLite
 HOST-SUFFIX,sv719.dreamdays.cn,AdvertisingLite
 HOST-SUFFIX,svfwer.top,AdvertisingLite
 HOST-SUFFIX,svsatrerbxh.com,AdvertisingLite
@@ -35056,12 +34849,10 @@ HOST-SUFFIX,symaj.cn,AdvertisingLite
 HOST-SUFFIX,synacast.com,AdvertisingLite
 HOST-SUFFIX,sync-dsp.ad-m.asia,AdvertisingLite
 HOST-SUFFIX,sync-eu.exe.bid,AdvertisingLite
-HOST-SUFFIX,sync-tm.everesttech.net,AdvertisingLite
 HOST-SUFFIX,sync.1dmp.io,AdvertisingLite
 HOST-SUFFIX,sync.1rx.io,AdvertisingLite
 HOST-SUFFIX,sync.audsp.com,AdvertisingLite
 HOST-SUFFIX,sync.audtd.com,AdvertisingLite
-HOST-SUFFIX,sync.crwdcntrl.net,AdvertisingLite
 HOST-SUFFIX,sync.morgdm.ru,AdvertisingLite
 HOST-SUFFIX,sync.republer.com,AdvertisingLite
 HOST-SUFFIX,sync.teamrtb.net,AdvertisingLite
@@ -35124,13 +34915,10 @@ HOST-SUFFIX,t.brand-server.com,AdvertisingLite
 HOST-SUFFIX,t.cinemablend.com,AdvertisingLite
 HOST-SUFFIX,t.cnscore.com,AdvertisingLite
 HOST-SUFFIX,t.collect.yinyuetai.com,AdvertisingLite
-HOST-SUFFIX,t.cr-nielsen.com,AdvertisingLite
 HOST-SUFFIX,t.cyuew.com,AdvertisingLite
 HOST-SUFFIX,t.dangdang.com,AdvertisingLite
 HOST-SUFFIX,t.eharmony.com,AdvertisingLite
 HOST-SUFFIX,t.flux.com,AdvertisingLite
-HOST-SUFFIX,t.gdt.qq.com,AdvertisingLite
-HOST-SUFFIX,t.growingio.com,AdvertisingLite
 HOST-SUFFIX,t.indeed.com,AdvertisingLite
 HOST-SUFFIX,t.iz55.com,AdvertisingLite
 HOST-SUFFIX,t.kelkoogroup.net,AdvertisingLite
@@ -35149,6 +34937,9 @@ HOST-SUFFIX,t1.51maiwanju.com,AdvertisingLite
 HOST-SUFFIX,t1.58cdn.com.cn,AdvertisingLite
 HOST-SUFFIX,t1.612.com,AdvertisingLite
 HOST-SUFFIX,t1.visualrevenue.com,AdvertisingLite
+HOST-SUFFIX,t10.baidu.com,AdvertisingLite
+HOST-SUFFIX,t11.baidu.com,AdvertisingLite
+HOST-SUFFIX,t12.baidu.com,AdvertisingLite
 HOST-SUFFIX,t2.51maiwanju.com,AdvertisingLite
 HOST-SUFFIX,t2.58cdn.com.cn,AdvertisingLite
 HOST-SUFFIX,t2.huluim.com,AdvertisingLite
@@ -35176,9 +34967,7 @@ HOST-SUFFIX,tag.sonymusic.com,AdvertisingLite
 HOST-SUFFIX,tag.vlitag.com,AdvertisingLite
 HOST-SUFFIX,tag.yoc-adserver.com,AdvertisingLite
 HOST-SUFFIX,taglocker.target.com,AdvertisingLite
-HOST-SUFFIX,tags.bluekai.com,AdvertisingLite
 HOST-SUFFIX,tags.cdn.circlesix.co,AdvertisingLite
-HOST-SUFFIX,tags.growingio.com,AdvertisingLite
 HOST-SUFFIX,tags.msnbc.com,AdvertisingLite
 HOST-SUFFIX,tags.newscgp.com,AdvertisingLite
 HOST-SUFFIX,tags.sprizzy.com,AdvertisingLite
@@ -35222,7 +35011,6 @@ HOST-SUFFIX,tarawerap.com,AdvertisingLite
 HOST-SUFFIX,targetedinfo.com,AdvertisingLite
 HOST-SUFFIX,targetedmedia.com.cn,AdvertisingLite
 HOST-SUFFIX,targetedtopic.com,AdvertisingLite
-HOST-SUFFIX,targeting.perso.aws.arc.pub,AdvertisingLite
 HOST-SUFFIX,tartoals.net,AdvertisingLite
 HOST-SUFFIX,taryarguestio.info,AdvertisingLite
 HOST-SUFFIX,tatagou.com.cn,AdvertisingLite
@@ -35253,7 +35041,6 @@ HOST-SUFFIX,tctakoh.com,AdvertisingLite
 HOST-SUFFIX,td.xue63.com,AdvertisingLite
 HOST-SUFFIX,tdain.com,AdvertisingLite
 HOST-SUFFIX,tdayi.com,AdvertisingLite
-HOST-SUFFIX,tdcv3.talkingdata.net,AdvertisingLite
 HOST-SUFFIX,tdep.vacansoleil.fr,AdvertisingLite
 HOST-SUFFIX,tdf.ringier.ch,AdvertisingLite
 HOST-SUFFIX,tdf1.admyjob.com,AdvertisingLite
@@ -35322,6 +35109,7 @@ HOST-SUFFIX,thelifeandmore.com,AdvertisingLite
 HOST-SUFFIX,themaxmall.com,AdvertisingLite
 HOST-SUFFIX,themecat.cn,AdvertisingLite
 HOST-SUFFIX,themee.cn,AdvertisingLite
+HOST-SUFFIX,themis.yahoo.com,AdvertisingLite
 HOST-SUFFIX,themselvebu.site,AdvertisingLite
 HOST-SUFFIX,thenational-gb.thenational.scot,AdvertisingLite
 HOST-SUFFIX,thenelis.pw,AdvertisingLite
@@ -35447,7 +35235,6 @@ HOST-SUFFIX,tongji-res1.meizu.com,AdvertisingLite
 HOST-SUFFIX,tongji.baidu.cn,AdvertisingLite
 HOST-SUFFIX,tongji.baidu.com,AdvertisingLite
 HOST-SUFFIX,tongji.home.soufun.com,AdvertisingLite
-HOST-SUFFIX,tongji.meizu.com,AdvertisingLite
 HOST-SUFFIX,tongji.qidian.com,AdvertisingLite
 HOST-SUFFIX,tongji.tom.com,AdvertisingLite
 HOST-SUFFIX,tongjiwo.com,AdvertisingLite
@@ -35490,7 +35277,6 @@ HOST-SUFFIX,tracelog.www.alibaba.com,AdvertisingLite
 HOST-SUFFIX,track.24heures.ch,AdvertisingLite
 HOST-SUFFIX,track.58.com,AdvertisingLite
 HOST-SUFFIX,track.99acres.com,AdvertisingLite
-HOST-SUFFIX,track.addevent.com,AdvertisingLite
 HOST-SUFFIX,track.adintend.com,AdvertisingLite
 HOST-SUFFIX,track.bazonline.ch,AdvertisingLite
 HOST-SUFFIX,track.bcvcmedia.com,AdvertisingLite
@@ -35768,7 +35554,6 @@ HOST-SUFFIX,tylll.com,AdvertisingLite
 HOST-SUFFIX,tymsyx.com,AdvertisingLite
 HOST-SUFFIX,tyrantdb.com,AdvertisingLite
 HOST-SUFFIX,tyrghj.cn,AdvertisingLite
-HOST-SUFFIX,tyu.quanliyouxi.cn,AdvertisingLite
 HOST-SUFFIX,tyyjzs.cn,AdvertisingLite
 HOST-SUFFIX,tz-dsp.com,AdvertisingLite
 HOST-SUFFIX,tz.1688988.com,AdvertisingLite
@@ -35781,22 +35566,18 @@ HOST-SUFFIX,u.diannaodian.com,AdvertisingLite
 HOST-SUFFIX,u.huoying666.com,AdvertisingLite
 HOST-SUFFIX,u.qijipc.com,AdvertisingLite
 HOST-SUFFIX,u.raidmedia.com.cn,AdvertisingLite
-HOST-SUFFIX,u.talkingdata.net,AdvertisingLite
 HOST-SUFFIX,u.uc123.com,AdvertisingLite
 HOST-SUFFIX,u.ucfly.com,AdvertisingLite
 HOST-SUFFIX,u.x.jd.com,AdvertisingLite
 HOST-SUFFIX,u.yizuya.com,AdvertisingLite
 HOST-SUFFIX,u.zuoyesou.com,AdvertisingLite
-HOST-SUFFIX,u0.s.minisplat.cn,AdvertisingLite
 HOST-SUFFIX,u0r9.cn,AdvertisingLite
 HOST-SUFFIX,u1.2048sj.com,AdvertisingLite
 HOST-SUFFIX,u1.20q.cn,AdvertisingLite
 HOST-SUFFIX,u1.61sou.com,AdvertisingLite
 HOST-SUFFIX,u1.idongde.com,AdvertisingLite
 HOST-SUFFIX,u1.img.mobile.sina.cn,AdvertisingLite
-HOST-SUFFIX,u1.s.minisplat.cn,AdvertisingLite
 HOST-SUFFIX,u1.shuaiku.com,AdvertisingLite
-HOST-SUFFIX,u2.s.minisplat.cn,AdvertisingLite
 HOST-SUFFIX,u2c8.cn,AdvertisingLite
 HOST-SUFFIX,u3.ucweb.com,AdvertisingLite
 HOST-SUFFIX,u349036.ff112222.com,AdvertisingLite
@@ -35848,7 +35629,6 @@ HOST-SUFFIX,uczzd.net,AdvertisingLite
 HOST-SUFFIX,udata.mixmarket.biz,AdvertisingLite
 HOST-SUFFIX,udbyv8918.com,AdvertisingLite
 HOST-SUFFIX,udc.msn.com,AdvertisingLite
-HOST-SUFFIX,udm.scorecardresearch.com,AdvertisingLite
 HOST-SUFFIX,udorik.com,AdvertisingLite
 HOST-SUFFIX,udpolimenew.baidu.com,AdvertisingLite
 HOST-SUFFIX,udrwyjpwjfeg.com,AdvertisingLite
@@ -35901,6 +35681,7 @@ HOST-SUFFIX,um0592.com,AdvertisingLite
 HOST-SUFFIX,um29.com,AdvertisingLite
 HOST-SUFFIX,umbbs.cn,AdvertisingLite
 HOST-SUFFIX,umid.orion.meizu.com,AdvertisingLite
+HOST-SUFFIX,umiwi.com,AdvertisingLite
 HOST-SUFFIX,umjsik.com,AdvertisingLite
 HOST-SUFFIX,umm6.cn,AdvertisingLite
 HOST-SUFFIX,ummerciseha.info,AdvertisingLite
@@ -36061,25 +35842,21 @@ HOST-SUFFIX,uzotarak.com,AdvertisingLite
 HOST-SUFFIX,uzpmrbek.com,AdvertisingLite
 HOST-SUFFIX,uzyid.cn,AdvertisingLite
 HOST-SUFFIX,v.emedia.cn,AdvertisingLite
-HOST-SUFFIX,v.gdt.qq.com,AdvertisingLite
-HOST-SUFFIX,v.irs01.com,AdvertisingLite
 HOST-SUFFIX,v.rmbn.net,AdvertisingLite
 HOST-SUFFIX,v.shopify.com,AdvertisingLite
+HOST-SUFFIX,v.smtcdns.net,AdvertisingLite
 HOST-SUFFIX,v.szpaopao.com,AdvertisingLite
 HOST-SUFFIX,v00087.com,AdvertisingLite
 HOST-SUFFIX,v02u9.cn,AdvertisingLite
 HOST-SUFFIX,v066b5.cn,AdvertisingLite
 HOST-SUFFIX,v1-feed.idreamsky.com,AdvertisingLite
-HOST-SUFFIX,v1-play.log.mgtv.com,AdvertisingLite
 HOST-SUFFIX,v1.0594529.com,AdvertisingLite
 HOST-SUFFIX,v1.kwpewga.cn,AdvertisingLite
 HOST-SUFFIX,v1.phb123.com,AdvertisingLite
 HOST-SUFFIX,v1.taksh.cn,AdvertisingLite
-HOST-SUFFIX,v12-r0566gbscjw.z.irs01.com,AdvertisingLite
 HOST-SUFFIX,v1d.szbdyd.com,AdvertisingLite
 HOST-SUFFIX,v2.fm.n.duokanbox.com,AdvertisingLite
 HOST-SUFFIX,v2.hunantv.com,AdvertisingLite
-HOST-SUFFIX,v2.log.mgtv.com,AdvertisingLite
 HOST-SUFFIX,v3.fstats.xyz,AdvertisingLite
 HOST-SUFFIX,v3iy0h.cn,AdvertisingLite
 HOST-SUFFIX,v44i.cn,AdvertisingLite
@@ -36184,6 +35961,7 @@ HOST-SUFFIX,visit.dealspwn.com,AdvertisingLite
 HOST-SUFFIX,visit.geocities.com,AdvertisingLite
 HOST-SUFFIX,visit.mobot.net,AdvertisingLite
 HOST-SUFFIX,visit.theglobeandmail.com,AdvertisingLite
+HOST-SUFFIX,visit.webhosting.yahoo.com,AdvertisingLite
 HOST-SUFFIX,visitors.sourcingmap.com,AdvertisingLite
 HOST-SUFFIX,vista.tgbus.com,AdvertisingLite
 HOST-SUFFIX,vista.tgbusdata.cn,AdvertisingLite
@@ -36199,7 +35977,6 @@ HOST-SUFFIX,vkuay.com,AdvertisingLite
 HOST-SUFFIX,vl8c4g7tmo.me,AdvertisingLite
 HOST-SUFFIX,vlion.cn,AdvertisingLite
 HOST-SUFFIX,vlive.qqvideo.tc.qq.com,AdvertisingLite
-HOST-SUFFIX,vm.makeding.com,AdvertisingLite
 HOST-SUFFIX,vmiua.com,AdvertisingLite
 HOST-SUFFIX,vmjjzk.cn,AdvertisingLite
 HOST-SUFFIX,vmstats.varrando.com,AdvertisingLite
@@ -36361,6 +36138,7 @@ HOST-SUFFIX,wb.gtimg.com,AdvertisingLite
 HOST-SUFFIX,wbanz.com,AdvertisingLite
 HOST-SUFFIX,wbaor.com,AdvertisingLite
 HOST-SUFFIX,wbapp.mobile.sina.cn,AdvertisingLite
+HOST-SUFFIX,wbapp.uve.weibo.com,AdvertisingLite
 HOST-SUFFIX,wbclick.mobile.sina.cn,AdvertisingLite
 HOST-SUFFIX,wbdcrmn.cn,AdvertisingLite
 HOST-SUFFIX,wbdds.allocine.fr,AdvertisingLite
@@ -36412,7 +36190,6 @@ HOST-SUFFIX,weboser.com,AdvertisingLite
 HOST-SUFFIX,webp2p.letv.com,AdvertisingLite
 HOST-SUFFIX,webspectator.com,AdvertisingLite
 HOST-SUFFIX,webstat.kuwo.cn,AdvertisingLite
-HOST-SUFFIX,webstat.ws.126.net,AdvertisingLite
 HOST-SUFFIX,webstatistieken.xs4all.nl,AdvertisingLite
 HOST-SUFFIX,webstats.thesoul-publishing.com,AdvertisingLite
 HOST-SUFFIX,webterren.com,AdvertisingLite
@@ -36507,7 +36284,6 @@ HOST-SUFFIX,wikigifth.com,AdvertisingLite
 HOST-SUFFIX,wiltshiretimes-gb.wiltshiretimes.co.uk,AdvertisingLite
 HOST-SUFFIX,wimsocou.com,AdvertisingLite
 HOST-SUFFIX,win-stock.com.cn,AdvertisingLite
-HOST-SUFFIX,win.gdt.qq.com,AdvertisingLite
 HOST-SUFFIX,winads.cn,AdvertisingLite
 HOST-SUFFIX,winasdaq.com,AdvertisingLite
 HOST-SUFFIX,winbaicai.com,AdvertisingLite
@@ -36597,12 +36373,12 @@ HOST-SUFFIX,wq42219.com,AdvertisingLite
 HOST-SUFFIX,wqmobile.com,AdvertisingLite
 HOST-SUFFIX,wqqsa.puzihua.com,AdvertisingLite
 HOST-SUFFIX,wqsph.net,AdvertisingLite
-HOST-SUFFIX,wr.da.netease.com,AdvertisingLite
 HOST-SUFFIX,wr.yiyouliao.com,AdvertisingLite
 HOST-SUFFIX,wrating.com,AdvertisingLite
 HOST-SUFFIX,wrongerababan.info,AdvertisingLite
 HOST-SUFFIX,wrvdmh.cn,AdvertisingLite
 HOST-SUFFIX,ws.ksmobile.net,AdvertisingLite
+HOST-SUFFIX,ws.progrss.yahoo.com,AdvertisingLite
 HOST-SUFFIX,ws.sj.qq.com,AdvertisingLite
 HOST-SUFFIX,ws.wenshenxiu.com,AdvertisingLite
 HOST-SUFFIX,ws.yellowpages.ca,AdvertisingLite
@@ -36655,7 +36431,7 @@ HOST-SUFFIX,wwis-dubc1-vip60.adobe.com,AdvertisingLite
 HOST-SUFFIX,wwlolbs.com,AdvertisingLite
 HOST-SUFFIX,www-777563.com,AdvertisingLite
 HOST-SUFFIX,www.avple.video,AdvertisingLite
-HOST-SUFFIX,www.google-analytics.com,AdvertisingLite
+HOST-SUFFIX,www.flickr.com,AdvertisingLite
 HOST-SUFFIX,www.govshenzhen.cn,AdvertisingLite
 HOST-SUFFIX,www.jinshanju.com,AdvertisingLite
 HOST-SUFFIX,www2.xinmin.cn,AdvertisingLite
@@ -36706,7 +36482,6 @@ HOST-SUFFIX,wzxw7.com,AdvertisingLite
 HOST-SUFFIX,wzyywlkj.com,AdvertisingLite
 HOST-SUFFIX,x.120ask.com,AdvertisingLite
 HOST-SUFFIX,x.9dagui.com,AdvertisingLite
-HOST-SUFFIX,x.bidswitch.net,AdvertisingLite
 HOST-SUFFIX,x.bikaer.com,AdvertisingLite
 HOST-SUFFIX,x.castanet.net,AdvertisingLite
 HOST-SUFFIX,x.eroticity.net,AdvertisingLite
@@ -36743,7 +36518,6 @@ HOST-SUFFIX,xbp.code.weddingeeos.com,AdvertisingLite
 HOST-SUFFIX,xbtw.com,AdvertisingLite
 HOST-SUFFIX,xbzzzx.com,AdvertisingLite
 HOST-SUFFIX,xc.08an.com,AdvertisingLite
-HOST-SUFFIX,xc.gdt.qq.com,AdvertisingLite
 HOST-SUFFIX,xc.gouchezj.com,AdvertisingLite
 HOST-SUFFIX,xc.macd.cn,AdvertisingLite
 HOST-SUFFIX,xc.mydrivers.com,AdvertisingLite
@@ -36795,24 +36569,6 @@ HOST-SUFFIX,xhxnkyy.com,AdvertisingLite
 HOST-SUFFIX,xhydrs.cn,AdvertisingLite
 HOST-SUFFIX,xi.liuxiaoer.com,AdvertisingLite
 HOST-SUFFIX,xi0021.com,AdvertisingLite
-HOST-SUFFIX,xia.beyondcompare.cc,AdvertisingLite
-HOST-SUFFIX,xia.bingdianhuanyuan.cn,AdvertisingLite
-HOST-SUFFIX,xia.chemdraw.com.cn,AdvertisingLite
-HOST-SUFFIX,xia.coreldrawchina.com,AdvertisingLite
-HOST-SUFFIX,xia.ediuschina.com,AdvertisingLite
-HOST-SUFFIX,xia.flstudiochina.com,AdvertisingLite
-HOST-SUFFIX,xia.guitarpro.cc,AdvertisingLite
-HOST-SUFFIX,xia.huishenghuiying.com.cn,AdvertisingLite
-HOST-SUFFIX,xia.imindmap.cc,AdvertisingLite
-HOST-SUFFIX,xia.jihehuaban.com.cn,AdvertisingLite
-HOST-SUFFIX,xia.keyshot.cc,AdvertisingLite
-HOST-SUFFIX,xia.kingdeecn.cn,AdvertisingLite
-HOST-SUFFIX,xia.logoshejishi.com,AdvertisingLite
-HOST-SUFFIX,xia.mairuan.com,AdvertisingLite
-HOST-SUFFIX,xia.mindmanager.cc,AdvertisingLite
-HOST-SUFFIX,xia.shankejingling.com,AdvertisingLite
-HOST-SUFFIX,xia.vegaschina.cn,AdvertisingLite
-HOST-SUFFIX,xia.xmindchina.net,AdvertisingLite
 HOST-SUFFIX,xiacai.com,AdvertisingLite
 HOST-SUFFIX,xiacaidd.com,AdvertisingLite
 HOST-SUFFIX,xiadaxiong.com,AdvertisingLite
@@ -36838,23 +36594,8 @@ HOST-SUFFIX,xiaozhen.com,AdvertisingLite
 HOST-SUFFIX,xiaozhishi852.com,AdvertisingLite
 HOST-SUFFIX,xiarikui08.com,AdvertisingLite
 HOST-SUFFIX,xiaxuanfu.com,AdvertisingLite
-HOST-SUFFIX,xiazai.abbyychina.com,AdvertisingLite
-HOST-SUFFIX,xiazai.bartender.cc,AdvertisingLite
 HOST-SUFFIX,xiazai.cdren.com,AdvertisingLite
-HOST-SUFFIX,xiazai.codesoftchina.com,AdvertisingLite
-HOST-SUFFIX,xiazai.crossoverchina.com,AdvertisingLite
 HOST-SUFFIX,xiazai.downok.com,AdvertisingLite
-HOST-SUFFIX,xiazai.easyrecoverychina.com,AdvertisingLite
-HOST-SUFFIX,xiazai.mathtype.cn,AdvertisingLite
-HOST-SUFFIX,xiazai.mycleanmymac.com,AdvertisingLite
-HOST-SUFFIX,xiazai.nicelabel.cc,AdvertisingLite
-HOST-SUFFIX,xiazai.ntfsformac.cn,AdvertisingLite
-HOST-SUFFIX,xiazai.overturechina.com,AdvertisingLite
-HOST-SUFFIX,xiazai.pdfexpert.cc,AdvertisingLite
-HOST-SUFFIX,xiazai.photozoomchina.com,AdvertisingLite
-HOST-SUFFIX,xiazai.xshellcn.com,AdvertisingLite
-HOST-SUFFIX,xiazai.yuanchengxiezuo.com,AdvertisingLite
-HOST-SUFFIX,xiazai.zbrushcn.com,AdvertisingLite
 HOST-SUFFIX,xibao100.com,AdvertisingLite
 HOST-SUFFIX,xibei70.com,AdvertisingLite
 HOST-SUFFIX,xidexableact.cn,AdvertisingLite
@@ -37102,6 +36843,7 @@ HOST-SUFFIX,ybaoh.com,AdvertisingLite
 HOST-SUFFIX,ybeih.com,AdvertisingLite
 HOST-SUFFIX,ybfwmm.cn,AdvertisingLite
 HOST-SUFFIX,ybhypt.com,AdvertisingLite
+HOST-SUFFIX,ybp.yahoo.com,AdvertisingLite
 HOST-SUFFIX,ybrex.cn,AdvertisingLite
 HOST-SUFFIX,ybtianxi.com,AdvertisingLite
 HOST-SUFFIX,yccdn.com,AdvertisingLite
@@ -37284,7 +37026,6 @@ HOST-SUFFIX,youmsm.com,AdvertisingLite
 HOST-SUFFIX,yourlocalguardian-gb.yourlocalguardian.co.uk,AdvertisingLite
 HOST-SUFFIX,yousee.com,AdvertisingLite
 HOST-SUFFIX,youshouge513.cn,AdvertisingLite
-HOST-SUFFIX,youtube.2cnt.net,AdvertisingLite
 HOST-SUFFIX,youtui456.com,AdvertisingLite
 HOST-SUFFIX,youweiprint.com,AdvertisingLite
 HOST-SUFFIX,youxi.kugou.com,AdvertisingLite
@@ -37319,6 +37060,7 @@ HOST-SUFFIX,ysgsq.cn,AdvertisingLite
 HOST-SUFFIX,ysjweb.com,AdvertisingLite
 HOST-SUFFIX,ysjwj.com,AdvertisingLite
 HOST-SUFFIX,ysm.hauchi.com.tw,AdvertisingLite
+HOST-SUFFIX,ysm.yahoo.com,AdvertisingLite
 HOST-SUFFIX,ysnj74ed.com,AdvertisingLite
 HOST-SUFFIX,yssbi.net,AdvertisingLite
 HOST-SUFFIX,ysx8.vip,AdvertisingLite
@@ -37351,12 +37093,8 @@ HOST-SUFFIX,yujyjms.cn,AdvertisingLite
 HOST-SUFFIX,yule.sohu.com,AdvertisingLite
 HOST-SUFFIX,yule8.net,AdvertisingLite
 HOST-SUFFIX,yulzs.com,AdvertisingLite
-HOST-SUFFIX,yumcs.xiaohuau.xyz,AdvertisingLite
 HOST-SUFFIX,yun-hl.3g.qq.com,AdvertisingLite
-HOST-SUFFIX,yun.lvehaisen.com,AdvertisingLite
 HOST-SUFFIX,yun.rili.cn,AdvertisingLite
-HOST-SUFFIX,yun.sifuhe.cn,AdvertisingLite
-HOST-SUFFIX,yun.tuia.cn,AdvertisingLite
 HOST-SUFFIX,yun.tuisnake.com,AdvertisingLite
 HOST-SUFFIX,yun.yuyiya.com,AdvertisingLite
 HOST-SUFFIX,yun1.yahoo001.com,AdvertisingLite
@@ -37405,7 +37143,6 @@ HOST-SUFFIX,yyjxgm.net,AdvertisingLite
 HOST-SUFFIX,yymmsd.cn,AdvertisingLite
 HOST-SUFFIX,yyp17.com,AdvertisingLite
 HOST-SUFFIX,yyshow.top,AdvertisingLite
-HOST-SUFFIX,yyt.irs01.com,AdvertisingLite
 HOST-SUFFIX,yyylg.cn,AdvertisingLite
 HOST-SUFFIX,yzaosite.com,AdvertisingLite
 HOST-SUFFIX,yzh360.com,AdvertisingLite
@@ -37510,6 +37247,7 @@ HOST-SUFFIX,zhide-edu.cn,AdvertisingLite
 HOST-SUFFIX,zhidian3g.cn,AdvertisingLite
 HOST-SUFFIX,zhifenjie.com,AdvertisingLite
 HOST-SUFFIX,zhihei.com,AdvertisingLite
+HOST-SUFFIX,zhihu-web-analytics.zhihu.com,AdvertisingLite
 HOST-SUFFIX,zhihu.xmcimg.com,AdvertisingLite
 HOST-SUFFIX,zhinengap.com,AdvertisingLite
 HOST-SUFFIX,zhiong.net,AdvertisingLite
@@ -37528,6 +37266,7 @@ HOST-SUFFIX,zhongwangmy.cn,AdvertisingLite
 HOST-SUFFIX,zhongzicili.cc,AdvertisingLite
 HOST-SUFFIX,zhongzk.com,AdvertisingLite
 HOST-SUFFIX,zhouqin520.top,AdvertisingLite
+HOST-SUFFIX,zhstatic.zhihu.com,AdvertisingLite
 HOST-SUFFIX,zhtjdl.com,AdvertisingLite
 HOST-SUFFIX,zhuanfakong.com,AdvertisingLite
 HOST-SUFFIX,zhuangzhaibancai.cn,AdvertisingLite
@@ -37889,87 +37628,105 @@ HOST-KEYWORD,ynuf.alipay.com,AdvertisingLite
 HOST-KEYWORD,zjtoolbar,AdvertisingLite
 IP-CIDR,1.3.0.10/32,AdvertisingLite
 IP-CIDR,10.72.25.0/24,AdvertisingLite
+IP-CIDR,23.42.186.24/32,AdvertisingLite
+IP-CIDR,23.66.147.48/32,AdvertisingLite
+IP-CIDR,23.235.156.167/32,AdvertisingLite
+IP-CIDR,27.255.67.120/32,AdvertisingLite
+IP-CIDR,42.51.146.207/32,AdvertisingLite
+IP-CIDR,45.34.240.72/32,AdvertisingLite
+IP-CIDR,46.165.197.153/32,AdvertisingLite
+IP-CIDR,46.165.197.231/32,AdvertisingLite
+IP-CIDR,47.56.131.76/32,AdvertisingLite
+IP-CIDR,47.90.50.177/32,AdvertisingLite
+IP-CIDR,47.93.103.196/32,AdvertisingLite
+IP-CIDR,47.94.89.32/32,AdvertisingLite
+IP-CIDR,47.96.162.122/32,AdvertisingLite
+IP-CIDR,49.71.37.101/32,AdvertisingLite
+IP-CIDR,58.215.179.159/32,AdvertisingLite
+IP-CIDR,58.221.28.166/32,AdvertisingLite
+IP-CIDR,60.19.29.16/28,AdvertisingLite
+IP-CIDR,60.190.139.164/32,AdvertisingLite
+IP-CIDR,60.191.124.196/32,AdvertisingLite
+IP-CIDR,60.210.17.0/24,AdvertisingLite
+IP-CIDR,61.129.70.132/32,AdvertisingLite
+IP-CIDR,61.132.216.232/32,AdvertisingLite
+IP-CIDR,61.132.221.146/32,AdvertisingLite
+IP-CIDR,61.132.255.128/25,AdvertisingLite
+IP-CIDR,61.147.184.18/32,AdvertisingLite
+IP-CIDR,61.152.223.15/32,AdvertisingLite
+IP-CIDR,61.174.50.128/25,AdvertisingLite
+IP-CIDR,61.191.12.74/32,AdvertisingLite
+IP-CIDR,61.191.206.4/32,AdvertisingLite
+IP-CIDR,67.229.224.28/32,AdvertisingLite
+IP-CIDR,69.28.57.245/32,AdvertisingLite
+IP-CIDR,74.117.182.77/32,AdvertisingLite
+IP-CIDR,78.140.131.214/32,AdvertisingLite
+IP-CIDR,101.36.166.16/32,AdvertisingLite
 IP-CIDR,101.124.19.122/32,AdvertisingLite
 IP-CIDR,101.201.29.182/32,AdvertisingLite
+IP-CIDR,101.227.97.240/32,AdvertisingLite
 IP-CIDR,101.227.200.11/32,AdvertisingLite
 IP-CIDR,101.227.200.28/32,AdvertisingLite
-IP-CIDR,101.227.97.240/32,AdvertisingLite
 IP-CIDR,101.251.211.235/32,AdvertisingLite
-IP-CIDR,101.36.166.16/32,AdvertisingLite
 IP-CIDR,103.249.254.113/32,AdvertisingLite
-IP-CIDR,103.49.209.27/32,AdvertisingLite
 IP-CIDR,104.195.62.12/32,AdvertisingLite
 IP-CIDR,104.197.140.120/32,AdvertisingLite
 IP-CIDR,104.198.198.188/32,AdvertisingLite
-IP-CIDR,106.187.95.251/32,AdvertisingLite
-IP-CIDR,106.75.231.48/32,AdvertisingLite
 IP-CIDR,106.75.65.90/32,AdvertisingLite
 IP-CIDR,106.75.65.92/32,AdvertisingLite
+IP-CIDR,106.187.95.251/32,AdvertisingLite
 IP-CIDR,107.21.113.76/32,AdvertisingLite
 IP-CIDR,108.171.248.234/32,AdvertisingLite
-IP-CIDR,111.175.220.160/29,AdvertisingLite
-IP-CIDR,111.206.22.0/24,AdvertisingLite
 IP-CIDR,111.30.135.167/32,AdvertisingLite
 IP-CIDR,111.63.135.0/24,AdvertisingLite
 IP-CIDR,111.73.45.147/32,AdvertisingLite
-IP-CIDR,112.124.115.215/32,AdvertisingLite
+IP-CIDR,111.175.220.160/29,AdvertisingLite
+IP-CIDR,111.206.22.0/24,AdvertisingLite
 IP-CIDR,112.74.95.46/32,AdvertisingLite
-IP-CIDR,113.207.57.24/32,AdvertisingLite
+IP-CIDR,112.124.115.215/32,AdvertisingLite
 IP-CIDR,113.57.230.88/32,AdvertisingLite
-IP-CIDR,114.119.160.0/21,AdvertisingLite
-IP-CIDR,114.247.28.96/32,AdvertisingLite
+IP-CIDR,113.207.57.24/32,AdvertisingLite
 IP-CIDR,114.55.123.44/32,AdvertisingLite
 IP-CIDR,114.95.102.77/32,AdvertisingLite
-IP-CIDR,115.182.16.79/32,AdvertisingLite
 IP-CIDR,115.29.141.121/32,AdvertisingLite
 IP-CIDR,115.29.247.48/32,AdvertisingLite
-IP-CIDR,116.206.22.7/32,AdvertisingLite
 IP-CIDR,116.55.227.242/32,AdvertisingLite
-IP-CIDR,117.144.242.32/32,AdvertisingLite
-IP-CIDR,117.177.248.17/32,AdvertisingLite
-IP-CIDR,117.177.248.41/32,AdvertisingLite
+IP-CIDR,116.206.22.7/32,AdvertisingLite
 IP-CIDR,117.25.133.209/32,AdvertisingLite
 IP-CIDR,117.71.105.23/32,AdvertisingLite
 IP-CIDR,117.92.229.188/32,AdvertisingLite
-IP-CIDR,118.144.88.126/32,AdvertisingLite
-IP-CIDR,118.144.88.215/32,AdvertisingLite
-IP-CIDR,118.144.88.216/32,AdvertisingLite
+IP-CIDR,117.144.242.32/32,AdvertisingLite
+IP-CIDR,117.177.248.17/32,AdvertisingLite
+IP-CIDR,117.177.248.41/32,AdvertisingLite
+IP-CIDR,118.144.88.208/28,AdvertisingLite
 IP-CIDR,119.188.13.0/24,AdvertisingLite
-IP-CIDR,119.4.249.166/32,AdvertisingLite
+IP-CIDR,120.26.151.246/32,AdvertisingLite
+IP-CIDR,120.27.34.156/32,AdvertisingLite
+IP-CIDR,120.55.199.139/32,AdvertisingLite
+IP-CIDR,120.80.57.123/32,AdvertisingLite
 IP-CIDR,120.132.57.41/32,AdvertisingLite
 IP-CIDR,120.132.63.203/32,AdvertisingLite
 IP-CIDR,120.197.89.239/32,AdvertisingLite
 IP-CIDR,120.198.116.0/24,AdvertisingLite
 IP-CIDR,120.222.240.171/32,AdvertisingLite
-IP-CIDR,120.240.95.37/32,AdvertisingLite
-IP-CIDR,120.26.151.246/32,AdvertisingLite
-IP-CIDR,120.27.34.156/32,AdvertisingLite
-IP-CIDR,120.55.199.139/32,AdvertisingLite
-IP-CIDR,120.76.189.132/32,AdvertisingLite
-IP-CIDR,120.80.57.123/32,AdvertisingLite
 IP-CIDR,121.15.207.243/32,AdvertisingLite
-IP-CIDR,121.199.73.185/32,AdvertisingLite
-IP-CIDR,121.201.108.2/32,AdvertisingLite
-IP-CIDR,121.201.11.95/32,AdvertisingLite
-IP-CIDR,121.251.255.0/24,AdvertisingLite
 IP-CIDR,121.43.75.169/32,AdvertisingLite
+IP-CIDR,121.199.73.185/32,AdvertisingLite
+IP-CIDR,121.201.11.95/32,AdvertisingLite
+IP-CIDR,121.201.108.2/32,AdvertisingLite
+IP-CIDR,121.251.255.0/24,AdvertisingLite
 IP-CIDR,122.225.103.120/32,AdvertisingLite
 IP-CIDR,122.226.223.163/32,AdvertisingLite
 IP-CIDR,122.227.254.195/32,AdvertisingLite
 IP-CIDR,122.228.236.165/32,AdvertisingLite
-IP-CIDR,122.229.29.89/32,AdvertisingLite
-IP-CIDR,122.229.8.47/32,AdvertisingLite
-IP-CIDR,123.125.111.0/24,AdvertisingLite
-IP-CIDR,123.56.152.96/32,AdvertisingLite
-IP-CIDR,123.57.162.39/32,AdvertisingLite
 IP-CIDR,123.57.94.184/32,AdvertisingLite
-IP-CIDR,123.59.152.170/32,AdvertisingLite
+IP-CIDR,123.57.162.39/32,AdvertisingLite
 IP-CIDR,123.59.78.229/32,AdvertisingLite
-IP-CIDR,124.14.21.147/32,AdvertisingLite
-IP-CIDR,124.14.21.151/32,AdvertisingLite
+IP-CIDR,123.59.152.170/32,AdvertisingLite
+IP-CIDR,123.125.111.0/24,AdvertisingLite
+IP-CIDR,123.139.154.0/24,AdvertisingLite
 IP-CIDR,124.160.194.11/32,AdvertisingLite
 IP-CIDR,124.192.153.42/32,AdvertisingLite
-IP-CIDR,124.232.160.178/32,AdvertisingLite
 IP-CIDR,125.46.61.28/32,AdvertisingLite
 IP-CIDR,125.89.69.5/32,AdvertisingLite
 IP-CIDR,139.159.32.82/32,AdvertisingLite
@@ -37979,7 +37736,6 @@ IP-CIDR,139.224.74.148/32,AdvertisingLite
 IP-CIDR,146.148.85.61/32,AdvertisingLite
 IP-CIDR,162.212.181.32/32,AdvertisingLite
 IP-CIDR,173.208.177.227/32,AdvertisingLite
-IP-CIDR,180.166.52.24/32,AdvertisingLite
 IP-CIDR,180.76.155.58/32,AdvertisingLite
 IP-CIDR,180.76.162.60/32,AdvertisingLite
 IP-CIDR,180.76.171.28/32,AdvertisingLite
@@ -37987,90 +37743,45 @@ IP-CIDR,180.76.172.149/32,AdvertisingLite
 IP-CIDR,180.76.181.213/32,AdvertisingLite
 IP-CIDR,180.96.2.114/32,AdvertisingLite
 IP-CIDR,182.92.81.104/32,AdvertisingLite
-IP-CIDR,183.131.79.130/32,AdvertisingLite
+IP-CIDR,183.6.188.224/29,AdvertisingLite
+IP-CIDR,183.59.53.184/29,AdvertisingLite
 IP-CIDR,183.131.79.30/32,AdvertisingLite
-IP-CIDR,183.59.53.237/32,AdvertisingLite
+IP-CIDR,183.131.79.130/32,AdvertisingLite
 IP-CIDR,188.89.204.198/32,AdvertisingLite
 IP-CIDR,198.40.52.11/32,AdvertisingLite
 IP-CIDR,202.104.1.27/32,AdvertisingLite
 IP-CIDR,202.105.165.202/32,AdvertisingLite
 IP-CIDR,203.107.63.154/32,AdvertisingLite
 IP-CIDR,205.209.138.102/32,AdvertisingLite
+IP-CIDR,211.98.71.192/29,AdvertisingLite
 IP-CIDR,211.103.159.32/32,AdvertisingLite
 IP-CIDR,211.137.132.89/32,AdvertisingLite
 IP-CIDR,211.139.178.49/32,AdvertisingLite
 IP-CIDR,211.149.225.23/32,AdvertisingLite
-IP-CIDR,211.161.101.106/32,AdvertisingLite
-IP-CIDR,211.161.101.110/32,AdvertisingLite
 IP-CIDR,211.167.105.131/32,AdvertisingLite
 IP-CIDR,218.25.246.118/32,AdvertisingLite
-IP-CIDR,218.93.127.37/32,AdvertisingLite
 IP-CIDR,218.94.207.205/32,AdvertisingLite
 IP-CIDR,219.234.83.60/32,AdvertisingLite
-IP-CIDR,220.115.251.25/32,AdvertisingLite
-IP-CIDR,220.196.52.141/32,AdvertisingLite
-IP-CIDR,221.179.131.72/32,AdvertisingLite
+IP-CIDR,221.179.46.128/25,AdvertisingLite
 IP-CIDR,221.179.140.0/24,AdvertisingLite
 IP-CIDR,221.179.183.0/24,AdvertisingLite
 IP-CIDR,221.179.191.0/24,AdvertisingLite
 IP-CIDR,221.204.213.222/32,AdvertisingLite
-IP-CIDR,221.228.17.152/32,AdvertisingLite
 IP-CIDR,221.228.214.101/32,AdvertisingLite
-IP-CIDR,221.231.6.79/32,AdvertisingLite
-IP-CIDR,221.6.4.148/32,AdvertisingLite
-IP-CIDR,222.186.61.91/32,AdvertisingLite
-IP-CIDR,222.186.61.95/32,AdvertisingLite
 IP-CIDR,222.186.61.96/31,AdvertisingLite
 IP-CIDR,222.187.226.96/32,AdvertisingLite
-IP-CIDR,222.73.156.235/32,AdvertisingLite
-IP-CIDR,223.111.27.248/32,AdvertisingLite
 IP-CIDR,223.6.255.99/32,AdvertisingLite
 IP-CIDR,223.87.176.139/32,AdvertisingLite
 IP-CIDR,223.87.176.176/32,AdvertisingLite
-IP-CIDR,223.87.177.180/32,AdvertisingLite
-IP-CIDR,223.87.177.182/32,AdvertisingLite
-IP-CIDR,223.87.177.184/32,AdvertisingLite
 IP-CIDR,223.87.177.43/32,AdvertisingLite
 IP-CIDR,223.87.177.47/32,AdvertisingLite
 IP-CIDR,223.87.177.80/32,AdvertisingLite
-IP-CIDR,223.87.182.101/32,AdvertisingLite
-IP-CIDR,223.87.182.102/32,AdvertisingLite
+IP-CIDR,223.87.177.180/32,AdvertisingLite
+IP-CIDR,223.87.177.182/32,AdvertisingLite
+IP-CIDR,223.87.177.184/32,AdvertisingLite
 IP-CIDR,223.87.182.11/32,AdvertisingLite
 IP-CIDR,223.87.182.52/32,AdvertisingLite
-IP-CIDR,23.235.156.167/32,AdvertisingLite
-IP-CIDR,23.42.186.24/32,AdvertisingLite
-IP-CIDR,23.66.147.48/32,AdvertisingLite
-IP-CIDR,27.255.67.120/32,AdvertisingLite
-IP-CIDR,39.107.15.115/32,AdvertisingLite
-IP-CIDR,42.51.146.207/32,AdvertisingLite
-IP-CIDR,45.34.240.72/32,AdvertisingLite
-IP-CIDR,46.165.197.153/32,AdvertisingLite
-IP-CIDR,46.165.197.231/32,AdvertisingLite
-IP-CIDR,47.56.131.76/32,AdvertisingLite
-IP-CIDR,47.89.59.182/32,AdvertisingLite
-IP-CIDR,47.90.50.177/32,AdvertisingLite
-IP-CIDR,47.93.103.196/32,AdvertisingLite
-IP-CIDR,47.94.89.32/32,AdvertisingLite
-IP-CIDR,47.96.162.122/32,AdvertisingLite
-IP-CIDR,49.71.37.101/32,AdvertisingLite
-IP-CIDR,58.215.179.159/32,AdvertisingLite
-IP-CIDR,58.221.28.166/32,AdvertisingLite
-IP-CIDR,60.190.139.164/32,AdvertisingLite
-IP-CIDR,60.191.124.196/32,AdvertisingLite
-IP-CIDR,61.129.70.132/32,AdvertisingLite
-IP-CIDR,61.132.216.232/32,AdvertisingLite
-IP-CIDR,61.132.221.146/32,AdvertisingLite
-IP-CIDR,61.132.255.212/32,AdvertisingLite
-IP-CIDR,61.147.184.18/32,AdvertisingLite
-IP-CIDR,61.152.223.15/32,AdvertisingLite
-IP-CIDR,61.160.200.223/32,AdvertisingLite
-IP-CIDR,61.160.200.242/32,AdvertisingLite
-IP-CIDR,61.160.200.252/32,AdvertisingLite
-IP-CIDR,61.174.50.214/32,AdvertisingLite
-IP-CIDR,61.191.12.74/32,AdvertisingLite
-IP-CIDR,61.191.206.4/32,AdvertisingLite
-IP-CIDR,67.229.224.28/32,AdvertisingLite
-IP-CIDR,69.28.57.245/32,AdvertisingLite
-IP-CIDR,74.117.182.77/32,AdvertisingLite
-IP-CIDR,78.140.131.214/32,AdvertisingLite
+IP-CIDR,223.87.182.101/32,AdvertisingLite
+IP-CIDR,223.87.182.102/32,AdvertisingLite
+IP-CIDR,223.111.27.248/32,AdvertisingLite
 IP6-CIDR,2402:db40:5100:1011::5/128,AdvertisingLite

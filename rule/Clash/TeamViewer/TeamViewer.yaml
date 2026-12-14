@@ -1,15 +1,16 @@
 # NAME: TeamViewer
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:16:56
+# AUTHOR: blackmatrix7 (auto-synced)
+# REPO: https://github.com/hangyu170/rule_script
+# UPDATED: 2026-12-14 10:53:24
 # DOMAIN-SUFFIX: 1
-# IP-CIDR: 3
+# IP-CIDR: 4
 # IP-CIDR6: 4
-# TOTAL: 8
+# TOTAL: 9
 payload:
   - DOMAIN-SUFFIX,teamviewer.com
   - IP-CIDR,139.220.243.27/32
   - IP-CIDR,172.16.102.56/32
+  - IP-CIDR,185.188.32.0/28
   - IP-CIDR,221.226.128.146/32
   - IP-CIDR6,2a0b:b580::/48
   - IP-CIDR6,2a0b:b581::/48

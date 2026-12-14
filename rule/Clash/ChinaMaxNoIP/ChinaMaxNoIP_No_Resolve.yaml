@@ -1,37 +1,40 @@
 # NAME: ChinaMaxNoIP
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-10-28 05:43:27
-# DOMAIN: 270
-# DOMAIN-KEYWORD: 13
-# DOMAIN-SUFFIX: 109881
+# AUTHOR: blackmatrix7 (auto-synced)
+# REPO: https://github.com/hangyu170/rule_script
+# UPDATED: 2026-12-14 10:53:24
+# DOMAIN: 698
+# DOMAIN-KEYWORD: 16
+# DOMAIN-SUFFIX: 114185
 # PROCESS-NAME: 14
-# TOTAL: 110178
+# TOTAL: 114913
 payload:
+  - DOMAIN-KEYWORD,-cn
+  - DOMAIN-KEYWORD,-tiktokcdn-com
   - DOMAIN-KEYWORD,.tmall.com
   - DOMAIN-KEYWORD,alicdn
   - DOMAIN-KEYWORD,alipay
   - DOMAIN-KEYWORD,aliyun
   - DOMAIN-KEYWORD,baidu
   - DOMAIN-KEYWORD,beplay
-  - DOMAIN-KEYWORD,officecdn
-  - DOMAIN-KEYWORD,taobao
   - DOMAIN-KEYWORD,bilibili
-  - DOMAIN-KEYWORD,qiyi
   - DOMAIN-KEYWORD,hnagroup
+  - DOMAIN-KEYWORD,microsoft
+  - DOMAIN-KEYWORD,officecdn
+  - DOMAIN-KEYWORD,qiyi
   - DOMAIN-KEYWORD,stripe
+  - DOMAIN-KEYWORD,taobao
   - DOMAIN-KEYWORD,weibo
-  - PROCESS-NAME,com.taobao.taobao
+  - PROCESS-NAME,Thunder
+  - PROCESS-NAME,Thunder.exe
   - PROCESS-NAME,com.bilibili.app.blue
   - PROCESS-NAME,com.bilibili.app.in
   - PROCESS-NAME,com.bilibili.comic
   - PROCESS-NAME,com.bilibili.comic.intl
+  - PROCESS-NAME,com.jjwxc.reader
+  - PROCESS-NAME,com.qiyi.video
+  - PROCESS-NAME,com.taobao.taobao
+  - PROCESS-NAME,com.xiaomi.mibrain.speech
+  - PROCESS-NAME,com.zhiliaoapp.musically
   - PROCESS-NAME,tv.danmaku.bili
   - PROCESS-NAME,tv.danmaku.bilibilihd
-  - PROCESS-NAME,com.zhiliaoapp.musically
-  - PROCESS-NAME,com.jjwxc.reader
-  - PROCESS-NAME,com.xiaomi.mibrain.speech
   - PROCESS-NAME,小米云服务.exe
-  - PROCESS-NAME,Thunder
-  - PROCESS-NAME,Thunder.exe
-  - PROCESS-NAME,com.qiyi.video

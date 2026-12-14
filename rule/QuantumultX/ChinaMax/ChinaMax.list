@@ -1,16 +1,16 @@
 # NAME: ChinaMax
 # AUTHOR: blackmatrix7 (auto-synced)
 # REPO: https://github.com/hangyu170/rule_script
-# UPDATED: 2026-12-13 15:14:15
+# UPDATED: 2026-12-14 10:53:24
 # HOST: 592
 # HOST-KEYWORD: 14
 # HOST-SUFFIX: 112617
 # HOST-WILDCARD: 1
 # IP-ASN: 1009
-# IP-CIDR: 8311
-# IP6-CIDR: 4314
+# IP-CIDR: 8313
+# IP6-CIDR: 4315
 # USER-AGENT: 64
-# TOTAL: 126936
+# TOTAL: 126939
 HOST,1-fss24-s0.streamhoster.com,ChinaMax
 HOST,14033.live.streamtheworld.com,ChinaMax
 HOST,156zy.suyunbo.tv,ChinaMax
@@ -15340,7 +15340,6 @@ HOST-SUFFIX,betaenv.com,ChinaMax
 HOST-SUFFIX,betaflare.com,ChinaMax
 HOST-SUFFIX,betahub.tech,ChinaMax
 HOST-SUFFIX,betaidc.com,ChinaMax
-HOST-SUFFIX,betaints.com,ChinaMax
 HOST-SUFFIX,betamao.me,ChinaMax
 HOST-SUFFIX,betaquantity.com,ChinaMax
 HOST-SUFFIX,betasmart.tech,ChinaMax
@@ -89664,6 +89663,7 @@ HOST-SUFFIX,the9.com,ChinaMax
 HOST-SUFFIX,theantiagingshow.com,ChinaMax
 HOST-SUFFIX,thearenacapital.com,ChinaMax
 HOST-SUFFIX,theateliercouture.com,ChinaMax
+HOST-SUFFIX,theatomdata.com,ChinaMax
 HOST-SUFFIX,thebeastshop.com,ChinaMax
 HOST-SUFFIX,thebeijinger.com,ChinaMax
 HOST-SUFFIX,thebeijingnews.com,ChinaMax
@@ -114369,6 +114369,8 @@ IP-CIDR,45.137.43.0/24,ChinaMax
 IP-CIDR,45.137.52.0/24,ChinaMax
 IP-CIDR,45.137.238.16/28,ChinaMax
 IP-CIDR,45.138.232.0/22,ChinaMax
+IP-CIDR,45.142.220.0/24,ChinaMax
+IP-CIDR,45.142.223.0/24,ChinaMax
 IP-CIDR,45.149.16.0/22,ChinaMax
 IP-CIDR,45.150.236.0/23,ChinaMax
 IP-CIDR,45.152.24.0/22,ChinaMax
@@ -125835,6 +125837,7 @@ IP6-CIDR,2a0e:b107:1a32:1000::/52,ChinaMax
 IP6-CIDR,2a0e:b107:1a34::/48,ChinaMax
 IP6-CIDR,2a0e:b107:2715::/48,ChinaMax
 IP6-CIDR,2a0e:d781::/32,ChinaMax
+IP6-CIDR,2a0e:dbc0::/46,ChinaMax
 IP6-CIDR,2a0e:ec01:7000::/38,ChinaMax
 IP6-CIDR,2a0e:ec03:8c0::/42,ChinaMax
 IP6-CIDR,2a0e:ec03:900::/44,ChinaMax

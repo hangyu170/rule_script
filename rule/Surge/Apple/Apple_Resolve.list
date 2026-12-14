@@ -1,68 +1,86 @@
 # NAME: Apple
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-10-26 04:15:00
-# DOMAIN: 9
-# DOMAIN-KEYWORD: 7
-# DOMAIN-SUFFIX: 1550
+# AUTHOR: blackmatrix7 (auto-synced)
+# REPO: https://github.com/hangyu170/rule_script
+# UPDATED: 2026-12-14 10:53:24
+# DOMAIN: 8
+# DOMAIN-KEYWORD: 9
+# DOMAIN-SUFFIX: 1549
+# DOMAIN-WILDCARD: 15
 # IP-CIDR: 10
 # IP-CIDR6: 3
 # PROCESS-NAME: 13
 # USER-AGENT: 23
-# TOTAL: 1615
+# TOTAL: 1630
 DOMAIN-KEYWORD,apple-support.akadns.net
 DOMAIN-KEYWORD,apple.com.akadns.net
 DOMAIN-KEYWORD,apple.com.edgekey.net
 DOMAIN-KEYWORD,buy.itunes.apple.com
+DOMAIN-KEYWORD,icloud.com.akadns.net
+DOMAIN-KEYWORD,icoudo
+DOMAIN-KEYWORD,icoudos
 DOMAIN-KEYWORD,smp-device
 DOMAIN-KEYWORD,testflight
-DOMAIN-KEYWORD,icloud.com.akadns.net
-IP-CIDR,139.178.128.0/18
-IP-CIDR,144.178.0.0/19
-IP-CIDR,144.178.36.0/22
-IP-CIDR,144.178.48.0/20
-IP-CIDR,17.0.0.0/8
-IP-CIDR,192.35.50.0/24
-IP-CIDR,198.183.17.0/24
-IP-CIDR,205.180.175.0/24
-IP-CIDR,63.92.224.0/19
-IP-CIDR,65.199.22.0/23
-IP-CIDR6,2403:300::/32
-IP-CIDR6,2620:149::/32
-IP-CIDR6,2a01:b740::/32
+DOMAIN-WILDCARD,*-content.icloud.com.cn
+DOMAIN-WILDCARD,apple.*
+DOMAIN-WILDCARD,apple.com.*
+DOMAIN-WILDCARD,appleworldwidedeveloper.*.net
+DOMAIN-WILDCARD,imac.*
+DOMAIN-WILDCARD,init*.push-apple.com.akadns.net
+DOMAIN-WILDCARD,init*.push.apple.com
+DOMAIN-WILDCARD,ipad.*
+DOMAIN-WILDCARD,ipadair.*
+DOMAIN-WILDCARD,ipadmini.*
+DOMAIN-WILDCARD,iphone.*
+DOMAIN-WILDCARD,ipod.*
+DOMAIN-WILDCARD,macbook.*
+DOMAIN-WILDCARD,macbookair.*
+DOMAIN-WILDCARD,macbookpro.*
 USER-AGENT,*FindMyiPhone?
 USER-AGENT,*Music?
 USER-AGENT,*WeatherFoundation*
 USER-AGENT,*com.apple.Maps?
 USER-AGENT,*com.apple.mobileme.fmip1
+USER-AGENT,AppleNews*
+USER-AGENT,AppleTV*
 USER-AGENT,FMDClient*
 USER-AGENT,FMFD*
 USER-AGENT,FindMyFriends*
 USER-AGENT,FindMyiPhone*
 USER-AGENT,Maps*
+USER-AGENT,Music*
 USER-AGENT,Wallet*
 USER-AGENT,com.apple.Maps
 USER-AGENT,com.apple.appstored*
+USER-AGENT,com.apple.news*
+USER-AGENT,com.apple.trustd*
+USER-AGENT,com.apple.tv*
 USER-AGENT,fmflocatord*
 USER-AGENT,geod*
 USER-AGENT,locationd*
 USER-AGENT,passd*
-USER-AGENT,Music*
-USER-AGENT,AppleNews*
-USER-AGENT,AppleTV*
-USER-AGENT,com.apple.news*
-USER-AGENT,com.apple.trustd*
-USER-AGENT,com.apple.tv*
+IP-CIDR,17.0.0.0/8
+IP-CIDR,63.92.224.0/19
+IP-CIDR,65.199.22.0/23
+IP-CIDR,139.178.128.0/18
+IP-CIDR,144.178.0.0/19
+IP-CIDR,144.178.36.0/22
+IP-CIDR,144.178.48.0/20
+IP-CIDR,192.35.50.0/24
+IP-CIDR,198.183.17.0/24
+IP-CIDR,205.180.175.0/24
+IP-CIDR6,2403:300::/32
+IP-CIDR6,2620:149::/32
+IP-CIDR6,2a01:b740::/32
 PROCESS-NAME,CoreLocationAgent
+PROCESS-NAME,LookupViewService
+PROCESS-NAME,Music
+PROCESS-NAME,TV
 PROCESS-NAME,WeatherWidget
 PROCESS-NAME,apsd
 PROCESS-NAME,com.apple.Maps
+PROCESS-NAME,com.apple.geod
 PROCESS-NAME,findmydevice-user-agent
 PROCESS-NAME,fmfd
 PROCESS-NAME,mapspushd
 PROCESS-NAME,netbiosd
 PROCESS-NAME,trustd
-PROCESS-NAME,com.apple.geod
-PROCESS-NAME,Music
-PROCESS-NAME,LookupViewService
-PROCESS-NAME,TV

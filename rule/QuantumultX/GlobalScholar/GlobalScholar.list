@@ -1,10 +1,10 @@
 # NAME: GlobalScholar
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-05-28 02:51:09
+# AUTHOR: blackmatrix7 (auto-synced)
+# REPO: https://github.com/hangyu170/rule_script
+# UPDATED: 2026-12-14 10:53:24
 # HOST: 1
-# HOST-SUFFIX: 229
-# TOTAL: 230
+# HOST-SUFFIX: 248
+# TOTAL: 249
 HOST,scholar.google.com,GlobalScholar
 HOST-SUFFIX,1lib.cloud,GlobalScholar
 HOST-SUFFIX,1lib.domains,GlobalScholar
@@ -66,6 +66,7 @@ HOST-SUFFIX,cambridgeschoolshakespeare.com,GlobalScholar
 HOST-SUFFIX,cas.org,GlobalScholar
 HOST-SUFFIX,cell.com,GlobalScholar
 HOST-SUFFIX,clarivate.com,GlobalScholar
+HOST-SUFFIX,cnki.net,GlobalScholar
 HOST-SUFFIX,computer.org,GlobalScholar
 HOST-SUFFIX,computingreviews.com,GlobalScholar
 HOST-SUFFIX,cqvip.com,GlobalScholar
@@ -129,8 +130,20 @@ HOST-SUFFIX,liebertpub.com,GlobalScholar
 HOST-SUFFIX,literatumonline.com,GlobalScholar
 HOST-SUFFIX,ma1lib.org,GlobalScholar
 HOST-SUFFIX,madsrevolution.net,GlobalScholar
+HOST-SUFFIX,mathematica.com,GlobalScholar
+HOST-SUFFIX,mathworks.cn,GlobalScholar
+HOST-SUFFIX,mathworks.co.jp,GlobalScholar
+HOST-SUFFIX,mathworks.co.kr,GlobalScholar
+HOST-SUFFIX,mathworks.co.uk,GlobalScholar
+HOST-SUFFIX,mathworks.com,GlobalScholar
+HOST-SUFFIX,mathworks.com.au,GlobalScholar
+HOST-SUFFIX,mathworks.de,GlobalScholar
+HOST-SUFFIX,mathworks.fr,GlobalScholar
+HOST-SUFFIX,mathworks.in,GlobalScholar
+HOST-SUFFIX,mathworks.nl,GlobalScholar
+HOST-SUFFIX,mathworks.se,GlobalScholar
+HOST-SUFFIX,matlab.com,GlobalScholar
 HOST-SUFFIX,mdpi.com,GlobalScholar
-HOST-SUFFIX,mit,GlobalScholar
 HOST-SUFFIX,mit.edu,GlobalScholar
 HOST-SUFFIX,mit.net,GlobalScholar
 HOST-SUFFIX,mitpressjournals.org,GlobalScholar
@@ -227,6 +240,12 @@ HOST-SUFFIX,westlaw.com,GlobalScholar
 HOST-SUFFIX,westlawchina.com,GlobalScholar
 HOST-SUFFIX,wiley.com,GlobalScholar
 HOST-SUFFIX,wkap.nl,GlobalScholar
+HOST-SUFFIX,wolfram.co.uk,GlobalScholar
+HOST-SUFFIX,wolfram.com,GlobalScholar
+HOST-SUFFIX,wolframalpha.com,GlobalScholar
+HOST-SUFFIX,wolframalpha.net,GlobalScholar
+HOST-SUFFIX,wolframcdn.com,GlobalScholar
+HOST-SUFFIX,wolframcloud.com,GlobalScholar
 HOST-SUFFIX,worldbank.org,GlobalScholar
 HOST-SUFFIX,worldscientific.com,GlobalScholar
 HOST-SUFFIX,yale.edu,GlobalScholar
