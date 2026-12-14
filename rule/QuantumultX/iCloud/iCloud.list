@@ -1,10 +1,12 @@
 # NAME: iCloud
-# AUTHOR: blackmatrix7 (auto-synced)
-# REPO: https://github.com/hangyu170/rule_script
-# UPDATED: 2026-12-14 10:53:24
+# AUTHOR: blackmatrix7
+# REPO: https://github.com/blackmatrix7/ios_rule_script
+# UPDATED: 2026-06-30 02:43:26
+# HOST: 1
 # HOST-KEYWORD: 1
 # HOST-SUFFIX: 60
-# TOTAL: 61
+# TOTAL: 62
+HOST,www-cdn.icloud.com.akadns.net,iCloud
 HOST-SUFFIX,apple-cloudkit.com,iCloud
 HOST-SUFFIX,apple-icloud.cn,iCloud
 HOST-SUFFIX,apple-livephotoskit.com,iCloud
@@ -23,7 +25,6 @@ HOST-SUFFIX,icloud.ch,iCloud
 HOST-SUFFIX,icloud.cn,iCloud
 HOST-SUFFIX,icloud.com,iCloud
 HOST-SUFFIX,icloud.com.cn,iCloud
-HOST-SUFFIX,icloud.com.edgekey.net,iCloud
 HOST-SUFFIX,icloud.de,iCloud
 HOST-SUFFIX,icloud.ee,iCloud
 HOST-SUFFIX,icloud.fi,iCloud
@@ -64,5 +65,6 @@ HOST-SUFFIX,iwork.apple.com,iCloud
 HOST-SUFFIX,me.com,iCloud
 HOST-SUFFIX,myicloud.net,iCloud
 HOST-SUFFIX,mylcloud.net,iCloud
+HOST-SUFFIX,www-cdn.icloud.com.akadns.net,iCloud
 HOST-SUFFIX,wwwicloud.com,iCloud
 HOST-KEYWORD,icloud.com.akadns.net,iCloud

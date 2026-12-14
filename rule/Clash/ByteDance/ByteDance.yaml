@@ -1,13 +1,12 @@
 # NAME: ByteDance
-# AUTHOR: blackmatrix7 (auto-synced)
-# REPO: https://github.com/hangyu170/rule_script
-# UPDATED: 2026-12-14 10:53:24
-# DOMAIN: 1
-# DOMAIN-SUFFIX: 409
+# AUTHOR: blackmatrix7
+# REPO: https://github.com/blackmatrix7/ios_rule_script
+# UPDATED: 2026-10-04 04:29:43
+# DOMAIN-SUFFIX: 370
 # IP-CIDR: 1
-# TOTAL: 411
+# PROCESS-NAME: 1
+# TOTAL: 372
 payload:
-  - DOMAIN,p16-tiktokcdn-com.akamaized.net
   - DOMAIN-SUFFIX,2333333333333.com
   - DOMAIN-SUFFIX,365yg.com
   - DOMAIN-SUFFIX,activity-zhendingtech.com
@@ -15,7 +14,6 @@ payload:
   - DOMAIN-SUFFIX,aigcarena.com
   - DOMAIN-SUFFIX,aihst8.com
   - DOMAIN-SUFFIX,amemv.cn
-  - DOMAIN-SUFFIX,amemv.com
   - DOMAIN-SUFFIX,amemv.net
   - DOMAIN-SUFFIX,artistrylab.net
   - DOMAIN-SUFFIX,baike.com
@@ -28,8 +26,6 @@ payload:
   - DOMAIN-SUFFIX,bdxiguastatic.com
   - DOMAIN-SUFFIX,bdxiguavod.com
   - DOMAIN-SUFFIX,betastar.cn
-  - DOMAIN-SUFFIX,blkcan.cn
-  - DOMAIN-SUFFIX,blkcan.com
   - DOMAIN-SUFFIX,bqtalk.com
   - DOMAIN-SUFFIX,buydouke.com
   - DOMAIN-SUFFIX,byte-ticket.com
@@ -56,15 +52,10 @@ payload:
   - DOMAIN-SUFFIX,byteeffecttos.com
   - DOMAIN-SUFFIX,bytefcdn.com
   - DOMAIN-SUFFIX,bytefcdnrd.com
-  - DOMAIN-SUFFIX,bytegecko.com
-  - DOMAIN-SUFFIX,bytegoofy.com
   - DOMAIN-SUFFIX,bytegslb.com
-  - DOMAIN-SUFFIX,bytehwm.com
-  - DOMAIN-SUFFIX,byteimg.com
   - DOMAIN-SUFFIX,bytelb.net
   - DOMAIN-SUFFIX,bytelove.cn
   - DOMAIN-SUFFIX,bytemaimg.com
-  - DOMAIN-SUFFIX,bytescm.com
   - DOMAIN-SUFFIX,bytesfield.com
   - DOMAIN-SUFFIX,bytesmanager.com
   - DOMAIN-SUFFIX,bytesyscdn.com
@@ -72,7 +63,6 @@ payload:
   - DOMAIN-SUFFIX,bytetos.com
   - DOMAIN-SUFFIX,byteurl.cn
   - DOMAIN-SUFFIX,bytexservice.com
-  - DOMAIN-SUFFIX,capcut.cn
   - DOMAIN-SUFFIX,capturetheflag.fun
   - DOMAIN-SUFFIX,cdn-build.com
   - DOMAIN-SUFFIX,cdn-build.net
@@ -96,20 +86,14 @@ payload:
   - DOMAIN-SUFFIX,douyin.com
   - DOMAIN-SUFFIX,douyinact.com
   - DOMAIN-SUFFIX,douyinact.net
-  - DOMAIN-SUFFIX,douyincdn.com
   - DOMAIN-SUFFIX,douyinclips.com
   - DOMAIN-SUFFIX,douyinec.com
-  - DOMAIN-SUFFIX,douyinfe.com
   - DOMAIN-SUFFIX,douyinhanyu.com
   - DOMAIN-SUFFIX,douyinliving.com
   - DOMAIN-SUFFIX,douyinmusicclips.com
   - DOMAIN-SUFFIX,douyinmusicvideo.com
-  - DOMAIN-SUFFIX,douyinpic.com
   - DOMAIN-SUFFIX,douyinshortvideo.com
-  - DOMAIN-SUFFIX,douyinstatic.com
   - DOMAIN-SUFFIX,douyinvideo.net
-  - DOMAIN-SUFFIX,douyinvod.com
-  - DOMAIN-SUFFIX,dreamina.cn
   - DOMAIN-SUFFIX,dymusictape.com
   - DOMAIN-SUFFIX,dymusicvideo.com
   - DOMAIN-SUFFIX,dyshortvideo.com
@@ -119,8 +103,6 @@ payload:
   - DOMAIN-SUFFIX,ecombdimg.com
   - DOMAIN-SUFFIX,ecombdstatic.com
   - DOMAIN-SUFFIX,ecombdvod.com
-  - DOMAIN-SUFFIX,editorjianying.com
-  - DOMAIN-SUFFIX,editorjianyingk.com
   - DOMAIN-SUFFIX,faceu.com
   - DOMAIN-SUFFIX,faceu.com.cn
   - DOMAIN-SUFFIX,faceu.mobi
@@ -152,11 +134,6 @@ payload:
   - DOMAIN-SUFFIX,goodluckcalendar.com
   - DOMAIN-SUFFIX,goofy-edge.cn
   - DOMAIN-SUFFIX,healthybaike.com
-  - DOMAIN-SUFFIX,heiguantou.cn
-  - DOMAIN-SUFFIX,hey-can.cn
-  - DOMAIN-SUFFIX,hey-can.com
-  - DOMAIN-SUFFIX,hey-creator.cn
-  - DOMAIN-SUFFIX,hey-creator.com
   - DOMAIN-SUFFIX,heycan.com
   - DOMAIN-SUFFIX,hijackorg.net
   - DOMAIN-SUFFIX,hotsoonapp.cn
@@ -185,13 +162,9 @@ payload:
   - DOMAIN-SUFFIX,huoshanzhibo.cn
   - DOMAIN-SUFFIX,huoshanzhibo.com
   - DOMAIN-SUFFIX,huoshanzhibo.net
-  - DOMAIN-SUFFIX,hypercachenode.com
-  - DOMAIN-SUFFIX,ibytedapm.com
   - DOMAIN-SUFFIX,icphoto.cn
-  - DOMAIN-SUFFIX,idouyinliving.com
   - DOMAIN-SUFFIX,idouyinpic.com
   - DOMAIN-SUFFIX,idouyinstatic.com
-  - DOMAIN-SUFFIX,idouyinvod.com
   - DOMAIN-SUFFIX,iesdouyin.com
   - DOMAIN-SUFFIX,iesdouyin.net
   - DOMAIN-SUFFIX,ieshs.cn
@@ -205,19 +178,9 @@ payload:
   - DOMAIN-SUFFIX,ihaohaoxuexi.com
   - DOMAIN-SUFFIX,ihst8.com
   - DOMAIN-SUFFIX,ihuoshanimg.com
-  - DOMAIN-SUFFIX,ihuoshanlive.com
-  - DOMAIN-SUFFIX,ihuoshanstatic.com
   - DOMAIN-SUFFIX,ihuoshanvod.com
   - DOMAIN-SUFFIX,inluckcalendar.com
   - DOMAIN-SUFFIX,ixgvideo.com
-  - DOMAIN-SUFFIX,ixigua.com
-  - DOMAIN-SUFFIX,ixiguavideo.com
-  - DOMAIN-SUFFIX,jianying.com
-  - DOMAIN-SUFFIX,jianyingmicro.com
-  - DOMAIN-SUFFIX,jimeng.cn
-  - DOMAIN-SUFFIX,jimeng.com
-  - DOMAIN-SUFFIX,jimeng.com.cn
-  - DOMAIN-SUFFIX,jimengai.com.cn
   - DOMAIN-SUFFIX,jinritemai-inc.com
   - DOMAIN-SUFFIX,jinritemai.com
   - DOMAIN-SUFFIX,jinritoutiao.com
@@ -249,7 +212,6 @@ payload:
   - DOMAIN-SUFFIX,marscode.cn
   - DOMAIN-SUFFIX,mobilelegends.com
   - DOMAIN-SUFFIX,moonton.com
-  - DOMAIN-SUFFIX,musical.ly
   - DOMAIN-SUFFIX,muyewx.com
   - DOMAIN-SUFFIX,ndcpp.com
   - DOMAIN-SUFFIX,neihancommunity.cn
@@ -282,14 +244,12 @@ payload:
   - DOMAIN-SUFFIX,pglstatp-toutiao-b.com
   - DOMAIN-SUFFIX,pglstatp-toutiao.com
   - DOMAIN-SUFFIX,pipix.com
-  - DOMAIN-SUFFIX,pstatp.com
   - DOMAIN-SUFFIX,qmoji.mobi
   - DOMAIN-SUFFIX,qmoji.net
   - DOMAIN-SUFFIX,qwconnect.top
   - DOMAIN-SUFFIX,qznovelpic.com
   - DOMAIN-SUFFIX,qznovelstatic.com
   - DOMAIN-SUFFIX,qznovelvod.com
-  - DOMAIN-SUFFIX,retouchpics.com
   - DOMAIN-SUFFIX,ribaoapi.com
   - DOMAIN-SUFFIX,ribaocdn.com
   - DOMAIN-SUFFIX,samasty.com
@@ -299,20 +259,12 @@ payload:
   - DOMAIN-SUFFIX,smartisan.com
   - DOMAIN-SUFFIX,smartisanos.cn
   - DOMAIN-SUFFIX,smartisanos.com
-  - DOMAIN-SUFFIX,supercachenet.com
-  - DOMAIN-SUFFIX,supercachenode.com
   - DOMAIN-SUFFIX,tekkenthree.com
   - DOMAIN-SUFFIX,temaiapi.com
   - DOMAIN-SUFFIX,tetrisone.com
-  - DOMAIN-SUFFIX,tiktok.com
-  - DOMAIN-SUFFIX,tiktokcdn-us.com
-  - DOMAIN-SUFFIX,tiktokcdn.com
-  - DOMAIN-SUFFIX,tiktokv.com
-  - DOMAIN-SUFFIX,tiktokv.us
   - DOMAIN-SUFFIX,tiquality.cn
   - DOMAIN-SUFFIX,tiquality.com.cn
   - DOMAIN-SUFFIX,toscdn.com
-  - DOMAIN-SUFFIX,toutiao.com
   - DOMAIN-SUFFIX,toutiao11.com
   - DOMAIN-SUFFIX,toutiao12.com
   - DOMAIN-SUFFIX,toutiao13.com
@@ -356,21 +308,14 @@ payload:
   - DOMAIN-SUFFIX,ugsdk.cn
   - DOMAIN-SUFFIX,ugurl.cc
   - DOMAIN-SUFFIX,ugurl.cn
-  - DOMAIN-SUFFIX,ulikeapi.com
   - DOMAIN-SUFFIX,ulikecam.cn
   - DOMAIN-SUFFIX,ulikecam.com
   - DOMAIN-SUFFIX,ulikecam.mobi
   - DOMAIN-SUFFIX,ulikecam.net
-  - DOMAIN-SUFFIX,ulikepic.com
-  - DOMAIN-SUFFIX,ulikestatic.com
-  - DOMAIN-SUFFIX,ultracachenode.com
   - DOMAIN-SUFFIX,varchserverqa.com
   - DOMAIN-SUFFIX,vireala.com
   - DOMAIN-SUFFIX,vireala.net
   - DOMAIN-SUFFIX,visactor.com
-  - DOMAIN-SUFFIX,vlabimg.com
-  - DOMAIN-SUFFIX,vlabstatic.com
-  - DOMAIN-SUFFIX,vlabvod.com
   - DOMAIN-SUFFIX,volccdn.com
   - DOMAIN-SUFFIX,volcdem.com
   - DOMAIN-SUFFIX,volceapplog.com
@@ -389,12 +334,10 @@ payload:
   - DOMAIN-SUFFIX,xiguashipin.net
   - DOMAIN-SUFFIX,xiguavideo.cn
   - DOMAIN-SUFFIX,xiguavideo.net
-  - DOMAIN-SUFFIX,xingtupics.com
   - DOMAIN-SUFFIX,xitu.io
   - DOMAIN-SUFFIX,yhgfb-cn-static.com
   - DOMAIN-SUFFIX,youdianyisi.com
   - DOMAIN-SUFFIX,yueantech.com.cn
-  - DOMAIN-SUFFIX,zijieapi.com
   - DOMAIN-SUFFIX,zijiecdn.cn
   - DOMAIN-SUFFIX,zijiecdn.com
   - DOMAIN-SUFFIX,zijiecdn.net
@@ -417,4 +360,22 @@ payload:
   - DOMAIN-SUFFIX,zjurl.cn
   - DOMAIN-SUFFIX,zlinkurl.cn
   - DOMAIN-SUFFIX,zlinkurl.com
+  - DOMAIN-SUFFIX,amemv.com
+  - DOMAIN-SUFFIX,bytegecko.com
+  - DOMAIN-SUFFIX,bytegoofy.com
+  - DOMAIN-SUFFIX,bytehwm.com
+  - DOMAIN-SUFFIX,byteimg.com
+  - DOMAIN-SUFFIX,bytescm.com
+  - DOMAIN-SUFFIX,douyincdn.com
+  - DOMAIN-SUFFIX,douyinpic.com
+  - DOMAIN-SUFFIX,douyinstatic.com
+  - DOMAIN-SUFFIX,douyinvod.com
+  - DOMAIN-SUFFIX,ibytedapm.com
+  - DOMAIN-SUFFIX,idouyinvod.com
+  - DOMAIN-SUFFIX,ixigua.com
+  - DOMAIN-SUFFIX,ixiguavideo.com
+  - DOMAIN-SUFFIX,pstatp.com
+  - DOMAIN-SUFFIX,toutiao.com
+  - DOMAIN-SUFFIX,zijieapi.com
   - IP-CIDR,114.246.10.65/32
+  - PROCESS-NAME,com.zhiliaoapp.musically

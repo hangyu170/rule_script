@@ -1,18 +1,19 @@
 # NAME: IBM
-# AUTHOR: blackmatrix7 (auto-synced)
-# REPO: https://github.com/hangyu170/rule_script
-# UPDATED: 2026-12-14 10:53:24
-# DOMAIN-SUFFIX: 11
-# TOTAL: 11
+# AUTHOR: blackmatrix7
+# REPO: https://github.com/blackmatrix7/ios_rule_script
+# UPDATED: 2025-06-06 09:17:44
+# DOMAIN-SUFFIX: 12
+# TOTAL: 12
 payload:
   - DOMAIN-SUFFIX,appdomain.cloud
   - DOMAIN-SUFFIX,bluemix.com
   - DOMAIN-SUFFIX,bluemix.net
+  - DOMAIN-SUFFIX,ibm
   - DOMAIN-SUFFIX,ibm.com
   - DOMAIN-SUFFIX,ibm.eu
   - DOMAIN-SUFFIX,ibm.net
   - DOMAIN-SUFFIX,ibm.us
-  - DOMAIN-SUFFIX,nic.ibm
   - DOMAIN-SUFFIX,s-bluemix.net
   - DOMAIN-SUFFIX,s81c.com
   - DOMAIN-SUFFIX,weather.com
+  - DOMAIN-SUFFIX,weatherchannel

@@ -1,17 +1,15 @@
 # NAME: HuluUSA
-# AUTHOR: blackmatrix7 (auto-synced)
-# REPO: https://github.com/hangyu170/rule_script
-# UPDATED: 2026-12-14 10:53:24
-# HOST-SUFFIX: 57
-# TOTAL: 58
+# AUTHOR: blackmatrix7
+# REPO: https://github.com/blackmatrix7/ios_rule_script
+# UPDATED: 2025-06-06 09:17:41
+# HOST-SUFFIX: 52
+# TOTAL: 52
 HOST-SUFFIX,112263.com,HuluUSA
 HOST-SUFFIX,assetshuluimcom-a.akamaihd.net,HuluUSA
 HOST-SUFFIX,callhulu.com,HuluUSA
 HOST-SUFFIX,cws-hulu.conviva.com,HuluUSA
 HOST-SUFFIX,findyourlimits.com,HuluUSA
 HOST-SUFFIX,freehulu.com,HuluUSA
-HOST-SUFFIX,happyon.jp,HuluUSA
-HOST-SUFFIX,hjholdings.jp,HuluUSA
 HOST-SUFFIX,hooloo.tv,HuluUSA
 HOST-SUFFIX,hoolu.com,HuluUSA
 HOST-SUFFIX,hoolu.tv,HuluUSA
@@ -20,7 +18,6 @@ HOST-SUFFIX,huloo.cc,HuluUSA
 HOST-SUFFIX,huloo.tv,HuluUSA
 HOST-SUFFIX,hulu.com,HuluUSA
 HOST-SUFFIX,hulu.hb.omtrdc.net,HuluUSA
-HOST-SUFFIX,hulu.jp,HuluUSA
 HOST-SUFFIX,hulu.playback.edge.bamgrid.com,HuluUSA
 HOST-SUFFIX,hulu.sc.omtrdc.net,HuluUSA
 HOST-SUFFIX,hulu.tv,HuluUSA
@@ -57,7 +54,5 @@ HOST-SUFFIX,originalhulu.com,HuluUSA
 HOST-SUFFIX,payhulu.com,HuluUSA
 HOST-SUFFIX,prod.hjholdings.tv,HuluUSA
 HOST-SUFFIX,registerhulu.com,HuluUSA
-HOST-SUFFIX,streaks.jp,HuluUSA
 HOST-SUFFIX,thehulubraintrust.com,HuluUSA
 HOST-SUFFIX,wwwhuluplus.com,HuluUSA
-HOST-SUFFIX,yb.uncn.jp,HuluUSA

@@ -1,10 +1,9 @@
 # NAME: Cloudflare
-# AUTHOR: blackmatrix7 (auto-synced)
-# REPO: https://github.com/hangyu170/rule_script
-# UPDATED: 2026-12-14 10:53:24
+# AUTHOR: blackmatrix7
+# REPO: https://github.com/blackmatrix7/ios_rule_script
+# UPDATED: 2025-06-06 09:16:55
 # DOMAIN-SUFFIX: 43
-# IP-CIDR: 15
-# IP-CIDR6: 7
+# IP-CIDR: 22
 # TOTAL: 65
 DOMAIN-SUFFIX,cf-ipfs.com
 DOMAIN-SUFFIX,cf-ns.com
@@ -64,10 +63,10 @@ IP-CIDR,188.114.96.0/20,no-resolve
 IP-CIDR,190.93.240.0/20,no-resolve
 IP-CIDR,197.234.240.0/22,no-resolve
 IP-CIDR,198.41.128.0/17,no-resolve
-IP-CIDR6,2400:cb00::/32,no-resolve
-IP-CIDR6,2405:8100::/32,no-resolve
-IP-CIDR6,2405:b500::/32,no-resolve
-IP-CIDR6,2606:4700::/32,no-resolve
-IP-CIDR6,2803:f800::/32,no-resolve
-IP-CIDR6,2a06:98c0::/29,no-resolve
-IP-CIDR6,2c0f:f248::/32,no-resolve
+IP-CIDR,2400:cb00::/32,no-resolve
+IP-CIDR,2405:8100::/32,no-resolve
+IP-CIDR,2405:b500::/32,no-resolve
+IP-CIDR,2606:4700::/32,no-resolve
+IP-CIDR,2803:f800::/32,no-resolve
+IP-CIDR,2a06:98c0::/29,no-resolve
+IP-CIDR,2c0f:f248::/32,no-resolve

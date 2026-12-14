@@ -1,27 +1,14 @@
 # NAME: Proxy
-# AUTHOR: blackmatrix7 (auto-synced)
-# REPO: https://github.com/hangyu170/rule_script
-# UPDATED: 2026-12-14 10:53:24
-# DOMAIN: 13
-# DOMAIN-KEYWORD: 32
-# DOMAIN-SUFFIX: 6936
-# IP-CIDR: 97
+# AUTHOR: blackmatrix7
+# REPO: https://github.com/blackmatrix7/ios_rule_script
+# UPDATED: 2026-10-26 04:16:32
+# DOMAIN: 9
+# DOMAIN-KEYWORD: 26
+# DOMAIN-SUFFIX: 6850
+# IP-CIDR: 96
 # IP-CIDR6: 4
 # USER-AGENT: 8
-# TOTAL: 7090
-api.groq.com
-api.together.xyz
-api.waqi.info
-aqi.aqicn.org
-cloud.oracle.com
-console.groq.com
-cvws.icloud-content.com
-developer.apple.com
-itunes.apple.com
-login.microsoftonline.com
-sandbox.itunes.apple.com
-testflight.apple.com
-voice.telephony.goog
+# TOTAL: 6993
 .000webhost.com
 .030buy.com
 .0rz.tw
@@ -129,7 +116,6 @@ voice.telephony.goog
 .51.ca
 .51jav.org
 .51luoben.com
-.51papaya.com
 .5278.cc
 .5299.tv
 .5aimiku.com
@@ -144,7 +130,6 @@ voice.telephony.goog
 .64wiki.com
 .66.ca
 .666kb.com
-.666pool.cn
 .69shuba.cx
 .6do.news
 .6do.world
@@ -180,6 +165,7 @@ voice.telephony.goog
 .9cache.com
 .9gag.com
 .9news.com.au
+.9oju31.launches.appsflyersdk.com
 .9to5mac.com
 .a-normal-day.com
 .a5.com.ru
@@ -229,6 +215,7 @@ voice.telephony.goog
 .adsense.com
 .adtidy.org
 .adult-sex-games.com
+.adult.friendfinder.com
 .adultkeep.net
 .advanscene.com
 .advertfan.com
@@ -238,7 +225,6 @@ voice.telephony.goog
 .aenhancers.com
 .aerisapi.com
 .aex.com
-.af.edu
 .af.mil
 .afantibbs.com
 .afr.com
@@ -250,7 +236,6 @@ voice.telephony.goog
 .ai-wen.net
 .ai.dev
 .ai.studio
-.aicu.cc
 .aidc.com.tw
 .aihub.top
 .aiosearch.com
@@ -260,6 +245,7 @@ voice.telephony.goog
 .aircrack-ng.org
 .airitilibrary.com
 .airtable.com
+.airuniversity.af.edu
 .airvpn.org
 .aisex.com
 .ait.org.tw
@@ -273,7 +259,6 @@ voice.telephony.goog
 .akamai.net
 .akamaihd.net
 .akamaistream.net
-.akamaized.net
 .akiba-online.com
 .akiba-web.com
 .akile.io
@@ -407,7 +392,11 @@ voice.telephony.goog
 .apat1989.org
 .apetube.com
 .api.ai
+.api.amplitude.com
+.api.mixpanel.com
+.api.moomoobull.com
 .api.proxlet.com
+.api.shuaiapi.com
 .api.termius.com
 .apiary.io
 .apigee.com
@@ -423,14 +412,13 @@ voice.telephony.goog
 .apkpure.net
 .aplusvpn.com
 .app-measurement.net
+.app.element.io
 .app.heywire.com
 .app.tutanota.com
 .appadvice.com
 .appdownloader.net
 .apple-dns.net
 .applecensorship.com
-.apps.apple.com
-.appsflyersdk.com
 .appshopper.com
 .appsocks.net
 .appspot-preview.com
@@ -490,6 +478,7 @@ voice.telephony.goog
 .aspistrategist.org.au
 .aspnetcdn.com
 .assembla.com
+.assets.nxtrace.org
 .assimp.org
 .astrill.com
 .async.be
@@ -503,9 +492,6 @@ voice.telephony.goog
 .att.com
 .audacy.com
 .audionow.com
-.authorizeddns.net
-.authorizeddns.org
-.authorizeddns.us
 .autodraw.com
 .av-e-body.com
 .av.com
@@ -543,6 +529,7 @@ voice.telephony.goog
 .babylonbee.com
 .babynet.com.hk
 .backchina.com
+.backend-v2.crixet.com
 .backpackers.com.tw
 .backtotiananmen.com
 .bad.news
@@ -588,6 +575,7 @@ voice.telephony.goog
 .bbc.co.uk
 .bbc.com
 .bbc.in
+.bbc.pdn.tritondigital.com
 .bbcchinese.com
 .bbchat.tv
 .bbci.co.uk
@@ -597,7 +585,6 @@ voice.telephony.goog
 .bbs-tw.com
 .bbs.kimy.com.tw
 .bbs.qmzdd.com
-.bbs.sina.com
 .bbs.tuitui.info
 .bbsdigest.com
 .bbsfeed.com
@@ -677,7 +664,6 @@ voice.telephony.goog
 .bikaios.xyz
 .bikawebapp.com
 .bild.de
-.bilibili.tv
 .bilinovel.com
 .biliworld.com
 .billypan.com
@@ -745,8 +731,6 @@ voice.telephony.goog
 .blog.jp
 .blog.kangye.org
 .blog.qooza.hk
-.blog.sina.com.tw
-.blog.syx86.cn
 .blogblog.com
 .blogcdn.com
 .blogcity.me
@@ -761,7 +745,6 @@ voice.telephony.goog
 .blogtd.net
 .blogtd.org
 .bloodshed.net
-.bloomberg.cn
 .bloomberg.com
 .bloomberg.de
 .bloombergview.com
@@ -834,7 +817,6 @@ voice.telephony.goog
 .brucewang.net
 .brutaltgp.com
 .bsky.app
-.bsky.chat
 .bsky.network
 .bsky.social
 .bt2mag.com
@@ -879,7 +861,6 @@ voice.telephony.goog
 .busu.org
 .busytrade.com
 .buugaa.com
-.buygpt.pro
 .buzzhand.com
 .buzzhand.net
 .buzzorange.com
@@ -900,6 +881,7 @@ voice.telephony.goog
 .c-span.org
 .c-spanvideo.org
 .c.gle
+.c.go-mpulse.net
 .c.mi.com
 .c100tibet.org
 .c2cx.com
@@ -992,6 +974,7 @@ voice.telephony.goog
 .cdig.info
 .cdjp.org
 .cdn.angruo.com
+.cdn.segment.com
 .cdnews.com.tw
 .cdnst.net
 .cdp1989.org
@@ -1022,10 +1005,10 @@ voice.telephony.goog
 .cfr.org
 .cfsh99.com
 .cftfc.com
+.cg.play-analytics.com
 .cgdepot.org
 .cgst.edu
 .ch.shvoong.com
-.chalungu.cn
 .change.org
 .changeip.name
 .changeip.net
@@ -1040,6 +1023,7 @@ voice.telephony.goog
 .chapm25.com
 .character.ai
 .chat.com
+.chat.openai.com
 .chatgpt.site
 .chatnook.com
 .chatpdf.com
@@ -1184,7 +1168,7 @@ voice.telephony.goog
 .clarionproject.org
 .clashyun.com
 .classicalguitarblog.net
-.clau.de
+.claude.com
 .clb.org.hk
 .cleansite.biz
 .cleansite.info
@@ -1210,7 +1194,6 @@ voice.telephony.goog
 .cloudfunctions.net
 .cloudgarage.jp
 .cloudmagic.com
-.cloudproxy.app
 .club1069.com
 .clubhouseapi.com
 .clyp.it
@@ -1218,9 +1201,7 @@ voice.telephony.goog
 .cmcn.org
 .cmegroup.com
 .cmi.org.tw
-.cmmedia.com.tw
 .cmoinc.org
-.cmoney.tw
 .cms.gov
 .cmu.edu
 .cmule.com
@@ -1233,7 +1214,6 @@ voice.telephony.goog
 .cnbeta.com.tw
 .cnd.org
 .cnet.com
-.cnex.org.cn
 .cnineu.com
 .cnn.com
 .cnpolitics.org
@@ -1249,7 +1229,6 @@ voice.telephony.goog
 .codeskulptor.org
 .cofacts.tw
 .coffeemanga.to
-.cohere.com
 .coin2co.in
 .coinbase.com
 .coinbene.com
@@ -1279,6 +1258,7 @@ voice.telephony.goog
 .compose-spec.io
 .compress.to
 .conoha.jp
+.console.typesafe.ai
 .constitutionalism.solutions
 .contactmagazine.net
 .content.office.net
@@ -1290,7 +1270,6 @@ voice.telephony.goog
 .coolloud.org.tw
 .coolncute.com
 .coolstuffinc.com
-.copilot.cloud.microsoft
 .corumcollege.com
 .cos-moe.com
 .cosmic.monar.ch
@@ -1320,7 +1299,6 @@ voice.telephony.goog
 .crisp.chat
 .cristyli.com
 .crittercism.com
-.crixet.com
 .crocotube.com
 .crossfire.co.kr
 .crossthewall.net
@@ -1329,6 +1307,7 @@ voice.telephony.goog
 .croxyproxy.com
 .crrev.com
 .crucial.com
+.crunchyroll.com
 .cruxpool.com
 .cryptographyengineering.com
 .csc.com.tw
@@ -1356,14 +1335,13 @@ voice.telephony.goog
 .culture.tw
 .culturedcode.com
 .cumlouder.com
-.cursor.com
-.cursor.sh
 .curvefish.com
 .cusp.hk
 .cusu.hk
 .cutout.pro
 .cutscenes.net
 .cw.com.tw
+.cws.conviva.com
 .cyberctm.com
 .cyberghostvpn.com
 .cygames.jp
@@ -1391,7 +1369,6 @@ voice.telephony.goog
 .dailidaili.com
 .dailymail.co.uk
 .dailymotion.com
-.dailynews.sina.com
 .dailysabah.com
 .dailyview.tw
 .daiphapinfo.net
@@ -1419,11 +1396,9 @@ voice.telephony.goog
 .daliulian.org
 .danilo.to
 .danke4china.net
-.danmakus.com
 .danwei.org
 .daolan.net
 .daozhongxing.org
-.dappcdn.com
 .darktech.org
 .darktoy.net
 .darmau.co
@@ -1438,7 +1413,6 @@ voice.telephony.goog
 .daum.net
 .david-kilgour.com
 .dawangidc.com
-.daxa.cn
 .dayabook.com
 .daylife.com
 .dayone.me
@@ -1452,12 +1426,6 @@ voice.telephony.goog
 .ddex.io
 .ddhw.info
 .dditscdn.com
-.ddns.info
-.ddns.me.uk
-.ddns.mobi
-.ddns.ms
-.ddns.net
-.ddns.us
 .de-sci.org
 .deadhouse.org
 .deadline.com
@@ -1479,7 +1447,6 @@ voice.telephony.goog
 .demosisto.hk
 .deno.com
 .deno.dev
-.depositphotos.cn
 .depositphotos.com
 .derekhsu.homeip.net
 .desc.se
@@ -1525,6 +1492,7 @@ voice.telephony.goog
 .dish.com
 .disney-plus.net
 .disneyplus.com
+.disneyplus.com.ssl.sc.omtrdc.net
 .disp.cc
 .disq.us
 .disqus.com
@@ -1606,6 +1574,7 @@ voice.telephony.goog
 .dowei.org
 .dowjones.com
 .dowjones.io
+.download.dappcdn.com
 .dphk.org
 .dpool.top
 .dpp.org.tw
@@ -1633,7 +1602,6 @@ voice.telephony.goog
 .dtwang.org
 .duanzhihu.com
 .dubox.com
-.duck.ai
 .duck.com
 .duckdns.org
 .duckduckgo.com
@@ -1718,7 +1686,6 @@ voice.telephony.goog
 .edgesuite.net
 .edicypages.com
 .edigest.hk
-.edmontonchina.cn
 .edmontonservice.com
 .edns.biz
 .edoors.com
@@ -1728,7 +1695,6 @@ voice.telephony.goog
 .eesti.ee
 .eevpn.com
 .efcc.org.hk
-.eff.org
 .effers.com
 .efksoft.com
 .efreenews.com
@@ -1742,7 +1708,6 @@ voice.telephony.goog
 .elconfidencial.com
 .electionsmeter.com
 .electrek.co
-.element.io
 .elgoog.im
 .ellawine.org
 .elpais.com
@@ -1803,8 +1768,8 @@ voice.telephony.goog
 .eromangadouzin.com
 .eromon.net
 .eroprofile.com
-.eroterest.net
 .eroticsaloon.net
+.esim.redteago.com
 .eslite.com
 .esmtp.biz
 .esurance.com
@@ -1980,6 +1945,7 @@ voice.telephony.goog
 .figprayer.com
 .fileflyer.com
 .fileforum.com
+.files.oaiusercontent.com
 .files2me.com
 .fileserve.com
 .filesor.com
@@ -2087,8 +2053,6 @@ voice.telephony.goog
 .freechina.news
 .freechinaforum.org
 .freechinaweibo.com
-.freeddns.com
-.freeddns.org
 .freedl.org
 .freedom.gov
 .freedomchina.info
@@ -2236,6 +2200,7 @@ voice.telephony.goog
 .g.kfd.me
 .g0v.social
 .g6hentai.com
+.ga.jspm.io
 .gab.com
 .gabia.net
 .gabocorp.com
@@ -2252,7 +2217,6 @@ voice.telephony.goog
 .gamer.com.tw
 .gamerp.jp
 .gamez.com.tw
-.gamma.app
 .gamme.com.tw
 .gamousa.com
 .ganges.com
@@ -2306,6 +2270,7 @@ voice.telephony.goog
 .geph.io
 .gerefoundation.org
 .get.app
+.get.dappcdn.com
 .get.dev
 .get.how
 .get.page
@@ -2445,7 +2410,6 @@ voice.telephony.goog
 .goo.ne.jp
 .good.news
 .gooday.xyz
-.gooddns.info
 .goodhope.school
 .goodnewsnetwork.org
 .goodreaders.com
@@ -2462,7 +2426,6 @@ voice.telephony.goog
 .got-game.org
 .gotdns.ch
 .gotgeeks.com
-.gotinder.com
 .gotquestions.org
 .gotrusted.com
 .gotw.ca
@@ -2479,8 +2442,6 @@ voice.telephony.goog
 .graphis.ne.jp
 .graphql.org
 .gravatar.com
-.grazie.ai
-.grazie.aws.intellij.net
 .greasespot.net
 .greasyfork.org
 .great-firewall.com
@@ -2493,7 +2454,6 @@ voice.telephony.goog
 .greatroc.org
 .greatroc.tw
 .greatzhonghua.org
-.greenbean.media
 .greenfieldbookstore.com.hk
 .greenparty.org.tw
 .greenpeace.com.tw
@@ -2508,7 +2468,6 @@ voice.telephony.goog
 .ground.news
 .gs-discuss.com
 .gsearch.media
-.gstatic.cn
 .gstatic.com
 .gtricks.com
 .gts-vpn.com
@@ -2682,11 +2641,9 @@ voice.telephony.goog
 .hkchronicles.com
 .hkchurch.org
 .hkci.org.hk
-.hkcitycreation.com
 .hkcmi.edu
 .hkcnews.com
 .hkcoc.com
-.hkcourtnews.com
 .hkdailynews.com.hk
 .hkday.net
 .hkdc.us
@@ -2695,7 +2652,6 @@ voice.telephony.goog
 .hkepc.com
 .hket.com
 .hkfaa.com
-.hkfeature.com
 .hkfreezone.com
 .hkfront.org
 .hkgalden.com
@@ -2736,7 +2692,6 @@ voice.telephony.goog
 .holymountaincn.com
 .holyspiritspeaks.org
 .home.saxo
-.home.sina.com
 .home.so-net.net.tw
 .homedepot.com
 .homeperversion.com
@@ -2759,7 +2714,6 @@ voice.telephony.goog
 .hotbak.net
 .hotcoin.com
 .hotcool.tw
-.hotels.cn
 .hotfrog.com.tw
 .hotgoo.com
 .hotpot.hk
@@ -2855,7 +2809,6 @@ voice.telephony.goog
 .hyperrate.com
 .hypothes.is
 .hyread.com.tw
-.hysteria.network
 .i-cable.com
 .i-part.com.tw
 .i-scmp.com
@@ -3006,7 +2959,6 @@ voice.telephony.goog
 .iownyour.biz
 .iownyour.org
 .ip.sb
-.ip138.com
 .ipac.global
 .ipaddress.com
 .ipalter.com
@@ -3139,7 +3091,6 @@ voice.telephony.goog
 .jdwsy.com
 .jeanyim.com
 .jetbra.in
-.jetbrains.ai
 .jetos.com
 .jex.com
 .jfqu36.club
@@ -3176,6 +3127,7 @@ voice.telephony.goog
 .jkb.cc
 .jkforum.net
 .jkub.com
+.jma.go.jp
 .jmscult.com
 .joachims.org
 .jobso.tv
@@ -3189,10 +3141,10 @@ voice.telephony.goog
 .joymiihub.com
 .jpopforum.net
 .jqueryui.com
+.js.revsci.net
 .jsdelivr.net
 .jshell.net
 .jshint.com
-.jspm.io
 .jtvnw.net
 .jubushoushen.com
 .juhuaren.com
@@ -3285,7 +3237,6 @@ voice.telephony.goog
 .kinmen.travel
 .kinokuniya.com
 .kir.jp
-.kissbbao.cn
 .kissjav.com
 .kiwi.kz
 .kiwix.org
@@ -3413,17 +3364,14 @@ voice.telephony.goog
 .licdn.com
 .lidecheng.com
 .lifemiles.com
-.lifesitenews.com
 .lightboxcdn.com
 .lighten.org.tw
 .lighti.me
-.lightnovel.cn
 .lightyearvpn.com
 .lih.kg
 .lihkg.com
 .like.com
 .lilaoshibushinilaoshi.com
-.limedia.tw
 .limiao.net
 .lin.ee
 .line-apps.com
@@ -3492,7 +3440,6 @@ voice.telephony.goog
 .logos.com.hk
 .londonchinese.ca
 .longbridge.cloud
-.longbridge.cn
 .longbridge.com
 .longbridge.global
 .longbridge.hk
@@ -3556,7 +3503,6 @@ voice.telephony.goog
 .madou.club
 .madrau.com
 .madthumbs.com
-.magazines.sina.com.tw
 .magic-net.info
 .mahabodhi.org
 .mahjongsoul.com
@@ -3604,7 +3550,6 @@ voice.telephony.goog
 .mash.to
 .mashable.com
 .maskedip.com
-.master-insight.com
 .mastodon.cloud
 .mastodon.host
 .mastodon.online
@@ -3654,7 +3599,6 @@ voice.telephony.goog
 .mega.io
 .mega.nz
 .megalodon.jp
-.megaphone.fm
 .megaproxy.com
 .megarotic.com
 .megaupload.com
@@ -3814,7 +3758,6 @@ voice.telephony.goog
 .money-link.com.tw
 .moneydj.com
 .moneyhome.biz
-.moneynet.com.tw
 .monica.im
 .monitorchina.org
 .monitorware.com
@@ -3823,7 +3766,6 @@ voice.telephony.goog
 .monster.com
 .moodyz.com
 .moomoo.com
-.moomoobull.com
 .moomooequity.com
 .moomootrustee.com
 .moon.fm
@@ -3845,6 +3787,7 @@ voice.telephony.goog
 .mousebreaker.com
 .movements.org
 .moves-export.com
+.movie.eroterest.net
 .moviefap.com
 .mozilla.org
 .moztw.org
@@ -3891,7 +3834,6 @@ voice.telephony.goog
 .mvnrepository.com
 .mx981.com
 .my-formosa.com
-.my-formosa.com.tw
 .my-private-network.co.uk
 .my-proxy.com
 .my03.com
@@ -3913,7 +3855,6 @@ voice.telephony.goog
 .mycould.com
 .mydad.info
 .mydati.com
-.myddns.com
 .myeasytv.com
 .myeclipseide.com
 .myfontastic.com
@@ -4041,7 +3982,6 @@ voice.telephony.goog
 .newmitbbs.com
 .newnews.ca
 .news.omy.sg
-.news.sina.com.tw
 .news1.kr
 .news100.com.tw
 .news18.com
@@ -4067,7 +4007,6 @@ voice.telephony.goog
 .newyorktimes.com
 .nexon.com
 .next11.co.jp
-.nextapple.com
 .nextdigital.com.hk
 .nextmag.com.tw
 .nextmedia.com
@@ -4144,7 +4083,6 @@ voice.telephony.goog
 .nos.nl
 .note.com
 .notepad-plus-plus.org
-.notion.com
 .notion.so
 .nottinghampost.com
 .novafile.com
@@ -4155,6 +4093,7 @@ voice.telephony.goog
 .nowtorrents.com
 .noxinfluencer.com
 .noypf.com
+.npa.go.jp
 .npnt.me
 .nps.gov
 .npsboost.com
@@ -4198,7 +4137,6 @@ voice.telephony.goog
 .nvquan.org
 .nvtongzhisheng.org
 .nwtca.org
-.nxtrace.org
 .ny.stgloballink.com
 .nyaa.eu
 .nyaa.si
@@ -4300,6 +4238,9 @@ voice.telephony.goog
 .ooyala.com
 .open.com.hk
 .openallweb.com
+.openapi-quote.longbridge.cn
+.openapi-trade.longbridge.cn
+.openapi.longbridge.cn
 .openart.ai
 .openbase.com
 .opencritic.com
@@ -4309,7 +4250,6 @@ voice.telephony.goog
 .openid.net
 .openleaks.org
 .opensea.io
-.openstreetmap.fr
 .openstreetmap.org
 .opentech.fund
 .openvpn.net
@@ -4537,7 +4477,7 @@ voice.telephony.goog
 .pkqjiasu.com
 .pkuanvil.com
 .placemix.com
-.play-analytics.com
+.play-asia.com
 .playartifact.com
 .playboy.com
 .playboyplus.com
@@ -4560,7 +4500,6 @@ voice.telephony.goog
 .po-kaki-to.com
 .po2b.com
 .pobieramy.top
-.pocketcasts.com
 .podbean.com
 .podcast.co
 .podictionary.com
@@ -4674,7 +4613,6 @@ voice.telephony.goog
 .pugpig.com
 .pullfolio.co
 .pullfolio.com
-.pulsehknews.com
 .punyu.com
 .pure18.com
 .pureapk.com
@@ -4702,7 +4640,6 @@ voice.telephony.goog
 .pytorch.org
 .qanote.com
 .qbittorrent.org
-.qgcmz.com
 .qgirl.com.tw
 .qhigh.com
 .qi-gong.me
@@ -4716,7 +4653,6 @@ voice.telephony.goog
 .qienkuen.org
 .qingse.one
 .qiwen.lu
-.qixianglu.cn
 .qkshare.com
 .qmp4.com
 .qobuz.com
@@ -4826,7 +4762,6 @@ voice.telephony.goog
 .redditstatic.com
 .redhat.com
 .redhotlabs.com
-.redteago.com
 .redtube.com
 .referer.us
 .reflectivecode.com
@@ -4972,6 +4907,7 @@ voice.telephony.goog
 .sb.sb
 .sbme.me
 .sbs.com.au
+.sbti.unun.dev
 .scasino.com
 .scdn.co
 .schema.org
@@ -5043,6 +4979,7 @@ voice.telephony.goog
 .sftindia.org
 .sftuk.org
 .sfx.ms
+.sgqt0j.launches.appsflyersdk.com
 .sgwritings.com
 .sgzhan.com
 .shadeyouvpn.com
@@ -5062,7 +4999,6 @@ voice.telephony.goog
 .shambalapost.com
 .shambhalasun.com
 .shangfang.org
-.shanghainationalparty.com
 .shapeservices.com
 .share-videos.se
 .sharebee.com
@@ -5104,7 +5040,6 @@ voice.telephony.goog
 .showhaotu.com
 .showtime.jp
 .showwe.tw
-.shuaiapi.com
 .shutterstock.com
 .shwchurch.org
 .shwchurch3.com
@@ -5161,7 +5096,6 @@ voice.telephony.goog
 .six-degrees.io
 .sixth.biz
 .sjrt.org
-.sjum.cn
 .sketchappsources.com
 .skimtube.com
 .skk.moe
@@ -5260,7 +5194,6 @@ voice.telephony.goog
 .soubory.com
 .soul-plus.net
 .soulcaliburhentai.net
-.soulogic.com
 .soumo.info
 .soundcloud.com
 .soundofhope.kr
@@ -5277,7 +5210,6 @@ voice.telephony.goog
 .sowers.org.hk
 .soylent.com
 .soylentnews.org
-.spacedesk.net
 .spaceforce.mil
 .spacex.com
 .spankbang.com
@@ -5346,20 +5278,12 @@ voice.telephony.goog
 .startuplivingchina.com
 .state.gov
 .static-economist.com
+.static.pocketcasts.com
 .statically.io
 .staticflickr.com
 .statueofdemocracy.org
 .stboy.net
 .stc.com.sa
-.steam-chat.com
-.steamcommunity.com
-.steamgames.com
-.steamladder.com
-.steampowered.com
-.steamserver.net
-.steamstat.us
-.steamstatic.com
-.steamusercontent.com
 .steel-storm.com
 .steemit.com
 .steganos.com
@@ -5497,7 +5421,6 @@ voice.telephony.goog
 .taiwanncf.org.tw
 .taiwannews.com.tw
 .taiwanonline.cc
-.taiwantoday.tw
 .taiwantp.net
 .taiwantt.org.tw
 .taiwanus.net
@@ -5508,7 +5431,6 @@ voice.telephony.goog
 .talkcc.com
 .talkonly.net
 .tamiaode.tk
-.tampermonkey.net
 .tanc.org
 .tangben.com
 .tangren.us
@@ -5611,7 +5533,6 @@ voice.telephony.goog
 .thechinabeat.org
 .thechinacollection.org
 .thechinastory.org
-.thecollectivehk.com
 .theconversation.com
 .thedalailamamovie.com
 .thediplomat.com
@@ -5631,7 +5552,6 @@ voice.telephony.goog
 .theintercept.com
 .themoviedb.org
 .thenewslens.com
-.theonlinecitizen.com
 .thepiratebay.ee
 .thepiratebay.org
 .theportalwiki.com
@@ -5640,9 +5560,7 @@ voice.telephony.goog
 .therock.net.nz
 .thesaturdaypaper.com.au
 .thespeeder.com
-.thestandard.com.hk
 .thestandnews.com
-.thestar.com
 .thetatoken.org
 .thetibetcenter.org
 .thetibetconnection.org
@@ -5656,7 +5574,6 @@ voice.telephony.goog
 .theweek.com
 .thewgo.org
 .thewirechina.com
-.thewitnesshk.com
 .theync.com
 .thinkchina.sg
 .thinkgeek.com
@@ -5791,7 +5708,6 @@ voice.telephony.goog
 .timtales.com
 .tinc-vpn.org
 .tinder.com
-.tindersparks.com
 .tiney.com
 .tineye.com
 .tingtalk.me
@@ -5844,6 +5760,7 @@ voice.telephony.goog
 .topshareware.com
 .toptip.ca
 .toptoon.net
+.tor.eff.org
 .tora.to
 .torcn.com
 .torguard.net
@@ -5851,7 +5768,6 @@ voice.telephony.goog
 .torproject.org
 .torrentgalaxy.to
 .torrentkitty.tv
-.torrentleech.org
 .torrentmac.net
 .torrentprivacy.com
 .torrentproject.se
@@ -5877,13 +5793,11 @@ voice.telephony.goog
 .travelinkcard.com
 .treemall.com.tw
 .trello.com
-.trellocdn.com
 .trendsmap.com
 .trialofccp.org
 .trickip.net
 .trickip.org
 .trimondi.de
-.tritondigital.com
 .tronscan.org
 .trouw.nl
 .trt.net.tr
@@ -6072,7 +5986,6 @@ voice.telephony.goog
 .typcn.com
 .typekit.net
 .typepad.com
-.typesafe.ai
 .typeset.io
 .typography.com
 .typora.io
@@ -6080,7 +5993,6 @@ voice.telephony.goog
 .u9un.com
 .ua5v.com
 .ub0.cc
-.ubddns.org
 .uberproxy.net
 .ublock.org
 .ubnt.com
@@ -6112,9 +6024,9 @@ voice.telephony.goog
 .ultravpn.fr
 .ultraxs.com
 .ulyssesapp.com
+.umap.openstreetmap.fr
 .umich.edu
 .unblock-us.com
-.unblock.cn.com
 .unblockdmm.com
 .unblocker.yt
 .unblocksit.es
@@ -6144,7 +6056,6 @@ voice.telephony.goog
 .unsplash.com
 .unstable.icu
 .untraceable.us
-.unun.dev
 .unwire.hk
 .uocn.org
 .up.audio
@@ -6196,7 +6107,6 @@ voice.telephony.goog
 .uu-gg.com
 .uujiasu.com
 .uukanshu.com
-.uupool.cn
 .uvwxyz.xyz
 .uwants.com
 .uwants.net
@@ -6218,6 +6128,7 @@ voice.telephony.goog
 .v.recipes
 .v.roucdn
 .v2.help
+.v2.hysteria.network
 .v2ex.co
 .v2ex.com
 .v2fly.org
@@ -6228,7 +6139,6 @@ voice.telephony.goog
 .valvesoftware.com
 .van001.com
 .van698.com
-.vanemu.cn
 .vanilla-jp.com
 .vanpeople.com
 .vansky.com
@@ -6239,7 +6149,6 @@ voice.telephony.goog
 .vcf-online.org
 .vcfbuilder.org
 .vds.rightster.com
-.vector.im
 .veed.io
 .vegasred.com
 .velkaepocha.sk
@@ -6384,7 +6293,6 @@ voice.telephony.goog
 .w3schools.com
 .waffle1999.com
 .wahas.com
-.waifulabs.com
 .waigaobu.com
 .waikeung.org
 .wailaike.net
@@ -6496,7 +6404,6 @@ voice.telephony.goog
 .whats.new
 .whatsonweibo.com
 .wheatseeds.org
-.wheel-size.cn
 .wheelockslatin.com
 .whereiswerner.com
 .wheretowatch.com
@@ -6511,9 +6418,7 @@ voice.telephony.goog
 .widevine.com
 .wikaba.com
 .wikawika.xyz
-.wiki.cnitter.com
 .wiki.esu.im
-.wiki.keso.cn
 .wiki.kfd.me
 .wikia.com
 .wikibooks.org
@@ -6579,7 +6484,6 @@ voice.telephony.goog
 .woeser.com
 .wokar.org
 .wolfax.com
-.womany.net
 .wombo.ai
 .woolyss.com
 .woopie.jp
@@ -6719,7 +6623,6 @@ voice.telephony.goog
 .xn--noss43i.com
 .xn--oiq.cc
 .xn--p8j9a0d9c9a.xn--q9jyb4c
-.xn--tiq30f9x7a5ym3tz.com
 .xn--u2u927b.com
 .xn--vuqv2cf7wzyig79c.com
 .xnpool.com
@@ -6841,7 +6744,6 @@ voice.telephony.goog
 .youthwant.com.tw
 .youtu.be
 .youversion.com
-.youversionapi.com
 .youwin.com
 .youxu.info
 .yoyo.org
@@ -6925,7 +6827,6 @@ voice.telephony.goog
 .zkaip.com
 .zkiz.com
 .zmedia.com.tw
-.zmw.cn
 .zodgame.us
 .zodgame.xyz
 .zoho.com
@@ -6958,3 +6859,12 @@ voice.telephony.goog
 .zzcartoon.com
 .zzcloud.me
 .zzux.com
+api.waqi.info
+aqi.aqicn.org
+assets-priconne-redive-us.akamaized.net
+cloud.oracle.com
+cvws.icloud-content.com
+developer.apple.com
+login.microsoftonline.com
+testflight.apple.com
+voice.telephony.goog

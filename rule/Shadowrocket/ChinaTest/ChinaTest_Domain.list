@@ -1,225 +1,13 @@
 # NAME: ChinaTest
-# AUTHOR: blackmatrix7 (auto-synced)
-# REPO: https://github.com/hangyu170/rule_script
-# UPDATED: 2026-12-14 10:53:24
-# DOMAIN: 210
-# DOMAIN-KEYWORD: 10
-# DOMAIN-SUFFIX: 110091
-# DOMAIN-WILDCARD: 1
-# IP-CIDR: 11
-# IP-CIDR6: 4
-# USER-AGENT: 32
-# TOTAL: 110359
-2mdn.net
-activate.activation-v2.kaspersky.com
-activation-v2.kaspersky.com
-adcdownload.apple.com
-ai.zhaomi.cn
-amp-api-edge.music.apple.com
-amp-api.media.apple.com
-amp-api.music.apple.com
-amp-api.podcasts.apple.com
-analytics.strava.com
-aod-ssl.itunes.apple.com
-aod.itunes.apple.com
-api.blipsandchitz.me
-app-analytics-services.com
-app-measurement.com
-app-site-association.cdn-apple.com
-app.moegirl.org.cn
-appldnld.apple.com
-appleid.cdn-apple.com
-apps5.oingo.com
-apptrailers.itunes.apple.com
-avail.googleflights.net
-bag.itunes.apple.com
-beacons.gcp.gvt2.com
-beacons.gvt2.com
-beacons2.gvt2.com
-beacons3.gvt2.com
-bookkeeper.itunes.apple.com
-cdn.apple-mapkit.com
-cdn.globalsigncdn.com.cdn.cloudflare.net
-cdn1.apple-mapkit.com
-cdn2.apple-mapkit.com
-cdn3.apple-mapkit.com
-cdn4.apple-mapkit.com
-cds.apple.com
-cdsassets.apple.com
-certs.apple.com
-cl1.apple.com
-cl2.apple.com
-cl3.apple.com
-cl4.apple.com
-cl5.apple.com
-clickserve.cc-dt.com
-clickserve.dartsearch.net
-clickserver.googleads.com
-client-api.itunes.apple.com
-client.amplifi.com
-clientflow.apple.com
-cma.itunes.apple.com
-cn-smp-paymentservices.apple.com
-cn.download.nvidia.com
-cn.windowssearch.com
-communities.apple.com
-configuration.apple.com
-configuration.ls.apple.com
-crl.apple.com
-cstat.apple.com
-cstat.cdn-apple.com
-cueme-api.quark.cn
-dejavu.apple.com
-devimages-cdn.apple.com
-devstreaming-cdn.apple.com
-discussionschinese.apple.com
-doubleclick.net
-download.developer.apple.com
-download.jetbrains.com
-downloaddispatch.itunes.apple.com
-end-api.shallow.ink
-end.shallow.ink
-entitlements-edge.itunes.apple.com
-experiments.apple.com
-fides-pol.apple.com
-fpinit.itunes.apple.com
-geetest.datasink.sensorsdata.cn
-gonglchuangl.net
-gongyichuangyi.net
-googleanalytics.com
-googleoptimize.com
-googlesyndication.com
-googletagmanager.com
-googletagservices.com
-googletraveladservices.com
-gs-loc.apple.com
-gspe21-ssl.ls.apple.com
-gspe35-ssl.ls.apple.com
-gtm.oasisfeng.com
-guzzoni.apple.com
-guzzoni.smoot.apple.com
-inappcheck.itunes.apple.com
-init-kt.apple.com
-init-p01md.apple.com
-init-p01st.push.apple.com
-init-s01st.push.apple.com
-init.ess.apple.com
-init.gc.apple.com
-init.itunes.apple.com
-iosapps.itunes.apple.com
-ip.istatmenus.app
-ipcdn.apple.com
-iphone-ld.apple.com
-itunesconnect.apple.com
-izattime.qcomgeo2.com
-js-cdn.music.apple.com
-km.support.apple.com
-ksn-cinfo.geoksn.kaspersky.com
-ksn-crypto-wifiplus.geoksn.kaspersky.com
-ksn-dc1-cert.geoksn.kaspersky.com
-ksn-dc1-file.geoksn.kaspersky.com
-ksn-dc1.geoksn.kaspersky.com
-ksn-file.geoksn.kaspersky.com
-ksn-info.geoksn.kaspersky.com
-ksn-kas.geoksn.kaspersky.com
-ksn-mdr.geoksn.kaspersky.com
-ksn-tcert.geoksn.kaspersky.com
-ksn-url.geoksn.kaspersky.com
-ksn-verdict.geoksn.kaspersky.com
-lv.queniujq.cn
-maps.apple.com
-mensura.cdn-apple.com
-mesu.apple.com
-misc-assets.itunes.apple.com
-ml.cdn-apple.com
-moocs.unipus.cn
-music.apple.com
-musicstatus.itunes.apple.com
-musicstatus.music.apple.com
-mvod.itunes.apple.com
-myapp.itunes.apple.com
-mzstorekit.itunes.apple.com
-np-edge.itunes.apple.com
-ocsp.apple.com
-ocsp2.apple.com
-origin-a.akamaihd.ne
-oscdn.apple.com
-osxapps.itunes.apple.com
-pancake.apple.com
-pba0.apple.com
-pd-nk.itunes.apple.com
-pd.itunes.apple.com
-play-edge.itunes.apple.com
-play.itunes.apple.com
-play.music.apple.com
-podcasts.apple.com
-podcasts.itunes.apple.com
-probe.siri.apple.com
-prod-controlbe.floonet.goog
-prod-databe.floonet.goog
-prod.databe.floonet.goog
-publicassets.cdn-apple.com
-qpx.googleflights.net
-radio.itunes.apple.com
-redirector.bdn.dev
-redirector.c.youtubeeducation.com
-refresh-bkg.activation-v2.kaspersky.com
-se-edge.itunes.apple.com
-se2.itunes.apple.com
-search.itunes.apple.com
-seed-sequoia.siri.apple.com
-seed-swallow.siri.apple.com
-seed.siri.apple.com
-sequoia.apple.com
-sf-api-token-service.itunes.apple.com
-sh-pod1-smp-device.apple.com
-sh-pod2-smp-device.apple.com
-sh-pod3-smp-device.apple.com
-shazam-insights.cdn-apple.com
-smp-device-content.apple.com
-sms.imagetasks.com
-sp.itunes.apple.com
-speedysub.music.apple.com
-staging-controlbe.floonet.goog
-staging-databe.floonet.goog
-staging.databe.floonet.goog
-static.gc.apple.com
-stocks-sparkline.apple.com
-storage.moegirl.org.cn
-store.apple.com
-store.storeimages.cdn-apple.com
-streamingaudio.itunes.apple.com
-su.itunes.apple.com
-support.apple.com
-swallow.apple.com
-swcatalog.apple.com
-swcdn.apple.com
-swdist.apple.com
-swscan.apple.com
-sylvan.apple.com
-sync.itunes.apple.com
-tf-feedback.itunes.apple.com
-time.amazonaws.cn
-time.xtracloud.net
-tj-pod1-smp-device.apple.com
-tj-pod2-smp-device.apple.com
-tj-pod3-smp-device.apple.com
-universal-activity-service.itunes.apple.com
-updates-http.cdn-apple.com
-updates.cdn-apple.com
-upp.itunes.apple.com
-valid.apple.com
-weather-data.apple.com
-weather-map.apple.com
-weather-map2.apple.com
-weatherkit.apple.com
-www.apple.com
-www.destinationurl.com
-www.entrust.cn
-www.pxcc.com
-www.support.apple.com
-xp.apple.com
-xtratime.qcomgeo2.com
+# AUTHOR: blackmatrix7
+# REPO: https://github.com/blackmatrix7/ios_rule_script
+# UPDATED: 2026-10-28 05:42:32
+# DOMAIN: 92
+# DOMAIN-KEYWORD: 9
+# DOMAIN-SUFFIX: 109937
+# IP-CIDR: 15
+# USER-AGENT: 31
+# TOTAL: 110084
 .0.zone
 .00.net
 .000.link
@@ -435,7 +223,6 @@ xtratime.qcomgeo2.com
 .021dianyuan.com
 .021dzjx.com
 .021east.com
-.021elikeme.com
 .021gjhb.com
 .021huaying.com
 .021images.com
@@ -674,7 +461,6 @@ xtratime.qcomgeo2.com
 .0472.com
 .0476vip.com
 .048.xin
-.04805545.com
 .049.com
 .049.xin
 .04a1to24453.xin
@@ -960,7 +746,6 @@ xtratime.qcomgeo2.com
 .0759yc.com
 .076.xin
 .0760.com
-.0760man.com
 .0760rc.com
 .076299.com
 .076299.net
@@ -1323,7 +1108,6 @@ xtratime.qcomgeo2.com
 .100580.com
 .100669.com
 .1008120.com
-.10086.cn
 .10086.com
 .10086.games
 .10086.world
@@ -1670,7 +1454,6 @@ xtratime.qcomgeo2.com
 .123.cc
 .12301.cc
 .1230539.com
-.12306.cn
 .12306.com
 .12306bypass.com
 .12308.com
@@ -1825,7 +1608,6 @@ xtratime.qcomgeo2.com
 .12sporting.com
 .12yao.com
 .12ym.com
-.12zayb.com
 .13.gs
 .130.org
 .130014.xyz
@@ -1968,7 +1750,6 @@ xtratime.qcomgeo2.com
 .153.com
 .15311223344.com
 .153332.xyz
-.153532.com
 .15426.org
 .1545ts.com
 .154800.com
@@ -1998,7 +1779,6 @@ xtratime.qcomgeo2.com
 .15scsc.com
 .15sn.com
 .15tianqi.com
-.15tqj.com
 .15tqw.com
 .15wkd6i45lq3.com
 .15xdd.com
@@ -2081,7 +1861,6 @@ xtratime.qcomgeo2.com
 .1665213d91017.beer
 .1666.com
 .1668.net
-.16688.store
 .1668hk.com
 .166cai.com
 .166cdn.com
@@ -2503,7 +2282,6 @@ xtratime.qcomgeo2.com
 .188soft.com
 .188wan.com
 .188yd.com
-.189.cn
 .189002.com
 .1892139.com
 .18937777777.com
@@ -2750,12 +2528,10 @@ xtratime.qcomgeo2.com
 .1nongjing.com
 .1note.life
 .1nyz.com
-.1o057bolbb.com
 .1o1o.xyz
 .1o26.com
 .1otprlm.com
 .1paibao.net
-.1panel.dev
 .1plas.com
 .1pm2.com
 .1ppt.com
@@ -2808,7 +2584,6 @@ xtratime.qcomgeo2.com
 .1ycdn.com
 .1yd.me
 .1ydt.com
-.1yes9.com
 .1yinian.com
 .1ysh.com
 .1ytao.com
@@ -2981,7 +2756,6 @@ xtratime.qcomgeo2.com
 .21kk.cc
 .21ks.net
 .21kunpeng.com
-.21kyj.com
 .21ld.com
 .21maoyi.com
 .21mcu.com
@@ -3080,7 +2854,6 @@ xtratime.qcomgeo2.com
 .22n.com
 .22net.com
 .22plc.com
-.22ppt.com
 .22pq.com
 .22tianbo.com
 .22tj.com
@@ -3234,7 +3007,6 @@ xtratime.qcomgeo2.com
 .25dx.com
 .25fe391eb68e3f9c.com
 .25game.com
-.25kf.com
 .25ku.com
 .25mao.com
 .25nc.com
@@ -3268,7 +3040,6 @@ xtratime.qcomgeo2.com
 .264006.com
 .264321.com
 .264400.com
-.264788.xyz
 .265.com
 .26582.vip
 .26595.com
@@ -3424,7 +3195,6 @@ xtratime.qcomgeo2.com
 .2fda37d4c10292.beer
 .2gdt.com
 .2gei.com
-.2google.com
 .2haha.com
 .2haitao.com
 .2handsmt.com
@@ -3746,7 +3516,6 @@ xtratime.qcomgeo2.com
 .333ku.com
 .333rh.com
 .333wan.com
-.33442805.com
 .334433.xyz
 .3344u.com
 .334837632.xyz
@@ -3867,7 +3636,6 @@ xtratime.qcomgeo2.com
 .360-g.net
 .360-game.net
 .360-jr.com
-.360.cn
 .360.com
 .360.net
 .3600.com
@@ -3951,13 +3719,11 @@ xtratime.qcomgeo2.com
 .360lj.com
 .360lnk.com
 .360loushi.com
-.360luxiang.com
 .360midi.com
 .360mkt.com
 .360os.com
 .360panyun.com
 .360panyun.net
-.360pethome.com
 .360powder.com
 .360qc.com
 .360qd.com
@@ -4202,7 +3968,6 @@ xtratime.qcomgeo2.com
 .3733game.com
 .3737.com
 .3737k.com
-.373979.cc
 .373a5e2a6f8a3f9a.com
 .373c0f3771021.beer
 .373f.com
@@ -4236,7 +4001,6 @@ xtratime.qcomgeo2.com
 .37laboratory.com
 .37med.com
 .37pps.com
-.37rk0rihje.com
 .37see.com
 .37swan.com
 .37tang.com
@@ -4723,7 +4487,6 @@ xtratime.qcomgeo2.com
 .4355.com
 .43578.com
 .436400.com
-.43645202.com
 .4366.com
 .4366aa.com
 .4366ga.com
@@ -4962,7 +4725,6 @@ xtratime.qcomgeo2.com
 .4kgood.com
 .4kgou.com
 .4kya.com
-.4kzn.cc
 .4lzr.com
 .4ndwc.com
 .4o.org
@@ -5314,7 +5076,6 @@ xtratime.qcomgeo2.com
 .51gjj.com
 .51gonggui.com
 .51goods.vip
-.51google.com
 .51gouke.com
 .51gpt.com
 .51gran.com
@@ -5383,7 +5144,6 @@ xtratime.qcomgeo2.com
 .51jobapp.com
 .51jobcdn.com
 .51jobdns.com
-.51jqs.com
 .51js.com
 .51jt.com
 .51jucaimi.com
@@ -5794,10 +5554,10 @@ xtratime.qcomgeo2.com
 .52892.com
 .528day.com
 .5293.com
-.529650.xyz
 .52969.com
 .52ai.com
 .52ali88.com
+.52alipay.com
 .52aoteman.com
 .52appok.com
 .52asus.com
@@ -6919,7 +6679,6 @@ xtratime.qcomgeo2.com
 .66168.net
 .6617.com
 .66173yx.com
-.66298845.com
 .662city.com
 .66301cc.com
 .6633102.com
@@ -7169,7 +6928,6 @@ xtratime.qcomgeo2.com
 .6an8.com
 .6api.net
 .6apt.com
-.6apzfdx.com
 .6b1813f5210261.beer
 .6b3b.com
 .6bac9d15d10271.beer
@@ -7485,7 +7243,6 @@ xtratime.qcomgeo2.com
 .7574.com
 .75757.com
 .7577.cc
-.757abc.com
 .757dy.com
 .7580.ltd
 .75a8f8759fc99775.com
@@ -7545,7 +7302,6 @@ xtratime.qcomgeo2.com
 .7735.net
 .77390.com
 .7744wan.com
-.77505113.com
 .77521.com
 .77545.com
 .7755028.com
@@ -7612,7 +7368,6 @@ xtratime.qcomgeo2.com
 .77nt.info
 .77pin.net
 .77shu.com
-.77shuku.info
 .77shuku.la
 .77shuku.org
 .77socks.com
@@ -7878,7 +7633,6 @@ xtratime.qcomgeo2.com
 .800you.com
 .800youhuo.com
 .80166.com
-.80168930.com
 .8025edaf81019.beer
 .804c3f72a13dad45.com
 .805481.com
@@ -8152,7 +7906,6 @@ xtratime.qcomgeo2.com
 .87.vip
 .870.com
 .870818.com
-.870833.com
 .870q.com
 .87111111.com
 .87130000.com
@@ -8259,7 +8012,6 @@ xtratime.qcomgeo2.com
 .888win12.com
 .8890.com
 .8890tu.com
-.88923531.com
 .8896.com
 .88966.net
 .8899.net
@@ -8445,7 +8197,6 @@ xtratime.qcomgeo2.com
 .8ytech.com
 .8yx.com
 .8z.net
-.8z8dlsjkn2.com
 .8zhuayu.cc
 .8ziben.com
 .8zntx.com
@@ -8768,7 +8519,6 @@ xtratime.qcomgeo2.com
 .92hidc.net
 .92kaifa.com
 .92kk.com
-.92kun.com
 .92le.com
 .92lm.com
 .92lucky.com
@@ -8953,7 +8703,6 @@ xtratime.qcomgeo2.com
 .95xiu.com
 .95ye.com
 .95yijing.com
-.95ykf.com
 .960123.com
 .960638.com
 .96090090.com
@@ -9220,7 +8969,6 @@ xtratime.qcomgeo2.com
 .99cfw.com
 .99cha.com
 .99cloud.net
-.99cms.com
 .99corley.com
 .99cx.net
 .99danji.com
@@ -9416,6 +9164,7 @@ xtratime.qcomgeo2.com
 .9sleep.org
 .9sug.com
 .9t-tech.com
+.9taobao.com
 .9taohao.com
 .9tax.com
 .9to.com
@@ -9454,7 +9203,6 @@ xtratime.qcomgeo2.com
 .9you.com
 .9you.net
 .9yread.com
-.9yuanlive.com
 .9yue.com
 .9yuntu.com
 .9yuonline.com
@@ -9475,7 +9223,6 @@ xtratime.qcomgeo2.com
 .a-startech.com
 .a-sy.com
 .a-xun.com
-.a047.com
 .a049636971024.beer
 .a04d48409e40ca3f.com
 .a0598.com
@@ -9517,7 +9264,6 @@ xtratime.qcomgeo2.com
 .a61cee76f4df41b1.com
 .a6562752811032.beer
 .a6api.com
-.a6api.vip
 .a6h8.com
 .a700in.ren
 .a74be6c3e1021.beer
@@ -9569,6 +9315,7 @@ xtratime.qcomgeo2.com
 .aactp.net
 .aad5.com
 .aadcloud.com
+.aads-cng.net
 .aafanke.cc
 .aafxw.com
 .aakss.com
@@ -9624,7 +9371,6 @@ xtratime.qcomgeo2.com
 .abcerikk8.com
 .abcfintech.com
 .abchina.com
-.abchina.com.cn
 .abchinalife.com
 .abcjiaoyu.com
 .abckantu.com
@@ -9755,7 +9501,6 @@ xtratime.qcomgeo2.com
 .acfechina.org
 .acflow.com
 .acftu.org
-.acfun.cn
 .acfun.com
 .acfun.net
 .acfun.tv
@@ -9773,7 +9518,6 @@ xtratime.qcomgeo2.com
 .acgdb.com
 .acgdraw.com
 .acggit.com
-.acghelper.com
 .acgist.com
 .acgmc.com
 .acgorg.com
@@ -9810,7 +9554,7 @@ xtratime.qcomgeo2.com
 .aco-musical.com
 .acobt.tech
 .acoloo.com
-.acorn-ebiz.com
+.acpf-cn.org
 .acplay.net
 .acq42.com
 .acqiche.com
@@ -9856,6 +9600,7 @@ xtratime.qcomgeo2.com
 .acwlkj.com
 .acxk.net
 .acxxg.com
+.ad-cn.net
 .ad-diamond.com
 .ad-gone.com
 .ad-goods.com
@@ -9870,7 +9615,6 @@ xtratime.qcomgeo2.com
 .ad77.com
 .ad778.com
 .ada-post.com
-.adachina.com
 .adacpp.com
 .adamahf.com
 .adamcdn.com
@@ -9884,7 +9628,6 @@ xtratime.qcomgeo2.com
 .adbgz.com
 .adbiding.com
 .adbkwai.com
-.adbnjg.com
 .adbrkwai.com
 .adbvllc.cfd
 .adbxb.com
@@ -9927,6 +9670,7 @@ xtratime.qcomgeo2.com
 .adianshi.com
 .adiexpress.com
 .adiic.com
+.adimages.sina.com.hk
 .adinall.com
 .adipman.net
 .adjdds.com
@@ -9990,7 +9734,6 @@ xtratime.qcomgeo2.com
 .adpfm513.com
 .adplusx.com
 .adpsh.com
-.adqiyu.com
 .adqtt.net
 .adquan.com
 .adrkwai.com
@@ -10056,7 +9799,6 @@ xtratime.qcomgeo2.com
 .adwke.com
 .adwo.com
 .adwork.net
-.adx.ms
 .adx.pw
 .adxflow.com
 .adxhi.com
@@ -10199,7 +9941,6 @@ xtratime.qcomgeo2.com
 .agentzh.org
 .aggresmart.com
 .aghcdn.com
-.agi2rjr.cc
 .agi360.xyz
 .agile-china.com
 .agileex.com
@@ -10213,10 +9954,8 @@ xtratime.qcomgeo2.com
 .agnaw.com
 .agora.io
 .agoralab.co
-.agoramdn.com
 .agpolis.com
 .agrantsem.com
-.agriglobaltradeai.com
 .agriotcloud.com
 .agrittex.com
 .agrochemshow.com
@@ -10371,7 +10110,6 @@ xtratime.qcomgeo2.com
 .ahnxs.com
 .ahome365.com
 .ahougn.com
-.ahpfs.com
 .ahphi.com
 .ahplm.com
 .ahqian.com
@@ -10459,7 +10197,6 @@ xtratime.qcomgeo2.com
 .ai-daxue.com
 .ai-factory.com
 .ai-guardrail.com
-.ai-indeed.com
 .ai-indestry.com
 .ai-kaleidoscope.com
 .ai-qingchang.com
@@ -10475,7 +10212,6 @@ xtratime.qcomgeo2.com
 .ai012.com
 .ai0513.com
 .ai257.com
-.ai6s.net
 .ai7.com
 .ai7.org
 .aiaa.org
@@ -10518,7 +10254,6 @@ xtratime.qcomgeo2.com
 .aibookba.com
 .aibreeno.com
 .aibrm.com
-.aibsd.com
 .aibwz.asia
 .aic707.com
 .aicai.com
@@ -10669,7 +10404,6 @@ xtratime.qcomgeo2.com
 .aihala.com
 .aihanfu.com
 .aihanfu.net
-.aihao.cc
 .aihao.org
 .aihecong.com
 .aihehuo.com
@@ -10859,7 +10593,6 @@ xtratime.qcomgeo2.com
 .airepay.net
 .airfex.net
 .airguilin.com
-.airhotels.cn
 .airizu.com
 .airj.website
 .airjd.com
@@ -10887,7 +10620,6 @@ xtratime.qcomgeo2.com
 .airtofly.com
 .airtu.me
 .airwh.com
-.airxizang.com
 .aisanrenxing.com
 .aisaohuo.com
 .aisbeijing.com
@@ -10948,7 +10680,6 @@ xtratime.qcomgeo2.com
 .aitkcn.com
 .aitntnews.com
 .aito.auto
-.aitongqian.com
 .aitoolwang.com
 .aitrans.net
 .aitransfy.com
@@ -11005,7 +10736,6 @@ xtratime.qcomgeo2.com
 .aixq.com
 .aixs.info
 .aixs.org
-.aixuangu.cloud
 .aixue.net
 .aixuebanban.com
 .aixueche.com
@@ -11193,7 +10923,6 @@ xtratime.qcomgeo2.com
 .alhywj.com
 .ali-api-test.net
 .ali-cdn.com
-.ali-doctor.com
 .ali-expo.com
 .ali-gtm-01.net
 .ali-gtm-pressure.com
@@ -11248,6 +10977,7 @@ xtratime.qcomgeo2.com
 .alicall.com
 .alicaptcha.com
 .alicdm.com
+.alicdn.com
 .alicloud.com
 .alicloudapi.com
 .alicloudccp.com
@@ -11258,7 +10988,6 @@ xtratime.qcomgeo2.com
 .alictf.com
 .alidayu.com
 .aliddmall.com
-.alidns-2.com
 .alidns.com
 .alidns.net
 .alidnsv122.com
@@ -11302,6 +11031,22 @@ xtratime.qcomgeo2.com
 .alionexpo.com
 .alipan.com
 .alipansou.com
+.alipay-corp.com
+.alipay-eco.com
+.alipay-inc.com
+.alipay-traffic.com
+.alipay.com
+.alipay.hk
+.alipay.net
+.alipayauto.com
+.alipaydesign.com
+.alipaydev.com
+.alipaydns.com
+.alipayhk.com
+.alipaylog.com
+.alipaymo.com
+.alipayobjects.com
+.alipayplus.com
 .alipcsec.com
 .aliplay.com
 .aliplus.com
@@ -11341,6 +11086,155 @@ xtratime.qcomgeo2.com
 .aliyiyao.com
 .aliyizhan.com
 .aliyue.net
+.aliyun-esa.net
+.aliyun-inc.com
+.aliyun-iot-share.com
+.aliyun.com
+.aliyun.org
+.aliyun.xin
+.aliyunbaas.com
+.aliyunbaike.com
+.aliyuncdn.com
+.aliyuncdn.net
+.aliyunceng.com
+.aliyuncname.xyz
+.aliyuncs.com
+.aliyuncsslb.com
+.aliyuncsslbintl.com
+.aliyunddos0002.com
+.aliyunddos0003.com
+.aliyunddos0005.com
+.aliyunddos0006.com
+.aliyunddos0007.com
+.aliyunddos0010.com
+.aliyunddos0011.com
+.aliyunddos0012.com
+.aliyunddos0014.com
+.aliyunddos0015.com
+.aliyunddos0017.com
+.aliyunddos0018.com
+.aliyunddos0019.com
+.aliyunddos0020.com
+.aliyunddos0023.com
+.aliyunddos0024.com
+.aliyunddos0025.com
+.aliyunddos0026.com
+.aliyunddos0027.com
+.aliyunddos0028.com
+.aliyunddos0029.com
+.aliyunddos0030.com
+.aliyunddos1001.com
+.aliyunddos1002.com
+.aliyunddos1003.com
+.aliyunddos1004.com
+.aliyunddos1005.com
+.aliyunddos1006.com
+.aliyunddos1007.com
+.aliyunddos1008.com
+.aliyunddos1009.com
+.aliyunddos1010.com
+.aliyunddos1011.com
+.aliyunddos1012.com
+.aliyunddos1013.com
+.aliyunddos1014.com
+.aliyunddos1015.com
+.aliyunddos1016.com
+.aliyunddos1017.com
+.aliyunddos1018.com
+.aliyunddos1019.com
+.aliyunddos1020.com
+.aliyunddos1021.com
+.aliyunddos1022.com
+.aliyunddos1023.com
+.aliyunddos1024.com
+.aliyunddos1025.com
+.aliyunddos1026.com
+.aliyunddos1027.com
+.aliyunddos1028.com
+.aliyunddos1029.com
+.aliyunddos1030.com
+.aliyundrive.cloud
+.aliyundrive.com
+.aliyundrive.net
+.aliyunduncc.com
+.aliyundunwaf.com
+.aliyunedu.net
+.aliyunfile.com
+.aliyunfuwuqi.com
+.aliyunga.com
+.aliyunga0004.com
+.aliyunga0005.com
+.aliyunga0006.com
+.aliyunga0007.com
+.aliyunga0008.com
+.aliyunga0009.com
+.aliyunga0010.com
+.aliyunga0011.com
+.aliyunga0012.com
+.aliyunga0013.com
+.aliyunga0014.com
+.aliyunga0015.com
+.aliyunga0016.com
+.aliyunga0017.com
+.aliyunga0018.com
+.aliyunga0019.com
+.aliyunga0020.com
+.aliyunga0021.com
+.aliyunga0022.com
+.aliyunga0023.com
+.aliyunga0024.com
+.aliyunga0025.com
+.aliyunga0026.com
+.aliyunga0027.com
+.aliyunga0028.com
+.aliyunga0029.com
+.aliyunga0030.com
+.aliyunga0031.com
+.aliyunga0032.com
+.aliyunga0033.com
+.aliyunga0034.com
+.aliyunga0035.com
+.aliyunga0036.com
+.aliyunga0037.com
+.aliyunga0038.com
+.aliyunga0039.com
+.aliyunga0040.com
+.aliyunga0041.com
+.aliyunga0042.com
+.aliyunga0043.com
+.aliyunga0044.com
+.aliyunga0045.com
+.aliyunga0046.com
+.aliyunga0047.com
+.aliyunga0048.com
+.aliyunga0049.com
+.aliyunga0050.com
+.aliyunga860004.com
+.aliyunga8601.com
+.aliyunga8602.com
+.aliyunga8603.com
+.aliyungf.com
+.aliyunhelp.com
+.aliyunhn.com
+.aliyunidaas.com
+.aliyunj.com
+.aliyunjiasu.cloud
+.aliyunlive.com
+.aliyunlivetest.com
+.aliyunos.com
+.aliyunparking.com
+.aliyunpds.com
+.aliyunqifu.com
+.aliyunrtc.com
+.aliyunssl3.com
+.aliyunvpc.com
+.aliyunwaf.com
+.aliyunwaf1.com
+.aliyunwaf2.com
+.aliyunwaf3.com
+.aliyunwaf4.com
+.aliyunwaf5.com
+.aliyunx.com
 .alizch.com
 .alizhaopin.com
 .alizhizhu.com
@@ -11403,6 +11297,7 @@ xtratime.qcomgeo2.com
 .allstatics.com
 .allstor.org
 .alltechmed.com
+.alltion-cn.com
 .alltoall.net
 .alltobid.com
 .alltosun.com
@@ -11555,6 +11450,9 @@ xtratime.qcomgeo2.com
 .amzdh.com
 .amzkeys.com
 .amzmm.com
+.amzndns-cn.biz
+.amzndns-cn.com
+.amzndns-cn.net
 .an1health.com
 .an2.net
 .an68.com
@@ -11579,6 +11477,7 @@ xtratime.qcomgeo2.com
 .anchnet.com
 .ancii.com
 .ancun.com
+.anda-cn.com
 .anda-tech.com
 .andaike.com
 .andakc.com
@@ -11733,6 +11632,7 @@ xtratime.qcomgeo2.com
 .ankobot.com
 .ankogroup.com
 .ankuai.net
+.anl-cn.com
 .anlai.com
 .anlaiye.com
 .anlewo.com
@@ -11842,7 +11742,6 @@ xtratime.qcomgeo2.com
 .antfinancial-corp.com
 .antforecast.com
 .antfortune.com
-.antgis.net
 .antgroup.com
 .antgv.com
 .antibanads.com
@@ -11874,7 +11773,6 @@ xtratime.qcomgeo2.com
 .antyikangih.com
 .anvnjmc.com
 .anw.red
-.anwaben.com
 .anweilan.com
 .anweishi.com
 .anweizhi.com
@@ -11964,9 +11862,9 @@ xtratime.qcomgeo2.com
 .anzhuoshouzhuan.com
 .anzmy.com
 .anzogame.com
-.anzz.site
 .ao-di.com
 .ao-hua.com
+.ao3-cn.com
 .ao3home.com
 .aoao365.com
 .aoaob.com
@@ -12066,7 +11964,6 @@ xtratime.qcomgeo2.com
 .aoxiang100.com
 .aoxingrelang.com
 .aoxintong.com
-.aoxox.com
 .aoya-hk.com
 .aoyanchang.com
 .aoyangzg.com
@@ -12125,6 +12022,7 @@ xtratime.qcomgeo2.com
 .api-m.com
 .api-vod-qcloud.com
 .api.anythinktech.com
+.api.crisp.chat
 .api.so
 .apiairasia.com
 .apiandroid.com
@@ -12237,27 +12135,12 @@ xtratime.qcomgeo2.com
 .appkaifa.com
 .appkefu.com
 .applausefz.com
-.apple-corer.com
-.apple110.com
-.apple114.com
-.apple17.club
-.apple4.us
-.apple523.club
-.apple886.com
-.applebl.com
-.applejp.cloud
-.applemei.com
-.applepopo.com
-.appletuan.com
-.applex.net
-.applezhang.com
 .applinzi.com
 .applogcdn.com
 .applogo.net
 .applon.net
 .applysquare.com
 .applysquare.net
-.appmiaoda.com
 .appmifile.com
 .appmiu.com
 .appnode.com
@@ -12270,13 +12153,12 @@ xtratime.qcomgeo2.com
 .apps121.com
 .appscan.io
 .appsflower.com
+.appsflyer-cn.com
 .appshike.com
 .appshop.cc
 .appsimg.com
 .appsina.com
 .appso.com
-.appstore.com
-.appstorehuan.com
 .apptao.com
 .apptaxi.net
 .apptrackerlink.com
@@ -12319,7 +12201,6 @@ xtratime.qcomgeo2.com
 .aqdcdn.com
 .aqdesk.com
 .aqdstatic.com
-.aqdtgc.com
 .aqee.net
 .aqfen.com
 .aqgygc.com
@@ -12333,7 +12214,6 @@ xtratime.qcomgeo2.com
 .aqniu.com
 .aqpta.com
 .aqqcx.com
-.aqqsgh.com
 .aqrose.com
 .aqsc.org
 .aqsiqauto.com
@@ -12410,7 +12290,6 @@ xtratime.qcomgeo2.com
 .arerberte.com
 .areweloongyet.com
 .arextecn.com
-.argslink.com
 .argylehotels.com
 .arhoo.com
 .aridge.com
@@ -12447,7 +12326,6 @@ xtratime.qcomgeo2.com
 .arocmag.com
 .aroseks.com
 .arowanahome.com
-.aroychmdcl.cc
 .arpbox.com
 .arpun.com
 .arrbid.com
@@ -12466,11 +12344,9 @@ xtratime.qcomgeo2.com
 .art138.com
 .art238.com
 .artaime.com
-.artanthropology.com
 .artcg.design
 .artcool.com
 .artcto.com
-.artd.pro
 .artdata.net
 .artebuy.com
 .artech-graphite.com
@@ -12647,6 +12523,7 @@ xtratime.qcomgeo2.com
 .asp8php.com
 .aspbc.com
 .aspcms.com
+.aspiration-cn.com
 .aspirationtesting.com
 .aspire-info.com
 .aspirecn.com
@@ -12656,6 +12533,7 @@ xtratime.qcomgeo2.com
 .aspx.cc
 .aspxhome.com
 .asqql.com
+.asr-cn.com
 .asrmicro.com
 .assassinscreedcodenamejade.com
 .assemblydragon.com
@@ -12671,14 +12549,12 @@ xtratime.qcomgeo2.com
 .astra-biotech.com
 .astral-vector.com
 .astroai-in.com
-.astrobox.online
 .astron.ac
 .astronergy.com
 .astropulsion.com
 .astrostanleystudio.com
 .asty664.com
 .asujp.com
-.asusgo.com
 .asussmart.com
 .asusw.net
 .asvm.net
@@ -12711,7 +12587,6 @@ xtratime.qcomgeo2.com
 .atcloudbox.com
 .atcontainer.com
 .atcpu.com
-.atengyun.com
 .aterminal.net
 .atfeng.com
 .atgbiotechnology.com
@@ -12866,6 +12741,7 @@ xtratime.qcomgeo2.com
 .auto6s.com
 .autoahk.com
 .autoai.com
+.autobaidu.com
 .autobaojun.com
 .autobit.xyz
 .autobizreview.com
@@ -12887,7 +12763,6 @@ xtratime.qcomgeo2.com
 .autohao.com
 .autohenan.com
 .autohome.com
-.autohome.com.cn
 .autohome.tel
 .autohr.org
 .autohunan.com
@@ -12979,6 +12854,7 @@ xtratime.qcomgeo2.com
 .avq360.com
 .avrvi.com
 .avstar4.com
+.avt-cn.com
 .avtechcn.com
 .avuejs.com
 .aw-ol.com
@@ -13005,6 +12881,134 @@ xtratime.qcomgeo2.com
 .awotuan.com
 .awoyun.com
 .awsamazonlab.com
+.awsdns-cn-00.com
+.awsdns-cn-00.net
+.awsdns-cn-01.biz
+.awsdns-cn-01.net
+.awsdns-cn-02.biz
+.awsdns-cn-02.net
+.awsdns-cn-03.biz
+.awsdns-cn-04.net
+.awsdns-cn-05.biz
+.awsdns-cn-05.net
+.awsdns-cn-06.com
+.awsdns-cn-06.net
+.awsdns-cn-07.biz
+.awsdns-cn-07.com
+.awsdns-cn-07.net
+.awsdns-cn-09.biz
+.awsdns-cn-09.com
+.awsdns-cn-09.net
+.awsdns-cn-10.com
+.awsdns-cn-11.biz
+.awsdns-cn-11.com
+.awsdns-cn-12.biz
+.awsdns-cn-12.net
+.awsdns-cn-14.biz
+.awsdns-cn-14.com
+.awsdns-cn-15.net
+.awsdns-cn-16.biz
+.awsdns-cn-16.net
+.awsdns-cn-17.biz
+.awsdns-cn-17.com
+.awsdns-cn-17.net
+.awsdns-cn-18.biz
+.awsdns-cn-18.net
+.awsdns-cn-19.biz
+.awsdns-cn-19.net
+.awsdns-cn-20.biz
+.awsdns-cn-20.com
+.awsdns-cn-20.net
+.awsdns-cn-21.biz
+.awsdns-cn-21.net
+.awsdns-cn-22.com
+.awsdns-cn-22.net
+.awsdns-cn-23.com
+.awsdns-cn-23.net
+.awsdns-cn-24.biz
+.awsdns-cn-24.com
+.awsdns-cn-24.net
+.awsdns-cn-25.com
+.awsdns-cn-25.net
+.awsdns-cn-26.com
+.awsdns-cn-27.biz
+.awsdns-cn-27.com
+.awsdns-cn-28.biz
+.awsdns-cn-28.net
+.awsdns-cn-29.biz
+.awsdns-cn-31.net
+.awsdns-cn-33.biz
+.awsdns-cn-33.net
+.awsdns-cn-34.com
+.awsdns-cn-34.net
+.awsdns-cn-35.biz
+.awsdns-cn-35.net
+.awsdns-cn-36.biz
+.awsdns-cn-36.com
+.awsdns-cn-36.net
+.awsdns-cn-37.biz
+.awsdns-cn-37.com
+.awsdns-cn-37.net
+.awsdns-cn-38.net
+.awsdns-cn-39.biz
+.awsdns-cn-39.com
+.awsdns-cn-39.net
+.awsdns-cn-40.biz
+.awsdns-cn-40.com
+.awsdns-cn-40.net
+.awsdns-cn-41.biz
+.awsdns-cn-41.com
+.awsdns-cn-41.net
+.awsdns-cn-42.biz
+.awsdns-cn-42.com
+.awsdns-cn-43.biz
+.awsdns-cn-44.biz
+.awsdns-cn-44.com
+.awsdns-cn-44.net
+.awsdns-cn-45.biz
+.awsdns-cn-45.com
+.awsdns-cn-45.net
+.awsdns-cn-46.biz
+.awsdns-cn-46.com
+.awsdns-cn-46.net
+.awsdns-cn-47.biz
+.awsdns-cn-47.com
+.awsdns-cn-47.net
+.awsdns-cn-48.biz
+.awsdns-cn-48.com
+.awsdns-cn-48.net
+.awsdns-cn-49.biz
+.awsdns-cn-50.biz
+.awsdns-cn-50.net
+.awsdns-cn-51.biz
+.awsdns-cn-51.com
+.awsdns-cn-52.biz
+.awsdns-cn-52.com
+.awsdns-cn-52.net
+.awsdns-cn-53.com
+.awsdns-cn-54.biz
+.awsdns-cn-54.net
+.awsdns-cn-55.biz
+.awsdns-cn-55.com
+.awsdns-cn-55.net
+.awsdns-cn-56.biz
+.awsdns-cn-56.net
+.awsdns-cn-57.com
+.awsdns-cn-58.biz
+.awsdns-cn-58.com
+.awsdns-cn-58.net
+.awsdns-cn-59.biz
+.awsdns-cn-59.net
+.awsdns-cn-60.biz
+.awsdns-cn-60.com
+.awsdns-cn-60.net
+.awsdns-cn-61.biz
+.awsdns-cn-62.biz
+.awsdns-cn-62.com
+.awsdns-cn-62.net
+.awsdns-cn-63.biz
+.awsdns-cn-63.com
+.awsdns-cn-63.net
 .awsdns-vip.com
 .awsonamazon.com
 .awspaas.com
@@ -13147,6 +13151,10 @@ xtratime.qcomgeo2.com
 .azure.cc
 .azureflame.cloud
 .azureflying.com
+.azuremigrate.download.prss.microsoft.com
+.azuremigratetest.download.prss.microsoft.com
+.azurestackhub.download.prss.microsoft.com
+.azurestackhubuat.download.prss.microsoft.com
 .azuretouch.net
 .azureyun.com
 .azxdiy.com
@@ -13294,7 +13302,6 @@ xtratime.qcomgeo2.com
 .bacts.com
 .bacyfzjt.com
 .badambiz.com
-.badapple.pro
 .badazhou.com
 .badmintoncn.com
 .badmintone.com
@@ -13370,6 +13377,60 @@ xtratime.qcomgeo2.com
 .baideye.com
 .baidiapp.com
 .baidinet.com
+.baidu-bank.com
+.baidu-cdn.com
+.baidu-cdn.net
+.baidu-int.com
+.baidu-itm.com
+.baidu-mgame.com
+.baidu-nj.com
+.baidu-tech.com
+.baidu-wenxue.com
+.baidu.cc
+.baidu.com
+.baidu.mobi
+.baidu120.cc
+.baidu123.com
+.baidu94.com
+.baiduads.com
+.baiduapp.com
+.baidubaidubaidu.net
+.baidubce.com
+.baidubcr.com
+.baidubos.com
+.baiducloudapi.com
+.baiducontent.com
+.baidudaquan.com
+.baidudw.com
+.baidufe.com
+.baidufree.com
+.baiduhtml5.com
+.baiduhui.com
+.baidulook.com
+.baiduor.com
+.baidupan.com
+.baidupcs.com
+.baidupcs.net
+.baidusmartapps.com
+.baidustatic.com
+.baidusx.cc
+.baidusx.com
+.baidutab.com
+.baidutt.com
+.baiduux.com
+.baiduwaf.com
+.baiduwebgame.com
+.baiduxiaodai.com
+.baiduxiaoshuo.com
+.baiduyangguang.org
+.baiduyun.com
+.baiduyun.wiki
+.baiduyuncdn.com
+.baiduyuncdn.net
+.baiduyundns.com
+.baiduyundns.net
+.baiduyunsousou.com
+.baiduyunwaf.com
 .baieryk.com
 .baifae.com
 .baifang.in
@@ -13412,7 +13473,6 @@ xtratime.qcomgeo2.com
 .baijiahulian.com
 .baijiantest.com
 .baijiao.org
-.baijiaqifu.com
 .baijiasheping.com
 .baijiayun.com
 .baijiayuncdn.com
@@ -13873,6 +13933,7 @@ xtratime.qcomgeo2.com
 .baokanhuicui.com
 .baokao.net
 .baokaodaxue.com
+.baoke-cn.com
 .baoku.com
 .baokuaishou.com
 .baolansz.com
@@ -13981,6 +14042,7 @@ xtratime.qcomgeo2.com
 .baron-bj.com
 .baronyhotels.com
 .barretlee.com
+.bartender-cn.com
 .bartender.cc
 .bartymedical.com
 .baruizhushouquanyi.com
@@ -14034,7 +14096,6 @@ xtratime.qcomgeo2.com
 .bayinh.com
 .baykee.net
 .baynoe.com
-.baytfm.com
 .bayucar.com
 .bayuche.com
 .bayuegua.com
@@ -14091,7 +14152,6 @@ xtratime.qcomgeo2.com
 .bbfstore.com
 .bbfytsn.com
 .bbgdex.com
-.bbgstatic.com
 .bbguangcai.com
 .bbhou.com
 .bbhuibangpos.com
@@ -14286,7 +14346,6 @@ xtratime.qcomgeo2.com
 .bdispatch.net
 .bdjz.vip
 .bdkyr.com
-.bdlsdy.com
 .bdmozon.com
 .bdmyandex.com
 .bdns-api-test.net
@@ -14301,6 +14360,7 @@ xtratime.qcomgeo2.com
 .bdpnt.com
 .bdppe.net
 .bdqn666.com
+.bds-cn.com
 .bds666.com
 .bdsagslb.com
 .bdsagslbtest.com
@@ -14393,6 +14453,7 @@ xtratime.qcomgeo2.com
 .beecook.com
 .beedancing.com
 .beeeeego.com
+.beeflower-cn.com
 .beefungames.com
 .beegoedu.com
 .beejoygames.com
@@ -14422,7 +14483,6 @@ xtratime.qcomgeo2.com
 .beibei.com
 .beibenkc.com
 .beicaiyuan.com
-.beicang.vip
 .beichende.com
 .beicity.com
 .beidasoft.com
@@ -14715,6 +14775,7 @@ xtratime.qcomgeo2.com
 .bestechnic.com
 .bestedm.net
 .besteduchina.com
+.bester-cn.com
 .bestexpresser.com
 .bestfood517.com
 .bestfuturevip.com
@@ -14786,12 +14847,12 @@ xtratime.qcomgeo2.com
 .betcctv.com
 .betely.com
 .betokapp.com
+.betop-cn.com
 .betop365.com
-.betopfun.com
-.betopgame.com
 .betophall.com
 .bettapharma.com
 .bettbio.com
+.better-cn.com
 .better365.com
 .betterclyde.com
 .betteredu.net
@@ -14928,7 +14989,6 @@ xtratime.qcomgeo2.com
 .bhdata.com
 .bhdl520.com
 .bhdns.com
-.bhduhs.com
 .bhdxfsyy.com
 .bhecard.com
 .bheyy.com
@@ -15198,6 +15258,7 @@ xtratime.qcomgeo2.com
 .biketo.com
 .biketour-giant.com
 .biking-m.com
+.bilalipay.com
 .bilandtech.com
 .bilezu.com
 .bilfinance.com
@@ -15209,6 +15270,7 @@ xtratime.qcomgeo2.com
 .bilibili.com
 .bilibili.li
 .bilibili.net
+.bilibili.tv
 .bilibili996.com
 .bilibiligame.co
 .bilibiligame.net
@@ -15416,7 +15478,6 @@ xtratime.qcomgeo2.com
 .biquge8.com
 .biquge9.cc
 .biquge99.cc
-.biqugeabc.com
 .biqugeg.com
 .biqugena.com
 .biquges.com
@@ -15479,13 +15540,13 @@ xtratime.qcomgeo2.com
 .bistream.net
 .bitahub.com
 .bitauto.com
-.bitauto.hk
 .bitautoimg.com
 .bitautotech.com
 .bitbe.at
 .bitbrowser.net
 .bitcar.com
 .bitcron.com
+.bitdefender-cn.com
 .biteabc.com
 .bitech-automotive-wuhu.com
 .bitecoin.com
@@ -15611,6 +15672,7 @@ xtratime.qcomgeo2.com
 .bj-yt.com
 .bj003.com
 .bj0yx.com
+.bj1.api.bing.com
 .bj1000e.com
 .bj148.org
 .bj159zx.com
@@ -15789,7 +15851,6 @@ xtratime.qcomgeo2.com
 .bjhxwl.xyz
 .bjhxzlyy.com
 .bjhytjxjg.com
-.bjhzy120.com
 .bjhzzs.com
 .bjiab.com
 .bjiae.net
@@ -16064,7 +16125,6 @@ xtratime.qcomgeo2.com
 .bjxzlou.com
 .bjyah.com
 .bjyald.com
-.bjybzjx.com
 .bjyc.online
 .bjycwa.com
 .bjycxh.com
@@ -16279,6 +16339,7 @@ xtratime.qcomgeo2.com
 .blue-zero.com
 .blue0123.com
 .blueaggrestore.com
+.bluearchive-cn.com
 .bluebellls.com
 .bluebirdme.com
 .blueboxasia.com
@@ -16327,7 +16388,6 @@ xtratime.qcomgeo2.com
 .bluetowngroup.com
 .bluetrum.com
 .bluewhaleremote.com
-.blueyeeeee.xyz
 .bluezz.net
 .blurdev.com
 .blw.moe
@@ -16457,7 +16517,6 @@ xtratime.qcomgeo2.com
 .bobopic.com
 .bobswatchstore.com
 .bobtranslate.com
-.boc.cn
 .bocai.life
 .bocaicms.com
 .bocaiwawa.com
@@ -16785,7 +16844,6 @@ xtratime.qcomgeo2.com
 .boyamedia.com
 .boyamicro.com
 .boyaobang.com
-.boyasg.org
 .boyasoftware.com
 .boyaxun.com
 .boydwang.com
@@ -16828,8 +16886,6 @@ xtratime.qcomgeo2.com
 .bq04.com
 .bqbh.org
 .bqfy.com
-.bqg505.cc
-.bqg5555.cc
 .bqg99.cc
 .bqgwap.com
 .bqgxsw.com
@@ -16843,6 +16899,7 @@ xtratime.qcomgeo2.com
 .bqteng.com
 .bqu123.com
 .bqyhb.com
+.br-cn.com
 .br737.com
 .bra-cdche.com
 .brabus-china.com
@@ -16888,7 +16945,6 @@ xtratime.qcomgeo2.com
 .brighticecream.com
 .brightliao.com
 .brightmeat.com
-.brightsm.com
 .brilliance-auto.com
 .brilliant-optoelectronics.com
 .bringbuys.com
@@ -16899,7 +16955,6 @@ xtratime.qcomgeo2.com
 .brlmed.com
 .brmnq.com
 .brmyx.com
-.bro.pw
 .broad-ocean.com
 .broad.com
 .broad.org
@@ -16912,12 +16967,12 @@ xtratime.qcomgeo2.com
 .broadon.net
 .broadskytech.com
 .broadview-auto.com
-.broccoli.hk
 .brochef.com
 .bronzesoft.com
 .broqiang.com
 .brosmed.com
 .brother-bsh.com
+.brother-cn.net
 .brother-movie.com
 .brotherchem.com
 .browserleaks.com
@@ -16936,7 +16991,6 @@ xtratime.qcomgeo2.com
 .bryzq.com
 .bs-56.com
 .bs-dolfin.net
-.bs-iot.com
 .bs-lab.com
 .bs-marathon.com
 .bs-yc.com
@@ -16945,7 +16999,6 @@ xtratime.qcomgeo2.com
 .bsagit.com
 .bsbgjj.com
 .bsbkjt.com
-.bsbsb.cc
 .bsbsb.xyz
 .bsbydd.com
 .bscabank.com
@@ -16969,7 +17022,6 @@ xtratime.qcomgeo2.com
 .bsdongxin.com
 .bsdt1688.com
 .bsehk.com
-.bseinfo.net
 .bseqp.com
 .bserc.com
 .bsgcnc.com
@@ -17076,6 +17128,7 @@ xtratime.qcomgeo2.com
 .btjtfz.com
 .btjy.net
 .btjzgc.com
+.btl-cn.com
 .btltl.com
 .btmayi.cc
 .btmeiju.com
@@ -17087,7 +17140,6 @@ xtratime.qcomgeo2.com
 .btpig.com
 .btpxbf.com
 .btrbdf.com
-.btsel5g.cc
 .btsemi.com
 .btshidai.com
 .btspreads.com
@@ -17139,7 +17191,6 @@ xtratime.qcomgeo2.com
 .budingscan.com
 .budiot.com
 .budou.com
-.budouwang.com
 .budui.com
 .bueryx.com
 .bufan.com
@@ -17212,8 +17263,6 @@ xtratime.qcomgeo2.com
 .busnc.com
 .bustoprint.com
 .bustruckexpo.com
-.busuanzi.cc
-.busyming.com
 .but7.com
 .butair.com
 .butao.com
@@ -17401,7 +17450,6 @@ xtratime.qcomgeo2.com
 .bypbn.com
 .bypoi.com
 .bypos.net
-.byqpx.com
 .byqsc.net
 .byr-navi.com
 .byr.cc
@@ -18103,7 +18151,6 @@ xtratime.qcomgeo2.com
 .canyuanzs.com
 .caoanhospital.com
 .caobao.com
-.caobenshijia.com
 .caocaobusiness.cc
 .caocaocustomer.cc
 .caocaoglobal.com
@@ -18157,13 +18204,11 @@ xtratime.qcomgeo2.com
 .capsuleshanghai.com
 .captain-cro.com
 .captainbi.com
-.captive.apple.com
 .capturetheflag.fun
 .capvision.com
 .capwhale.com
 .caqzlsgs.com
 .car-metaverse.com
-.car-vacation.com
 .car0575.com
 .car2sharechina.com
 .car369.com
@@ -18182,7 +18227,6 @@ xtratime.qcomgeo2.com
 .cardcmb.com
 .cardcn.com
 .cardinfolink.com
-.cardinfolink.net
 .cardlan.com
 .cardlogroup.com
 .cardniu.com
@@ -18290,6 +18334,7 @@ xtratime.qcomgeo2.com
 .casvm.com
 .casystar.com
 .casyueda.com
+.cat-cn.com
 .cat898.com
 .catalike.com
 .catalyst-loading.com
@@ -18349,6 +18394,7 @@ xtratime.qcomgeo2.com
 .cbd263.com
 .cbdcn.com
 .cbdio.com
+.cbdstest.download.prss.microsoft.com
 .cbdz13.com
 .cbe21.com
 .cbea.com
@@ -18402,7 +18448,6 @@ xtratime.qcomgeo2.com
 .cc.ink
 .cc0808.com
 .cc11bh.com
-.cc44dd.com
 .cc55k.com
 .cc707.com
 .cc8.cc
@@ -18422,7 +18467,6 @@ xtratime.qcomgeo2.com
 .ccatnet.com
 .ccawz.com
 .ccb.com
-.ccb.com.cn
 .ccbb6be551024.beer
 .ccbcos.com
 .ccbec-shenzhen.com
@@ -18509,7 +18553,6 @@ xtratime.qcomgeo2.com
 .ccgoyi.com
 .ccgs120.net
 .ccgslb.com
-.ccgslb.com.cn
 .ccgslb.net
 .ccgxk.com
 .cchaosheng.com
@@ -18599,6 +18642,7 @@ xtratime.qcomgeo2.com
 .ccm99.com
 .ccmama.com
 .ccmcgc.com
+.ccmdls.adobe.com
 .ccme.cc
 .ccmfcm.com
 .ccmicroera.com
@@ -18705,7 +18749,6 @@ xtratime.qcomgeo2.com
 .cctcdn.com
 .cctek.com
 .cctheze.com
-.cctianhong.com
 .cctime.com
 .cction.com
 .cctlife.com
@@ -18732,7 +18775,6 @@ xtratime.qcomgeo2.com
 .cctvdyt.com
 .cctvfendou.com
 .cctvfinance.com
-.cctvhdmi.com
 .cctvjingji.com
 .cctvmall.com
 .cctvpic.com
@@ -18823,6 +18865,7 @@ xtratime.qcomgeo2.com
 .cdapex.com
 .cdaten.com
 .cdb-leasing.com
+.cdbaidu.com
 .cdbdsec.com
 .cdbfb.net
 .cdborz.com
@@ -18889,7 +18932,6 @@ xtratime.qcomgeo2.com
 .cdgxxy.net
 .cdh3c.com
 .cdhaiguang.com
-.cdhcedu.com
 .cdhfund.com
 .cdhglsc.com
 .cdhgr.com
@@ -19352,6 +19394,7 @@ xtratime.qcomgeo2.com
 .centroidtec.com
 .centrostuditaliani.com
 .century-carrier.com
+.century-cn.com
 .century21cn.com
 .centurycreation.com
 .centuryenglish.com
@@ -19648,6 +19691,7 @@ xtratime.qcomgeo2.com
 .chacha.com
 .chachaba.com
 .chachawenshu.com
+.chache-cn.com
 .chache808.com
 .chachengji.com
 .chacihai.com
@@ -19752,7 +19796,6 @@ xtratime.qcomgeo2.com
 .changheng88.com
 .changhong-network.com
 .changhong.com
-.changhong110.com
 .changhongit.com
 .changhongnetwork.net
 .changhu12333.com
@@ -19830,6 +19873,7 @@ xtratime.qcomgeo2.com
 .chanxuan.com
 .chanxuehezuo.com
 .chanzhi.org
+.chao-cn.com
 .chao-fan.com
 .chaobohui.com
 .chaodamould.com
@@ -19875,7 +19919,6 @@ xtratime.qcomgeo2.com
 .chaosqh.com
 .chaosw.com
 .chaov.com
-.chaoway.net
 .chaoweb.com
 .chaowei-machine.com
 .chaoxibiao.net
@@ -19887,7 +19930,6 @@ xtratime.qcomgeo2.com
 .chaoyi996.com
 .chaoyinjiu.com
 .chaoyuesd.com
-.chaoyun168.com
 .chaozhoudaily.com
 .chaozhouyin.com
 .chaozuo.com
@@ -19916,18 +19958,14 @@ xtratime.qcomgeo2.com
 .chatairc.com
 .chatanywhere.tech
 .chatartpro.com
-.chatdoing.com
 .chateaustarriver.com
 .chatglm.site
 .chatgptboke.com
-.chatlabs.net
 .chatm.com
 .chatmindai.net
 .chatnos.com
 .chatopera.com
-.chatppt.com
 .chatqp.net
-.chatterflycdn.com
 .chatvgx.com
 .chatyygpt.com
 .chawo.com
@@ -19963,7 +20001,6 @@ xtratime.qcomgeo2.com
 .chcontrol.com
 .chcpay.com
 .chda.net
-.chdbits.co
 .chdelphin.com
 .chdies.com
 .chdmc.com
@@ -20081,7 +20118,6 @@ xtratime.qcomgeo2.com
 .chenall.net
 .chenapp.com
 .chenbo.info
-.chencao.com
 .chenduaomei.com
 .chener.net
 .chenfan.info
@@ -20288,7 +20324,6 @@ xtratime.qcomgeo2.com
 .chezvi.com
 .chfsmartad.com
 .chgcw.com
-.chggzh.com
 .chghouse.org
 .chgi.net
 .chgie.com
@@ -20349,7 +20384,6 @@ xtratime.qcomgeo2.com
 .china-ah.com
 .china-amass.com
 .china-anhe.com
-.china-applefix.com
 .china-asahi.com
 .china-audit.com
 .china-autotech.com
@@ -20392,6 +20426,7 @@ xtratime.qcomgeo2.com
 .china-clearing.com
 .china-cmca.org
 .china-cmd.org
+.china-cnic.com
 .china-co.com
 .china-coc.org
 .china-consulate.org
@@ -20956,7 +20991,6 @@ xtratime.qcomgeo2.com
 .chinahosesupply.com
 .chinahotelgz.com
 .chinahpa.org
-.chinahpsy.com
 .chinahqjjw.com
 .chinahr.com
 .chinahrt.com
@@ -21533,7 +21567,6 @@ xtratime.qcomgeo2.com
 .chiphell.com
 .chiphometek.com
 .chiplayout.net
-.chiplot.online
 .chipmanufacturing.org
 .chiponeic.com
 .chipown.com
@@ -21563,7 +21596,6 @@ xtratime.qcomgeo2.com
 .chiwayedu.com
 .chiwayind.com
 .chixia.com
-.chixiatech.com
 .chixm.com
 .chixuyun.com
 .chiyanjiasu.com
@@ -21763,8 +21795,8 @@ xtratime.qcomgeo2.com
 .chuangfeixin.com
 .chuanggallery.com
 .chuanghe.net
+.chuanghui-cn.com
 .chuangjiangx.com
-.chuangjieweidu.com
 .chuangjing.com
 .chuangkem.com
 .chuangkeup.com
@@ -21939,6 +21971,7 @@ xtratime.qcomgeo2.com
 .chzpw.com
 .chzwater.com
 .chzybj.com
+.ci-cn.com
 .ci-du.com
 .ci-ele.com
 .ci-xing.com
@@ -22042,7 +22075,6 @@ xtratime.qcomgeo2.com
 .cilin.org
 .cilishenqi.cc
 .cilisouou.com
-.cilizhai.net
 .cilogo.com
 .cim2025.net
 .cimamotor.com
@@ -22071,7 +22103,6 @@ xtratime.qcomgeo2.com
 .cindaflc.com
 .cindasc.com
 .cindasoft.com
-.cindy.app
 .cinehello.com
 .cingta.com
 .ciniaoppt.com
@@ -22200,7 +22231,6 @@ xtratime.qcomgeo2.com
 .ciyitech.com
 .ciyoga.org
 .ciyuan.men
-.ciyuancenter.cc
 .ciyuanji.com
 .ciyuans.com
 .ciyynodegroup.cyou
@@ -22349,7 +22379,6 @@ xtratime.qcomgeo2.com
 .cl868.com
 .clady.cc
 .claiks.com
-.claisly.com
 .clam-itc.com
 .clamc.com
 .clamptek.com
@@ -22380,13 +22409,13 @@ xtratime.qcomgeo2.com
 .clbz666.com
 .clcgq.com
 .clcindex.com
-.clcjzxgw.com
 .clclibrary.com
 .clcoolyun.com
 .clcs.cc
 .clcz.com
 .cldfsv.com
 .cldisk.com
+.clean-cn.com
 .cleandfd.com
 .cleanupsys.com
 .clear-sz.com
@@ -22427,7 +22456,6 @@ xtratime.qcomgeo2.com
 .clivia.fun
 .clj178.com
 .cljport.com
-.cljtgfw.com
 .cljtscd.com
 .clk1.top
 .clkf.net
@@ -22514,10 +22542,12 @@ xtratime.qcomgeo2.com
 .clouddongying.com
 .clouddream.net
 .cloudencent.com
+.cloudflare-cn.com
 .cloudflare.fun
 .cloudflareanycast.net
 .cloudflarecn.net
 .cloudflareglobal.net
+.cloudflareinsights-cn.com
 .cloudflareip.com
 .cloudflareperf.com
 .cloudflareprod.com
@@ -22525,6 +22555,7 @@ xtratime.qcomgeo2.com
 .cloudflarestoragegw.com
 .cloudflvare.com
 .cloudfoshan.com
+.cloudfront-cn.net
 .cloudfuqing.com
 .cloudganzhou.com
 .cloudgap.net
@@ -22593,7 +22624,6 @@ xtratime.qcomgeo2.com
 .cloudsec1.net
 .cloudsee.com
 .cloudsee.net
-.cloudseekr.com
 .cloudseeplus.com
 .cloudseetech.com
 .cloudserver01.com
@@ -22672,7 +22702,6 @@ xtratime.qcomgeo2.com
 .clssnews.com
 .clsz-group.com
 .clto.cc
-.cltoy.net
 .cltt.org
 .club-pc.com
 .clubcarev.com
@@ -22707,7 +22736,6 @@ xtratime.qcomgeo2.com
 .cmbchinawm.com
 .cmbi.com.hk
 .cmbimg.com
-.cmbt.cn
 .cmbuat.com
 .cmbwinglungbank.com
 .cmbwlb.com
@@ -22731,6 +22759,7 @@ xtratime.qcomgeo2.com
 .cmcmsecurity.com
 .cmcmserv.com
 .cmcmtrans.com
+.cmco-cn.com
 .cmcrcw.com
 .cmct.tv
 .cmct22.com
@@ -22906,10 +22935,12 @@ xtratime.qcomgeo2.com
 .cn-weida.com
 .cn-wisely.com
 .cn-witmed.com
-.cn-xinye.com
 .cn-zhentai.com
 .cn-zhongrui.com
+.cn.bing.com
+.cn.bing.net
 .cn.eset.com
+.cn.mm.bing.net
 .cn.net
 .cn.pool.ntp.org
 .cn.sc.com
@@ -22973,7 +23004,6 @@ xtratime.qcomgeo2.com
 .cname88.com
 .cnamegslb.com
 .cnameip.xyz
-.cnameo.com
 .cnamexingzuoy.com
 .cnamico.com
 .cnanzhi.com
@@ -23116,7 +23146,6 @@ xtratime.qcomgeo2.com
 .cndi-bj.com
 .cndi.com
 .cndids.com
-.cndik.com
 .cndingli.com
 .cndingxi.com
 .cndits.com
@@ -23135,7 +23164,6 @@ xtratime.qcomgeo2.com
 .cndrealty.com
 .cndsnet.com
 .cndtour.com
-.cndtt.com
 .cndw.com
 .cndy.org
 .cndzh.com
@@ -23222,7 +23250,6 @@ xtratime.qcomgeo2.com
 .cngin.com
 .cngma.com
 .cngold.org
-.cngoldprice.com
 .cngoldres.com
 .cngolf.tv
 .cngongfu.com
@@ -23463,7 +23490,6 @@ xtratime.qcomgeo2.com
 .cnnfootballclub.com
 .cnnic.net
 .cnnice.com
-.cnnlsv.com
 .cnnmol.com
 .cnnorge.com
 .cnnorip.org
@@ -23623,8 +23649,6 @@ xtratime.qcomgeo2.com
 .cnsolomo.com
 .cnsorl.com
 .cnspeed.com
-.cnspeedtest.com
-.cnspeedtest.net
 .cnsphoto.com
 .cnsrack.com
 .cnssr.org
@@ -23904,7 +23928,6 @@ xtratime.qcomgeo2.com
 .codeweixin.com
 .codewoody.com
 .codex-watch.com
-.codexplus.vip
 .codezyw.com
 .codigoscript.com
 .coding-io.com
@@ -23983,6 +24006,8 @@ xtratime.qcomgeo2.com
 .colineapp.com
 .colinker.com
 .colipu.com
+.collaborate.download.prss.microsoft.com
+.collaborateppe.download.prss.microsoft.com
 .collect-med.com
 .college-ing.com
 .collt.org
@@ -24112,7 +24137,6 @@ xtratime.qcomgeo2.com
 .consmation.com
 .console-integration.cdnetworks.com
 .console.cdnetworks.com
-.constantinefun.com
 .constao.com
 .constar-gd.com
 .constgroup.com
@@ -24632,7 +24656,6 @@ xtratime.qcomgeo2.com
 .cqhxgf.com
 .cqhxyy.com
 .cqhxzz.net
-.cqhy.fun
 .cqhyd.com
 .cqhydraulic.com
 .cqhyjtss.com
@@ -25304,7 +25327,6 @@ xtratime.qcomgeo2.com
 .cscjedu.com
 .csclc.com
 .cscmgg.com
-.cscsh.com
 .csct-china.com
 .cscxsemi.com
 .csdc.info
@@ -25425,7 +25447,6 @@ xtratime.qcomgeo2.com
 .csmscon.com
 .csmxh.com
 .csmzxy.com
-.csnanya.com
 .csnbgsh.com
 .csnhjyxx.com
 .csnzxl.com
@@ -25653,6 +25674,7 @@ xtratime.qcomgeo2.com
 .ctimall.com
 .ctime.com
 .ctiot.info
+.ctis-cn.com
 .ctjin.com
 .ctjituan.com
 .ctjl.net
@@ -25666,7 +25688,6 @@ xtratime.qcomgeo2.com
 .ctma.net
 .ctmcq.com
 .ctmgid.com
-.ctmold.com
 .ctmon.com
 .ctmwow.com
 .ctnma.com
@@ -25741,7 +25762,6 @@ xtratime.qcomgeo2.com
 .ctzcdn.com
 .ctzcdn.net
 .ctzg.com
-.ctzpj.com
 .cu-air.com
 .cu5gaia.com
 .cuaa.net
@@ -25756,7 +25776,6 @@ xtratime.qcomgeo2.com
 .cubicise.com
 .cubie.cc
 .cubing.com
-.cubot.net
 .cubox.pro
 .cuchost.com
 .cucldk.com
@@ -25847,7 +25866,6 @@ xtratime.qcomgeo2.com
 .cuumo.com
 .cux.cc
 .cuz.cx
-.cuzkeplox.com
 .cuzz.site
 .cvc898cvc.com
 .cvchome.com
@@ -25939,7 +25957,6 @@ xtratime.qcomgeo2.com
 .cxjt.net
 .cxju.com
 .cxkfwn.com
-.cxkjgs8672.com
 .cxkjjy.com
 .cxkyz.com
 .cxlyzj.com
@@ -26012,7 +26029,6 @@ xtratime.qcomgeo2.com
 .cyb-bot.com
 .cyb800.com
 .cybaojian.com
-.cyberpig.tech
 .cyberspace.com
 .cybertogether.net
 .cyberway-china.net
@@ -26088,6 +26104,7 @@ xtratime.qcomgeo2.com
 .cystool.com
 .cyswkj.com
 .cyswxa.com
+.cysy-cn.com
 .cysygroup.com
 .cyszxyy.com
 .cyt369.com
@@ -26264,7 +26281,6 @@ xtratime.qcomgeo2.com
 .czyuxing.com
 .czyxba.com
 .czyzd.com
-.czzdpb.com
 .czzqp.com
 .czzsw.com
 .czztjj.com
@@ -26356,7 +26372,6 @@ xtratime.qcomgeo2.com
 .d7585a05210281.beer
 .d777.com
 .d7e29629277.luxe
-.d7gd.com
 .d7vg.com
 .d7w.net
 .d7ytrv7yxa.com
@@ -26577,7 +26592,6 @@ xtratime.qcomgeo2.com
 .daiyanbao.com
 .daiyanmama.com
 .daiyinzi.com
-.daiyuchem.com
 .daizitouxiang.com
 .dajan.com
 .dajiabao.com
@@ -26647,7 +26661,6 @@ xtratime.qcomgeo2.com
 .dalisanta.com
 .dalongkeji.com
 .dalongyun.com
-.dalton-corp.com
 .daltonbio.com
 .dalu.net
 .daluma.com
@@ -26671,7 +26684,6 @@ xtratime.qcomgeo2.com
 .damijing.com
 .damingweb.com
 .damiw.com
-.damixiao.com
 .damndigital.com
 .damo-academy.com
 .damodel.com
@@ -26750,7 +26762,6 @@ xtratime.qcomgeo2.com
 .daniuit.com
 .daniujiaoyu.com
 .daniuwangxiao.com
-.danji.xin
 .danji100.com
 .danji6.com
 .danji8.com
@@ -26893,17 +26904,14 @@ xtratime.qcomgeo2.com
 .darewayhealth.com
 .darkcloudpiece.com
 .darkmi.com
-.darknavy.org
 .darknight.games
 .darmao.com
-.darmoshark.cc
 .darongcheng.com
 .darryring.com
 .dartchina.com
 .dartou.com
 .dartzon.com
 .daruan.com
-.darwinchow.com
 .darwinlearns.com
 .dasctf.com
 .dasfbio.com
@@ -26961,7 +26969,6 @@ xtratime.qcomgeo2.com
 .datahuif.com
 .dataie.com
 .dataing.com
-.datalearner.com
 .datang.com
 .datang.net
 .datangnxp.com
@@ -27130,7 +27137,6 @@ xtratime.qcomgeo2.com
 .dayutukun.com
 .dayuzy.com
 .daza168.com
-.dazetax.com
 .dazhangfang.com
 .dazhangqiu.com
 .dazhantai.com
@@ -27155,7 +27161,6 @@ xtratime.qcomgeo2.com
 .dazhuangyan.com
 .dazibo.com
 .dazidazi.com
-.dazigo.vip
 .dazijia.com
 .daziya.com
 .dazizhuanqian.net
@@ -27208,6 +27213,7 @@ xtratime.qcomgeo2.com
 .dbscar.com
 .dbshop.net
 .dbyun.net
+.dc-cn.com
 .dc0792.com
 .dc168cc6a2fe73d3.com
 .dc625.com
@@ -27227,6 +27233,7 @@ xtratime.qcomgeo2.com
 .dcef3671664fa11b.com
 .dcement.com
 .dcexport.work
+.dcg.microsoft.com
 .dcgqt.com
 .dcgsi.com
 .dcgstd.com
@@ -27247,6 +27254,8 @@ xtratime.qcomgeo2.com
 .dclygroup.com
 .dcmagcn.com
 .dcmk17.com
+.dcn01.ps4.update.playstation.net
+.dcn01.ps5.update.playstation.net
 .dcpc.com
 .dcpfb.com
 .dcqsq.com
@@ -27315,12 +27324,10 @@ xtratime.qcomgeo2.com
 .ddedush.com
 .ddfans.com
 .ddfchina.com
-.ddfl5.com
 .ddfresh.net
 .ddfzb.com
 .ddgjjj.com
 .ddguanhuai.com
-.ddhbsb.com
 .ddhly.com
 .ddhy.com
 .ddianle.com
@@ -27330,6 +27337,7 @@ xtratime.qcomgeo2.com
 .ddj123.com
 .ddjjzz.com
 .ddjk.com
+.ddjs-cn.com
 .ddjsyx.com
 .ddkanqiu.cc
 .ddkanqiu.net
@@ -27666,7 +27674,6 @@ xtratime.qcomgeo2.com
 .designwithlove.org
 .designyunasai.com
 .desk-site.com
-.deskbox.fun
 .deskcar.com
 .deskcity.com
 .deskcity.org
@@ -27774,7 +27781,6 @@ xtratime.qcomgeo2.com
 .dfcdn.com
 .dfcfs.com
 .dfcfw.com
-.dfciw.com
 .dfcms.net
 .dfcx-bj.com
 .dfdaily.com
@@ -27851,7 +27857,6 @@ xtratime.qcomgeo2.com
 .dg-tcm.com
 .dg11185.com
 .dg121.com
-.dg3yy.com
 .dg688.com
 .dgaefi.org
 .dgaiia.com
@@ -27870,10 +27875,8 @@ xtratime.qcomgeo2.com
 .dgeia.com
 .dgg.net
 .dggcyy.com
-.dggdjt.com
 .dggdk.com
 .dgggs.com
-.dgghj.ltd
 .dgghy.com
 .dggjqw.com
 .dggjyy.com
@@ -27932,7 +27935,6 @@ xtratime.qcomgeo2.com
 .dgswhg.com
 .dgsztyy.com
 .dgt-factory.com
-.dgtet.com
 .dgtianbao.xin
 .dgtle.com
 .dgtpcj.com
@@ -27995,7 +27997,6 @@ xtratime.qcomgeo2.com
 .dhidcw.com
 .dhimavision.com
 .dhj3413.com
-.dhjsnx.com
 .dhkm.vip
 .dhkq120.com
 .dhkqyy.com
@@ -28039,7 +28040,6 @@ xtratime.qcomgeo2.com
 .diablohu.com
 .diact.com
 .diaidi.com
-.diaifu.net
 .diaigame.com
 .dialogue32.com
 .dialoguechinefrance.com
@@ -28209,7 +28209,6 @@ xtratime.qcomgeo2.com
 .dicila-china.com
 .dicom365.com
 .dictall.com
-.dida.com
 .dida110.com
 .dida365.com
 .didabds.com
@@ -28225,7 +28224,6 @@ xtratime.qcomgeo2.com
 .dideu.com
 .didi-food.com
 .didi-trip.com
-.didi.cn
 .didi.xin
 .didialift.com
 .didiapp.com
@@ -28357,7 +28355,6 @@ xtratime.qcomgeo2.com
 .dingdingtingche.com
 .dingdingzn.com
 .dingdone.com
-.dingdongbao.com
 .dingdongcloud.com
 .dingdongebusiness.com
 .dingdongxiaoqu.com
@@ -28403,7 +28400,6 @@ xtratime.qcomgeo2.com
 .dingtalk.com
 .dingtalk.io
 .dingtalk.net
-.dingtalk.tech
 .dingtalkapps.com
 .dingtalkcloud.com
 .dingtalkcs.com
@@ -28463,7 +28459,6 @@ xtratime.qcomgeo2.com
 .discuzfans.net
 .discuzlab.com
 .disenjn.com
-.dishang.com
 .dishen.com
 .dishuge.com
 .dishuizhijia.com
@@ -28484,6 +28479,7 @@ xtratime.qcomgeo2.com
 .ditiezu.net
 .ditrit.com
 .dittocdn.com
+.ditu.live.com
 .dituhui.com
 .dituw.net
 .dituwuyou.com
@@ -28655,6 +28651,8 @@ xtratime.qcomgeo2.com
 .dl-kg.com
 .dl-meitu.com
 .dl-rc.com
+.dl-vip.pcfaster.baidu.co.th
+.dl.delivery.mp.microsoft.com
 .dl0728.com
 .dl23zx.com
 .dl2link.com
@@ -28668,7 +28666,6 @@ xtratime.qcomgeo2.com
 .dlcaic.com
 .dlcsos.com
 .dld56.com
-.dldcsj.com
 .dldlsw.com
 .dldm.com
 .dledu.com
@@ -28857,7 +28854,6 @@ xtratime.qcomgeo2.com
 .dnscdn004.com
 .dnsce.com
 .dnscnc.com
-.dnscourse.xyz
 .dnsdaquan.com
 .dnsddos.com
 .dnsdizhi.com
@@ -28988,6 +28984,7 @@ xtratime.qcomgeo2.com
 .dobest.com
 .dobosc.com
 .dobunkan.com
+.doc-baidu.org
 .doc163.com
 .doc361.net
 .doc88.com
@@ -29102,6 +29099,7 @@ xtratime.qcomgeo2.com
 .dongaoacc.com
 .dongaocloud.com
 .dongba.com
+.dongbao-cn.com
 .dongbaoshengwu.com
 .dongbing.wiki
 .dongboauto.com
@@ -29168,6 +29166,7 @@ xtratime.qcomgeo2.com
 .dongjiao.cc
 .dongjiaoapp.com
 .dongjiaotn.com
+.dongjin-cn.com
 .dongjinyu.com
 .dongjujituan.com
 .dongjun.cc
@@ -29317,7 +29316,6 @@ xtratime.qcomgeo2.com
 .doubanio.com
 .doubao-dev.com
 .doubao.com
-.doubaoapps.com
 .doubaocdn.com
 .doubaozhidao.com
 .doubean.com
@@ -29434,7 +29432,6 @@ xtratime.qcomgeo2.com
 .dovesky.com
 .dovov.com
 .dowater.com
-.dowaytech.com
 .dowebok.com
 .doweidu.com
 .dowell-health.com
@@ -29456,8 +29453,7 @@ xtratime.qcomgeo2.com
 .downke.com
 .downkr.com
 .downkuai.com
-.download-cdn.jetbrains.com.cn
-.download.jetbrains.com.cn
+.download.visualstudio.microsoft.com
 .downloads.ltd
 .downok.com
 .downos.com
@@ -29600,6 +29596,8 @@ xtratime.qcomgeo2.com
 .dreampiggy.com
 .dreams-travel.com
 .dreamshell.cc
+.dreamspark.download.prss.microsoft.com
+.dreamsparkuat.download.prss.microsoft.com
 .drearry.com
 .dreawer.com
 .drebella.com
@@ -29645,7 +29643,6 @@ xtratime.qcomgeo2.com
 .drugfuture.com
 .druggcp.net
 .drughk.com
-.drugoogle.com
 .druid.vip
 .drupalla.com
 .drv-haute42.com
@@ -30095,10 +30092,7 @@ xtratime.qcomgeo2.com
 .dvrdydns.com
 .dvvvs.com
 .dw-microbiology.com
-.dw2.co
 .dw4.co
-.dw8.co
-.dw9.co
 .dwbxg.com
 .dwdds.com
 .dwejyx.com
@@ -30237,6 +30231,7 @@ xtratime.qcomgeo2.com
 .dyechina.com
 .dyedu.net
 .dyemp.com
+.dyets-cn.com
 .dyfc.net
 .dyfm200.com
 .dyg-hec.com
@@ -30400,7 +30395,6 @@ xtratime.qcomgeo2.com
 .dzwww.com
 .dzwww.net
 .dzwy.com
-.dzxiaoshipin.com
 .dzxsw.net
 .dzxw.net
 .dzxwnews.com
@@ -30899,7 +30893,6 @@ xtratime.qcomgeo2.com
 .echo-isoftstone.com
 .echo188.com
 .echoing.tech
-.echooai.com
 .echoteen.com
 .echovelle.com
 .echu-cable.com
@@ -30964,7 +30957,6 @@ xtratime.qcomgeo2.com
 .ecspartner.com
 .ecsponline.com
 .ecsxs.com
-.ectaiping.com
 .ectdno.com
 .ectencent.com
 .ectnno.com
@@ -31091,7 +31083,6 @@ xtratime.qcomgeo2.com
 .edu-cj.com
 .edu-edu.com
 .edu-nw.com
-.edu.cn
 .edu03.com
 .edu1488.com
 .edu24o1.com
@@ -31199,7 +31190,6 @@ xtratime.qcomgeo2.com
 .eefung.com
 .eegem.com
 .eehu.com
-.eei168.com
 .eeio99.com
 .eeioe.com
 .eeju.com
@@ -31224,13 +31214,11 @@ xtratime.qcomgeo2.com
 .eeyxs.com
 .eeyy.com
 .eeyys.com
-.eezygoapi.com
 .ef-cdn.com
 .ef17145aecd7dd06.com
 .ef360.com
 .ef360.net
 .ef369594911012.beer
-.efaka.net
 .efang.tv
 .efangwang.com
 .efapiao.com
@@ -31321,7 +31309,6 @@ xtratime.qcomgeo2.com
 .ehaohai.com
 .ehaoyao.com
 .ehclglobal.com
-.ehdjskx.com
 .ehecd.com
 .ehedco.com
 .ehejun.com
@@ -31340,7 +31327,6 @@ xtratime.qcomgeo2.com
 .ehomeclouds.com
 .ehomeday.com
 .ehousechina.com
-.ehovalve.com
 .ehowbuy.com
 .ehowbuy.net
 .ehrel.com
@@ -31536,7 +31522,6 @@ xtratime.qcomgeo2.com
 .elongai.com
 .elonghotel.com
 .elongshine.com
-.elongstatic.com
 .elongtrip.com
 .elontest.com
 .eloonggame.com
@@ -31662,9 +31647,7 @@ xtratime.qcomgeo2.com
 .enaiter.com
 .ename.com
 .ename.net
-.enanchu.net
 .enantiotech.com
-.enappstore.com
 .enbamaoyi.com
 .enbrands.com
 .encthinking.com
@@ -31850,7 +31833,6 @@ xtratime.qcomgeo2.com
 .epassway.com
 .epay.com
 .epaynfc.com
-.epbbs.com
 .epbiao.com
 .epchina.com
 .epcnn.com
@@ -32201,6 +32183,7 @@ xtratime.qcomgeo2.com
 .etsingshan.com
 .etsoon.com
 .etsstar.com
+.ett-cn.com
 .ett.cc
 .ettabiotech.com
 .ettbl.org
@@ -32548,9 +32531,9 @@ xtratime.qcomgeo2.com
 .eyiyoxz.xyz
 .eyoodns.com
 .eyoogo.com
-.eyosc.com
 .eyou.com
 .eyou.net
+.eyoubaidu.com
 .eyoucms.com
 .eyoungindustry.com
 .eyourbusiness.com
@@ -32872,7 +32855,6 @@ xtratime.qcomgeo2.com
 .fanghuihui.com
 .fangjia.com
 .fangjiadp.com
-.fangjiapuzi.com
 .fangkeduo.net
 .fangkewang.com
 .fangkuai.com
@@ -33100,6 +33082,7 @@ xtratime.qcomgeo2.com
 .fastcdn.com
 .fastchina.net
 .fastdo.cc
+.fastener-cn.net
 .fastener.cc
 .fastgz.com
 .fastidea.cc
@@ -33137,9 +33120,6 @@ xtratime.qcomgeo2.com
 .faussefrance.com
 .favang.com
 .favdeb.com
-.favonis.cloud
-.favonis.com
-.favonis.space
 .favopen.com
 .favorites.ren
 .faw-vw.com
@@ -33167,9 +33147,7 @@ xtratime.qcomgeo2.com
 .fayifa.com
 .fayiyi.com
 .fayufaguo.com
-.fazhi12368.com
 .fazhijx.com
-.fazhipro.com
 .fazz.fun
 .fb32dc52302e6b9b.com
 .fb46cd5483f029aa.com
@@ -33334,7 +33312,6 @@ xtratime.qcomgeo2.com
 .feelcars.com
 .feelchat.net
 .feelec.net
-.feelfish.com
 .feelsoar.com
 .feemoo.com
 .feemoo.hk
@@ -33518,7 +33495,6 @@ xtratime.qcomgeo2.com
 .felicitysolar.com
 .feling.net
 .felink.com
-.felix-fang.life
 .felix021.com
 .felizpg.com
 .felmvip.com
@@ -33761,7 +33737,6 @@ xtratime.qcomgeo2.com
 .ffyoo.com
 .ffzww.com
 .fg.cc
-.fgaiservice.com
 .fgba.net
 .fgcndigital.com
 .fgeekcloud.com
@@ -33791,8 +33766,6 @@ xtratime.qcomgeo2.com
 .fhd001.com
 .fheb-four.com
 .fheb-six.com
-.fhendj.com
-.fhezyk.com
 .fhfxys.com
 .fhgame.com
 .fhgjds.com
@@ -33843,7 +33816,6 @@ xtratime.qcomgeo2.com
 .fifaschool.com
 .fifedu.com
 .fifsky.com
-.fighting-stars.com
 .figure-it.com
 .fiil.com
 .fiinote.com
@@ -33908,6 +33880,7 @@ xtratime.qcomgeo2.com
 .fineyoga.com
 .finezb.com
 .fingard.com
+.finger-cnc.com
 .fingerflyapp.com
 .fingerjoys.com
 .fingerstylechina.com
@@ -33948,6 +33921,7 @@ xtratime.qcomgeo2.com
 .first-swg.com
 .firstarpc.com
 .firstdrs.com
+.firstfood-cn.com
 .firstmetcs.net
 .firstonesource.com
 .firstp2p.com
@@ -34010,7 +33984,6 @@ xtratime.qcomgeo2.com
 .fj96336.com
 .fj987.com
 .fjadd.com
-.fjaral.com
 .fjbcjt.com
 .fjbdex.com
 .fjber.com
@@ -34099,7 +34072,6 @@ xtratime.qcomgeo2.com
 .fjndqx.com
 .fjndwb.com
 .fjnet.com
-.fjnews.com
 .fjnhjt.com
 .fjpca.com
 .fjpicc.com
@@ -34266,7 +34238,6 @@ xtratime.qcomgeo2.com
 .flpwb.com
 .flqrmyy.com
 .flrcw.com
-.flrdp.com
 .flstudiochina.com
 .fltau.com
 .fltcsb.com
@@ -34322,7 +34293,6 @@ xtratime.qcomgeo2.com
 .flzc.com
 .flzhan.com
 .fm-uivs.com
-.fm-vip.com
 .fm058.com
 .fm0754.com
 .fm0758.com
@@ -34553,7 +34523,6 @@ xtratime.qcomgeo2.com
 .fosstea.com
 .fosun-uhi.com
 .fosun.com
-.fosung.com
 .fosunhealth.com
 .fosunholiday.com
 .fosunmetal.com
@@ -34726,6 +34695,7 @@ xtratime.qcomgeo2.com
 .friendeye.com
 .friends-exchange.com
 .friends8.com
+.frigate-cn.video
 .fright-tattoo.com
 .frigidpine.com
 .fringe-zero.com
@@ -35077,7 +35047,6 @@ xtratime.qcomgeo2.com
 .fullics.com
 .fulllinks.com
 .fullluckcalendar.com
-.fullpeace.net
 .fullsemitech.com
 .fulltruckalliance.com
 .fulou.life
@@ -35087,7 +35056,6 @@ xtratime.qcomgeo2.com
 .fuma-carbide.com
 .fumake.com
 .fumaofawu.com
-.fumasoft.com
 .fumhwl.com
 .fumi.com
 .fumiaoyinpin.com
@@ -35172,7 +35140,6 @@ xtratime.qcomgeo2.com
 .fusion.design
 .fusionappl.com
 .fussengroup.com
-.fusuoyi01.com
 .fusure.com
 .fusureum.com
 .futa.eu
@@ -35232,7 +35199,6 @@ xtratime.qcomgeo2.com
 .fuyoubank.com
 .fuyougame.com
 .fuyoukache.com
-.fuyoushoumi.xyz
 .fuyuan5.com
 .fuyuan6.com
 .fuyuehotels.com
@@ -35497,7 +35463,6 @@ xtratime.qcomgeo2.com
 .fzlft.com
 .fzlizhi.net
 .fzlol.com
-.fzlzdz.com
 .fzmama.net
 .fzmetro.net
 .fzmtr.com
@@ -35573,7 +35538,6 @@ xtratime.qcomgeo2.com
 .g5kj.com
 .g63.fun
 .g768r.com
-.g7c3wqc.cc
 .g80mx.com
 .g8hh.com
 .g983.com
@@ -35590,7 +35554,6 @@ xtratime.qcomgeo2.com
 .gacfcasales.com
 .gacfiatauto.com
 .gachn.com
-.gacicv.com
 .gaclib.net
 .gacmotor.com
 .gacrnd.com
@@ -35642,7 +35605,6 @@ xtratime.qcomgeo2.com
 .galaxy-adx.com
 .galaxy-geely.com
 .galaxy-immi.com
-.galaxyappstore.com
 .galaxyasset.com
 .galaxycarepair.com
 .galaxyfont.com
@@ -35737,7 +35699,6 @@ xtratime.qcomgeo2.com
 .gamesh.com
 .gameshr.com
 .gamesifu.com
-.gamesir-cdn.com
 .gametanzi.com
 .gametaptap.com
 .gametdd.com
@@ -36385,7 +36346,6 @@ xtratime.qcomgeo2.com
 .gdolai.com
 .gdou.com
 .gdpace.com
-.gdpass.com
 .gdpcdz.com
 .gdpdd.com
 .gdpengquan.com
@@ -36440,7 +36400,6 @@ xtratime.qcomgeo2.com
 .gdshunna.net
 .gdshuojin.com
 .gdsia.net
-.gdsicsemi.com
 .gdsjqr.com
 .gdsjx.com
 .gdsjxjy.com
@@ -36451,7 +36410,6 @@ xtratime.qcomgeo2.com
 .gdslwl.com
 .gdsme.org
 .gdsoftpark.com
-.gdspeedtest.com
 .gdsports.net
 .gdsqyg.com
 .gdsrcw.com
@@ -36512,7 +36470,6 @@ xtratime.qcomgeo2.com
 .gdwbyq.com
 .gdwczb.com
 .gdweilaisw.com
-.gdwfls.com
 .gdwha.org
 .gdwia.com
 .gdwlcloud.com
@@ -36544,7 +36501,6 @@ xtratime.qcomgeo2.com
 .gdydgj.com
 .gdydzb.com
 .gdyeb.com
-.gdyfsk.com
 .gdyfxx.com
 .gdygsk.com
 .gdyhgn.com
@@ -36683,7 +36639,6 @@ xtratime.qcomgeo2.com
 .geelyph.com
 .geelysc.com
 .geement.com
-.geemodel.com
 .geeqee.com
 .geermunews.com
 .geermurmt.com
@@ -36730,6 +36685,7 @@ xtratime.qcomgeo2.com
 .gelu.me
 .gelufu.com
 .gem-soft.com
+.gemac-cn.com
 .gembotech.com
 .gemchina.com
 .gemdale.com
@@ -37105,7 +37061,6 @@ xtratime.qcomgeo2.com
 .ghdoor.com
 .ghed119.com
 .ghedu.com
-.ghejdls.com
 .ghgglobal.com
 .ghglzx.com
 .ghgy.com
@@ -37288,7 +37243,6 @@ xtratime.qcomgeo2.com
 .gjj.cc
 .gjjnhb.com
 .gjjsbz.com
-.gjjwgp3n.com
 .gjkdwl.com
 .gjl15.com
 .gjlease.com
@@ -37313,6 +37267,7 @@ xtratime.qcomgeo2.com
 .gjydz.com
 .gjyuxiang.com
 .gjyys.com
+.gk-cn.com
 .gk-net.com
 .gk-z.com
 .gk.ink
@@ -37671,6 +37626,7 @@ xtratime.qcomgeo2.com
 .gmssl.org
 .gmsyun.com
 .gmt-china.org
+.gmt-cn.com
 .gmtv.cc
 .gmtzy.com
 .gmugmu.com
@@ -37821,7 +37777,6 @@ xtratime.qcomgeo2.com
 .goldav.net
 .golday999.com
 .golday9999.com
-.goldbach.tech
 .goldbj.com
 .goldbox.vip
 .golden-bamboo.com
@@ -37918,7 +37873,6 @@ xtratime.qcomgeo2.com
 .gongkaohub.com
 .gongkaoleida.com
 .gongkaowo.com
-.gongke.net
 .gongkong.com
 .gongkongbpo.com
 .gongkongedu.com
@@ -38041,13 +37995,6 @@ xtratime.qcomgeo2.com
 .goodyoungtea.com
 .goofish.com
 .goofish.pro
-.google-hub.com
-.google.cn
-.googlebbs.net
-.googlenav.com
-.googleppy.com
-.googlevoice.org
-.googleyixia.com
 .googoc.com
 .googol-power.com
 .googolpark.com
@@ -38162,7 +38109,6 @@ xtratime.qcomgeo2.com
 .gouwuyu.com
 .gouyoukeji.com
 .gov-static.tech
-.gov.cn
 .govagroup.com
 .govfz.com
 .govisionox.net
@@ -38257,7 +38203,6 @@ xtratime.qcomgeo2.com
 .gqsj.cc
 .gqsoso.com
 .gqt168.com
-.gqvsg.com
 .gqyvyq.com
 .gr-hospital.com
 .gra-moissanitesorg.com
@@ -38300,8 +38245,6 @@ xtratime.qcomgeo2.com
 .grboi.com
 .grcbank.com
 .grchina.com
-.grcms.com
-.grdpg.com
 .great-future.com
 .greatagroup.com
 .greatbit.com
@@ -38333,7 +38276,6 @@ xtratime.qcomgeo2.com
 .green-cpc.com
 .green-holdings.com
 .green-sh.com
-.green-show.com
 .green12306.com
 .greencharm.com
 .greenchengjian.com
@@ -38342,7 +38284,6 @@ xtratime.qcomgeo2.com
 .greenits.net
 .greenlandcn.com
 .greenlandsc.com
-.greennet-inc.com
 .greenpine.cc
 .greenswolf.com
 .greentomail.com
@@ -38421,6 +38362,7 @@ xtratime.qcomgeo2.com
 .gs090.com
 .gs12122.com
 .gs1cn.org
+.gs2.ww.prod.dl.playstation.net
 .gs307.com
 .gs6699.com
 .gsadds.com
@@ -38459,6 +38401,7 @@ xtratime.qcomgeo2.com
 .gsidy.com
 .gsjb.com
 .gsjkjt.com
+.gsjt-cn.com
 .gsjt56.com
 .gsjtky.com
 .gsk801310hh.com
@@ -38497,6 +38440,7 @@ xtratime.qcomgeo2.com
 .gsstic.com
 .gsstock.com
 .gsswtz.com
+.gst.prod.dl.playstation.net
 .gstarcad.com
 .gstonegames.com
 .gstzyyy.com
@@ -38526,20 +38470,16 @@ xtratime.qcomgeo2.com
 .gt-oil.com
 .gt-semi.com
 .gt520.com
-.gta5xforce.com
-.gta6keji.com
 .gtac.cc
 .gtadata.com
 .gtags.net
 .gtajl.com
-.gtakm.com
 .gtan.com
 .gtaos.com
 .gtarcade.com
 .gtarsc.com
 .gtastart.com
 .gtaxqh.com
-.gtazhiyu.com
 .gtbuy.work
 .gtc-power.com
 .gtcedu.com
@@ -38909,7 +38849,6 @@ xtratime.qcomgeo2.com
 .guifun.com
 .guigang688.com
 .guigu.org
-.guiguiya.com
 .guigushi2.com
 .guihaikj.com
 .guihejr.com
@@ -39221,8 +39160,6 @@ xtratime.qcomgeo2.com
 .guyuehome.com
 .guyuenglish.com
 .guyungame.com
-.guyuns.asia
-.guzaza.com
 .guzhang.com
 .guzhangting.com
 .guzhenm.com
@@ -39234,6 +39171,8 @@ xtratime.qcomgeo2.com
 .gvi-tech.com
 .gvlocalization.com
 .gvoiceplat.com
+.gvt1-cn.com
+.gvt2-cn.com
 .gw-dv.vip
 .gw-ec.com
 .gw.craft.moe
@@ -39258,6 +39197,7 @@ xtratime.qcomgeo2.com
 .gwgl168.com
 .gwgsc.com
 .gwidc.com
+.gwin-cn.com
 .gwinbody.com
 .gwjakzzx.com
 .gwm-global.com
@@ -39338,6 +39278,8 @@ xtratime.qcomgeo2.com
 .gxaxpc.com
 .gxb.io
 .gxbaichen.com
+.gxbaidu.net
+.gxbaidutg.com
 .gxbaikuang.com
 .gxbakj.com
 .gxbaozhiyue.com
@@ -39597,7 +39539,6 @@ xtratime.qcomgeo2.com
 .gxfswl.com
 .gxfsxrmyy.com
 .gxfsyljt.com
-.gxftqd.com
 .gxftu.org
 .gxfushun.com
 .gxfusui.com
@@ -40364,7 +40305,6 @@ xtratime.qcomgeo2.com
 .gxqkcm.com
 .gxqljt.com
 .gxqllc.com
-.gxqmeiwujun.com
 .gxqmk.com
 .gxqnjc.com
 .gxqqxcl.com
@@ -40972,7 +40912,6 @@ xtratime.qcomgeo2.com
 .gyaqyy.com
 .gyb086.com
 .gybyscy.com
-.gyccwx.com
 .gycharm.com
 .gycode.com
 .gyddos.com
@@ -41387,7 +41326,6 @@ xtratime.qcomgeo2.com
 .gzmpc.com
 .gzmri.com
 .gzmstech.com
-.gzmtr.cc
 .gzmtr.com
 .gzmtrticket.com
 .gzmylike.com
@@ -41993,7 +41931,6 @@ xtratime.qcomgeo2.com
 .haishuokj.com
 .haishuu.com
 .haita.io
-.haita.tv
 .haitaibrowser.com
 .haitaichina.com
 .haitakuajing.com
@@ -42082,6 +42019,7 @@ xtratime.qcomgeo2.com
 .haizitong.com
 .haiziwang.com
 .haizol.com
+.hajt-cn.com
 .haju.com
 .hajw.com
 .hajzhyxh.com
@@ -42109,7 +42047,6 @@ xtratime.qcomgeo2.com
 .haluolinks.com
 .halvie.com
 .ham.xin
-.haman.club
 .hamashouzuo.com
 .hamdl.com
 .hamedal.com
@@ -42120,7 +42057,6 @@ xtratime.qcomgeo2.com
 .hanascitygas.com
 .hanbi.live
 .hanbige.com
-.hanbodianzi.com
 .hanboshi.com
 .hanbridge.org
 .hanchacha.com
@@ -42137,7 +42073,6 @@ xtratime.qcomgeo2.com
 .handelic.com
 .handelsen.com
 .handern.com
-.handfree.work
 .handone.com
 .handongkj.com
 .handongruanjian.com
@@ -42252,7 +42187,6 @@ xtratime.qcomgeo2.com
 .hanmozhai.com
 .hanniulaser.com
 .hannto.com
-.hanoking.com
 .hanon.cc
 .hanpian.tv
 .hanpokou.com
@@ -42453,7 +42387,6 @@ xtratime.qcomgeo2.com
 .haohuan.com
 .haohuanjiao.com
 .haohuoyuan.com
-.haohuxx.com
 .haointl.com
 .haoinvest.com
 .haoji.me
@@ -42667,6 +42600,7 @@ xtratime.qcomgeo2.com
 .haozongjie.com
 .haozu.com
 .haozuojia.com
+.hapco-cn.com
 .hapg-hitachi.com
 .hapi123.net
 .hapids.com
@@ -42745,6 +42679,7 @@ xtratime.qcomgeo2.com
 .hasee.com
 .hasee.net
 .haseecomputer.com
+.hasen-cn.com
 .hashnest.com
 .hashyrmyy.com
 .hasivo.com
@@ -42827,7 +42762,7 @@ xtratime.qcomgeo2.com
 .hbanbao.com
 .hbapia.vip
 .hbasstu.net
-.hbbcck.com
+.hbbaidu.com
 .hbbfyfy.com
 .hbbidcloud.com
 .hbbidding.com
@@ -42903,7 +42838,6 @@ xtratime.qcomgeo2.com
 .hbfzb.com
 .hbg66.club
 .hbgajg.com
-.hbganggebanchang.com
 .hbgbdst.com
 .hbgcxj.com
 .hbgdsfy.com
@@ -42918,7 +42852,6 @@ xtratime.qcomgeo2.com
 .hbgrb.net
 .hbgroups.com
 .hbgsetc.com
-.hbgsoft.com
 .hbgswl.com
 .hbgwy.org
 .hbgzh.com
@@ -43287,7 +43220,6 @@ xtratime.qcomgeo2.com
 .hcykt.com
 .hczc.com
 .hczl.com
-.hczpw.com
 .hczq.com
 .hczr.com
 .hczs.com
@@ -43296,7 +43228,6 @@ xtratime.qcomgeo2.com
 .hczxmr.com
 .hczyw.com
 .hczzw.com
-.hd-amt.com
 .hd-english.com
 .hd-english.net
 .hd-mw.com
@@ -43456,7 +43387,6 @@ xtratime.qcomgeo2.com
 .heartide.com
 .heartinsti.com
 .heartxin.com
-.heartyong.com
 .heating-sh.com
 .heatingtrace.com
 .heavenlywind.cc
@@ -43485,7 +43415,6 @@ xtratime.qcomgeo2.com
 .hebeilyxh.com
 .hebeiminglan.com
 .hebeimutian.com
-.hebeimxsk.com
 .hebeinongzi.com
 .hebeisaixin.com
 .hebeishuangning.com
@@ -43697,7 +43626,6 @@ xtratime.qcomgeo2.com
 .hellogithub.com
 .hellogitlab.com
 .helloglobal.com
-.hellogroup.com
 .hellogroup.vip
 .hellogslb.com
 .hellohuohu.com
@@ -43959,7 +43887,6 @@ xtratime.qcomgeo2.com
 .hexiangroup.com
 .hexiaoxiang.com
 .hexie.cc
-.hexieark.com
 .hexieshaanxi.com
 .hexilai.com
 .hexin-puleather.com
@@ -44195,7 +44122,6 @@ xtratime.qcomgeo2.com
 .hgzxgz.com
 .hgzxgz.net
 .hgzxzc.com
-.hgzxzc.net
 .hgzyxy.com
 .hh-gltd.com
 .hh-honghu.com
@@ -44328,7 +44254,6 @@ xtratime.qcomgeo2.com
 .hibymusic.com
 .hic.cloud
 .hicane.com
-.hicaspian.com
 .hicdma.com
 .hiceon.com
 .hichain.com
@@ -44511,12 +44436,12 @@ xtratime.qcomgeo2.com
 .hiphotonics.com
 .hipiao.com
 .hipole.com
-.hippoaixue.com
 .hippoanimation.com
 .hippter.com
 .hipu.com
 .hiputian.com
 .hirain.com
+.hirata-cn.com
 .hirata-hts.com
 .hirede.com
 .hireye.com
@@ -44558,7 +44483,6 @@ xtratime.qcomgeo2.com
 .hitalkers.com
 .hitao.com
 .hitbot.cc
-.hitcard.space
 .hitctf.com
 .hite.me
 .hitechfrp.com
@@ -44636,7 +44560,6 @@ xtratime.qcomgeo2.com
 .hjdns.net
 .hjdshop.cc
 .hjdzn.com
-.hjfile.cn
 .hjg365.com
 .hjgcd.com
 .hjgdrop.cc
@@ -44719,7 +44642,6 @@ xtratime.qcomgeo2.com
 .hkdfc.com
 .hkdfgroup.com
 .hkdqgroup.com
-.hkecedu.hk
 .hkexpressworld.com
 .hkfc.hk
 .hkfcchina.com
@@ -45009,7 +44931,6 @@ xtratime.qcomgeo2.com
 .hndfzx.com
 .hndgxh.com
 .hndhsyjt.com
-.hndk1.com
 .hndlhx.com
 .hndlks.com
 .hndmtjc.com
@@ -45019,7 +44940,6 @@ xtratime.qcomgeo2.com
 .hndscg.com
 .hndsyy.com
 .hndt.com
-.hndunpai.com
 .hndxzte.com
 .hndybus.com
 .hndysx.com
@@ -45147,7 +45067,6 @@ xtratime.qcomgeo2.com
 .hnnews.cc
 .hnnhyy.com
 .hnninglian.com
-.hnnj.com
 .hnnkyy.com
 .hnnx.com
 .hnnxs.com
@@ -45331,7 +45250,6 @@ xtratime.qcomgeo2.com
 .hnzfcgxh.com
 .hnzfgjj.com
 .hnzhaobiao.com
-.hnzhhzh.art
 .hnzhhzh.store
 .hnzhijiang.com
 .hnzhongzhuan.com
@@ -45557,7 +45475,6 @@ xtratime.qcomgeo2.com
 .hongqiaochina.com
 .hongqipharma.com
 .hongqipress.com
-.hongren.co
 .hongrenyiyuan.com
 .hongrida.com
 .hongrinongye.com
@@ -45570,7 +45487,6 @@ xtratime.qcomgeo2.com
 .hongsegs.com
 .hongsejiqing.com
 .hongsenlin.com
-.hongseyihao.com
 .hongshan.com
 .hongshang-led.com
 .hongsheng-group.com
@@ -45709,7 +45625,6 @@ xtratime.qcomgeo2.com
 .hopes-tech.com
 .hopetrip.com.hk
 .hopexr.com
-.hophdrill.com
 .hophingfood.com
 .hopoot.com
 .hopsontong.com
@@ -45746,6 +45661,7 @@ xtratime.qcomgeo2.com
 .hortor005.com
 .hortor020.com
 .hortorgames.com
+.horwathhtl-cn.com
 .hosane.com
 .hoscogroup.com
 .hosgs.com
@@ -45891,7 +45807,6 @@ xtratime.qcomgeo2.com
 .hoyi-tech.com
 .hoyip.com
 .hoyo.link
-.hoyoget.com
 .hozest.com
 .hozin.com
 .hozonauto.com
@@ -46277,7 +46192,6 @@ xtratime.qcomgeo2.com
 .htfilter.com
 .htfpartner.com
 .htfutures.com
-.htfzsdk.com
 .htg520.com
 .htgjjl.com
 .htgkdz.com
@@ -46301,7 +46215,6 @@ xtratime.qcomgeo2.com
 .htkgsx.com
 .htknow.com
 .htky365.com
-.html2web.com
 .html5-app.com
 .html5china.com
 .html5code.net
@@ -46381,7 +46294,6 @@ xtratime.qcomgeo2.com
 .huaat.com
 .huabaike.com
 .huaban.com
-.huabangshou.com
 .huabanimg.com
 .huabanpro.com
 .huabbao.com
@@ -46439,7 +46351,6 @@ xtratime.qcomgeo2.com
 .huafengaw.com
 .huafens.com
 .huafu.com
-.huafuzhi.com
 .huagolf.com
 .huagongkaoyan.com
 .huaguoshan.com
@@ -46624,7 +46535,6 @@ xtratime.qcomgeo2.com
 .huangyuehe.com
 .huangyuhui.net
 .huangyunkun.com
-.huangyusz.space
 .huangzz.xyz
 .huanhaoba.com
 .huanhuanhuishou.com
@@ -46864,7 +46774,6 @@ xtratime.qcomgeo2.com
 .huaxj.net
 .huaxuezoo.com
 .huaxumag.com
-.huaxun-cc.com
 .huaxunbaili.com
 .huaxunholdings.com
 .huayang.net
@@ -47025,7 +46934,6 @@ xtratime.qcomgeo2.com
 .huicheimg.com
 .huichenghuijia.com
 .huichengip.com
-.huichenglawyer.com
 .huichengy.com
 .huichewang.com
 .huichongduo.com
@@ -47091,7 +46999,6 @@ xtratime.qcomgeo2.com
 .huijidata.com
 .huijie.shop
 .huijiegroup.com
-.huijiehi.com
 .huijiewei.com
 .huijimall.com
 .huijing.org
@@ -47218,7 +47125,6 @@ xtratime.qcomgeo2.com
 .huixiaoer.net
 .huixinggroup.com
 .huixingsoft.com
-.huixinjiade.com
 .huixinli.com
 .huixinyiyuan.com
 .huixinyt.com
@@ -47307,7 +47213,6 @@ xtratime.qcomgeo2.com
 .huluxia.net
 .huluzc.com
 .humaiyouxi.com
-.human-horizons.com
 .humanplustech.com
 .humanrights-china.org
 .humanwellcaps.com
@@ -47728,7 +47633,6 @@ xtratime.qcomgeo2.com
 .hxkq.net
 .hxkq.org
 .hxkqyxzz.net
-.hxl88.com
 .hxland.com
 .hxlbc.com
 .hxlbd.com
@@ -47736,12 +47640,10 @@ xtratime.qcomgeo2.com
 .hxlhjt.com
 .hxljjt.com
 .hxlot.com
-.hxlove22s.cc
 .hxlsw.com
 .hxltcj.com
 .hxlxx.com
 .hxm5.com
-.hxmedbot.com
 .hxmeishi.com
 .hxmlyy.com
 .hxmryy.com
@@ -48017,7 +47919,6 @@ xtratime.qcomgeo2.com
 .hyzhcdn.com
 .hyzhihe.com
 .hyznjs.com
-.hyzzjjsb.com
 .hz-alw.com
 .hz-bdqn.com
 .hz-ch.com
@@ -48280,7 +48181,6 @@ xtratime.qcomgeo2.com
 .hzmeizhuo.com
 .hzmest.com
 .hzmetro.com
-.hzmetro.net
 .hzmgdj.com
 .hzmixc.com
 .hzmkdq.com
@@ -48581,7 +48481,6 @@ xtratime.qcomgeo2.com
 .i5zhen.com
 .i66wan.com
 .i6879.com
-.i6z7t5.com
 .i72.com
 .i7car.com
 .i7fh.com
@@ -48594,7 +48493,6 @@ xtratime.qcomgeo2.com
 .i8toys.com
 .i8tq.com
 .i91pv.com
-.i955jr0pk.com
 .i965300.com
 .i987.com
 .i9978.net
@@ -48615,6 +48513,7 @@ xtratime.qcomgeo2.com
 .iaitao.com
 .iaixue.com
 .iajl.org
+.ialicdn.com
 .ialloc.com
 .iamabio.com
 .iambocai.com
@@ -48643,7 +48542,6 @@ xtratime.qcomgeo2.com
 .iapijy.com
 .iapolo.com
 .iappdaily.com
-.iappler.net
 .iapps.im
 .iappsafe.com
 .iappsign.com
@@ -48723,7 +48621,6 @@ xtratime.qcomgeo2.com
 .ibixiaxs.com
 .ibkcn.com
 .ibkstore.com
-.ibl-video.site
 .ibl520.com
 .iblimg.com
 .iblog.ren
@@ -48810,7 +48707,6 @@ xtratime.qcomgeo2.com
 .icbc.co.kr
 .icbc.co.nl
 .icbc.com.au
-.icbc.com.cn
 .icbc.com.es
 .icbc.com.kh
 .icbc.com.kw
@@ -48934,7 +48830,6 @@ xtratime.qcomgeo2.com
 .ichinaenergy.com
 .ichong123.com
 .ichongdao.com
-.ichongjiayuan.com
 .ichongqing.info
 .ichtcm.com
 .ichuanglan.com
@@ -49088,7 +48983,6 @@ xtratime.qcomgeo2.com
 .idazhe.net
 .idbhost.com
 .idc-icp.com
-.idc.cash
 .idc002.com
 .idc021.com
 .idc029.com
@@ -49316,7 +49210,6 @@ xtratime.qcomgeo2.com
 .ifanrx.com
 .ifareast.com
 .ifatrabbit.com
-.ifawj9hvvl.com
 .ifaxin.com
 .ifaxin.org
 .ifconfig.cc
@@ -49372,7 +49265,6 @@ xtratime.qcomgeo2.com
 .iflyrec.com
 .iflyresearch.com
 .iflysec.com
-.iflytck.com
 .iflytek.com
 .iflytektstd.com
 .iflytoy.com
@@ -49472,6 +49364,7 @@ xtratime.qcomgeo2.com
 .iguxuan.com
 .igwfmc.com
 .igwzx.com
+.igxbaidu.net
 .ihacksoft.com
 .ihaibi.com
 .ihaier.com
@@ -49617,7 +49510,6 @@ xtratime.qcomgeo2.com
 .iiyi.com
 .iiyiyi.com
 .ijatv.com
-.ijdhend.com
 .ijh.cc
 .ijheng.com
 .ijia120.com
@@ -49804,7 +49696,6 @@ xtratime.qcomgeo2.com
 .imagiclouds.com
 .imaginde.com
 .imagineadtech.com
-.imags-google.com
 .imaibo.net
 .imaicai.mobi
 .imaijia.com
@@ -49885,7 +49776,6 @@ xtratime.qcomgeo2.com
 .imgcdc.com
 .imgchr.com
 .imgcook.com
-.imgdd.cc
 .imgdianying.com
 .imgdianyingoss.com
 .imge.cc
@@ -49953,7 +49843,6 @@ xtratime.qcomgeo2.com
 .imoeer.com
 .imofan.com
 .imoffice.com
-.imogaoku.com
 .imok.net
 .imok.run
 .imoke.org
@@ -50115,7 +50004,6 @@ xtratime.qcomgeo2.com
 .infinity8ball.com
 .infinitynewtab.com
 .infinitytab.com
-.infistar.cc
 .inflyway.com
 .info-insur.com
 .info-monitor.com
@@ -50223,7 +50111,6 @@ xtratime.qcomgeo2.com
 .inlandschool.com
 .inlaylink.com
 .inlaylink.net
-.inleeo.com
 .inlishui.com
 .inliuzhou.com
 .inluckcalendar.com
@@ -50476,6 +50363,7 @@ xtratime.qcomgeo2.com
 .ip.la
 .ip.plus
 .ip008.com
+.ip138.com
 .ip159.com
 .ip181.com
 .ip192.com
@@ -50542,7 +50430,6 @@ xtratime.qcomgeo2.com
 .ipguishu.com
 .iphonediule.com
 .ipin.com
-.ipinfo.cv
 .ipingyao.com
 .ipinyou.com
 .ipip.net
@@ -50737,7 +50624,6 @@ xtratime.qcomgeo2.com
 .isay365.com
 .isay365.net
 .isayabc.com
-.isbestgame.com
 .iscanchina.com
 .iscrv.com
 .isd.com
@@ -50909,6 +50795,8 @@ xtratime.qcomgeo2.com
 .it985.com
 .it9g.com
 .itab.link
+.itacademy.download.prss.microsoft.com
+.itacademyuat.download.prss.microsoft.com
 .itaconicacid.com
 .itaic.org
 .itailai.com
@@ -50950,7 +50838,6 @@ xtratime.qcomgeo2.com
 .itcm.com
 .itcn.cc
 .itcodemonkey.com
-.itcpm.com
 .itcpn.net
 .itczh.com
 .itdabao.com
@@ -51072,7 +50959,6 @@ xtratime.qcomgeo2.com
 .itrace.cc
 .itravelsaas.com
 .itredu.com
-.itren.com
 .itrid.com
 .itrip.com
 .itripsh.com
@@ -51293,7 +51179,6 @@ xtratime.qcomgeo2.com
 .ixywy.com
 .ixzzcgl.com
 .iy-cd.com
-.iya365.com
 .iyamusic.com
 .iyangxi.com
 .iyaou.com
@@ -51493,7 +51378,6 @@ xtratime.qcomgeo2.com
 .janrain.biz
 .janrainservices.com
 .jansonco.com
-.jansportchina.com
 .japanhr.com
 .japansoufun.com
 .jarczpw.com
@@ -51909,6 +51793,7 @@ xtratime.qcomgeo2.com
 .jectronic.com
 .jedi-games.com
 .jedoo.com
+.jee-cn.com
 .jeeanlean.com
 .jeecg.com
 .jeecg.org
@@ -51942,6 +51827,7 @@ xtratime.qcomgeo2.com
 .jemincare.com
 .jemoic.com
 .jengcloud.com
+.jenno-cn.com
 .jenomc.com
 .jeom.org
 .jeongen.com
@@ -51965,6 +51851,7 @@ xtratime.qcomgeo2.com
 .jet-logistics.com
 .jet-ok.com
 .jetechtool.com
+.jetgroup-cn.com
 .jetgroup-nb.com
 .jethoo.com
 .jethro.fun
@@ -52358,7 +52245,6 @@ xtratime.qcomgeo2.com
 .jiangyan.tv
 .jiangyu.org
 .jiangyunkeji.com
-.jiangyuxj.com
 .jiangzheba.com
 .jiangzhu.online
 .jiangzidushu.com
@@ -52466,7 +52352,6 @@ xtratime.qcomgeo2.com
 .jianzhimao.com
 .jianzhiwangzhan.com
 .jianzhiweike.net
-.jianzhixiaoke.net
 .jianzhiyixin.com
 .jianzhong-edu.com
 .jianzhusheying.com
@@ -52513,7 +52398,6 @@ xtratime.qcomgeo2.com
 .jiaoyumao.com
 .jiaoyundiandongmen.com
 .jiaoyunw.com
-.jiaoyuweixun.com
 .jiaoyuwo.com
 .jiaoyuzhan.net
 .jiapin.com
@@ -52577,7 +52461,6 @@ xtratime.qcomgeo2.com
 .jiayaw.com
 .jiayi56.com
 .jiayin618.com
-.jiayinglive.com
 .jiayougo.com
 .jiayoujsq.com
 .jiayouxueba.com
@@ -52649,9 +52532,7 @@ xtratime.qcomgeo2.com
 .jiechengcloud.com
 .jiechikeji.com
 .jiechuang.com
-.jiechuangmx.com
 .jiedaibao.com
-.jiedaoil.com
 .jiediankeji.com
 .jiefadg.com
 .jiefanglinli.net
@@ -52745,7 +52626,6 @@ xtratime.qcomgeo2.com
 .jieyue.net
 .jieyuechina.com
 .jieyuechina.net
-.jieyunwangluokeji.com
 .jifang360.com
 .jifang365.com
 .jifang369.com
@@ -52842,6 +52722,7 @@ xtratime.qcomgeo2.com
 .jimagroup.com
 .jimakj.com
 .jimay.com
+.jimei-cn.com
 .jimeilm.com
 .jimeisilk.com
 .jimeng.com
@@ -52860,7 +52741,6 @@ xtratime.qcomgeo2.com
 .jimucake.com
 .jimujiazx.com
 .jimuyk.com
-.jimxtc.com
 .jin-huang.net
 .jin-wang.net
 .jin-xiang.com
@@ -53065,12 +52945,10 @@ xtratime.qcomgeo2.com
 .jingweizhichuang.com
 .jingwuhui.com
 .jingwxcx.com
-.jingxi-wl.com
 .jingxi.com
 .jingxi.net
 .jingxiang.work
 .jingxianglawfirm.com
-.jingxiaoling.com
 .jingxinad.com
 .jingxinclass.com
 .jingyakt.com
@@ -53135,7 +53013,6 @@ xtratime.qcomgeo2.com
 .jinjianginns.com
 .jinjiangonline.net
 .jinjiangwater.com
-.jinjiankjjt.com
 .jinjiaomh.com
 .jinjie.tech
 .jinjiedu.com
@@ -53168,7 +53045,6 @@ xtratime.qcomgeo2.com
 .jinlinghotel.com
 .jinlinghotels.com
 .jinlingjiajiao.com
-.jinlingyasuoji.com
 .jinlishenghuo.com
 .jinliufu.net
 .jinliyang.net
@@ -53236,6 +53112,7 @@ xtratime.qcomgeo2.com
 .jinruimedical.com
 .jinruism.com
 .jinrunsoft.com
+.jins-cn.com
 .jinsan168.com
 .jinse.com
 .jinsebook.com
@@ -53385,6 +53262,7 @@ xtratime.qcomgeo2.com
 .jishuzhan.net
 .jisi17.com
 .jissbon.com
+.jisu-cnd.com
 .jisuanke.com
 .jisuanla.com
 .jisuanzt.com
@@ -53724,8 +53602,6 @@ xtratime.qcomgeo2.com
 .jjtravel.com
 .jjttjx.com
 .jjwdz.com
-.jjwer.com
-.jjwlcdn.com
 .jjwli.com
 .jjwsx.com
 .jjwxc.com
@@ -53832,9 +53708,9 @@ xtratime.qcomgeo2.com
 .jlbry.com
 .jlc-3dp.com
 .jlc-bbs.com
-.jlc-bj.com
 .jlc-cad.com
 .jlc-cam.com
+.jlc-cnc.com
 .jlc-code.com
 .jlc-dfm.com
 .jlc-drm.com
@@ -53842,7 +53718,6 @@ xtratime.qcomgeo2.com
 .jlc-erp.com
 .jlc-fpc.com
 .jlc-gw.com
-.jlc-jdgf.com
 .jlc-jh.com
 .jlc-layout.com
 .jlc-pcb.com
@@ -53984,8 +53859,8 @@ xtratime.qcomgeo2.com
 .jmmsn.com
 .jmmuseum.com
 .jmnk300.com
-.jmnofvk.com
 .jmonline.org
+.jmp-cn.com
 .jmp.gd
 .jmqux.com
 .jmqy.com
@@ -54040,7 +53915,6 @@ xtratime.qcomgeo2.com
 .jnec-tencentclb.work
 .jnesc.com
 .jnexpert.com
-.jnfangshui.com
 .jnfx.com
 .jnfxny.com
 .jngcxy.com
@@ -54057,7 +53931,6 @@ xtratime.qcomgeo2.com
 .jnhzxx.com
 .jnjj.com
 .jnjpkj.com
-.jnjuliang.com
 .jnkason.com
 .jnkj.org
 .jnky.com
@@ -54073,7 +53946,6 @@ xtratime.qcomgeo2.com
 .jnpfsoft.com
 .jnpjyy.com
 .jnpuz.com
-.jnqlcc.com
 .jnqzyy.com
 .jnrain.com
 .jnreli.com
@@ -54138,6 +54010,7 @@ xtratime.qcomgeo2.com
 .job910.com
 .job9151.com
 .job916.com
+.jobbaidu.com
 .jobbole.com
 .jobcdp.com
 .jobch263.com
@@ -54190,6 +54063,7 @@ xtratime.qcomgeo2.com
 .joinsuns.com
 .joint-harvest.com
 .jointas.com
+.jointech-cn.com
 .jointekbusiness.com
 .jointforce.com
 .jointown.com
@@ -54208,7 +54082,6 @@ xtratime.qcomgeo2.com
 .jolimark.com
 .jollerge.com
 .jollylifelhq.com
-.jollylighting.com
 .jollyspring.com
 .joloplay.com
 .jomocdn.net
@@ -54293,7 +54166,6 @@ xtratime.qcomgeo2.com
 .joyinvleah.com
 .joyj.com
 .joymeng.com
-.joymeter.com
 .joyncleon.com
 .joynext.com
 .joyochem.com
@@ -54308,7 +54180,6 @@ xtratime.qcomgeo2.com
 .joyson.com
 .joyssl.com
 .joystay.net
-.joysuch.com
 .joysung.com
 .joysunsh.com
 .joytest.org
@@ -54505,6 +54376,7 @@ xtratime.qcomgeo2.com
 .jsase.com
 .jsatcm.com
 .jsb-syleasing.com
+.jsbaidu.com
 .jsballs.com
 .jsbank.org
 .jsbc.com
@@ -55059,7 +54931,6 @@ xtratime.qcomgeo2.com
 .jszs.com
 .jszsgroup.cc
 .jszwpx.com
-.jszxpm.com
 .jszxsw.com
 .jszygp.com
 .jszygs.com
@@ -55117,7 +54988,6 @@ xtratime.qcomgeo2.com
 .jtrobots.com
 .jtso.net
 .jtsp98.com
-.jtti.cc
 .jttv.net
 .jttzsy.com
 .jtv123.com
@@ -55230,7 +55100,6 @@ xtratime.qcomgeo2.com
 .jujoy.com
 .jujumao.com
 .jukan.net
-.juke.xin
 .juke200.com
 .jukebao.com
 .jukejia.com
@@ -55430,6 +55299,7 @@ xtratime.qcomgeo2.com
 .just95.net
 .just998.com
 .justalkcloud.com
+.justar-cn.com
 .justbbs0.com
 .justbilt.com
 .justbon.com
@@ -55561,6 +55431,7 @@ xtratime.qcomgeo2.com
 .jx09.com
 .jx116114.com
 .jx139.com
+.jx163-cname.com
 .jx163.com
 .jx3box.com
 .jx3mogu.com
@@ -55640,7 +55511,6 @@ xtratime.qcomgeo2.com
 .jxiaolan.com
 .jxic.com
 .jximage.com
-.jxinplay.com
 .jxjatv.com
 .jxjdgy.com
 .jxjee.com
@@ -55751,7 +55621,6 @@ xtratime.qcomgeo2.com
 .jxxhsd.com
 .jxxinzhe.com
 .jxxs.net
-.jxyawh.com
 .jxycqy.com
 .jxyczs.com
 .jxydt.com
@@ -55809,7 +55678,6 @@ xtratime.qcomgeo2.com
 .jyfund.com
 .jyfwyun.com
 .jyg-lighting.com
-.jyg4352.cc
 .jygch.com
 .jyglass.net
 .jygo.cc
@@ -55999,7 +55867,6 @@ xtratime.qcomgeo2.com
 .jzxjcf.com
 .jzxs.com
 .jzygczx.com
-.jzyhp.com
 .jzyqyb.com
 .jzyqzypg.com
 .jzyx.com
@@ -56012,14 +55879,12 @@ xtratime.qcomgeo2.com
 .k-dyn.com
 .k-kbox.com
 .k-res.net
-.k-silver.com
 .k.biz
 .k0898.com
 .k0rz3n.com
 .k12.vip
 .k12china.com
 .k12kc.com
-.k12shijuan.com
 .k12zx.com
 .k165.com
 .k166.org
@@ -56373,7 +56238,6 @@ xtratime.qcomgeo2.com
 .kantianqi.net
 .kantsuu.com
 .kantu.com
-.kanv7k.live
 .kanwuye.com
 .kanwz.net
 .kanxiquan.com
@@ -56461,7 +56325,6 @@ xtratime.qcomgeo2.com
 .kasitesoft.com
 .kaslyju.com
 .kaspersky-labs.com
-.kaspersky.com.cn
 .kasscloud.com
 .kate-kanebo.net
 .katvr.com
@@ -56506,7 +56369,6 @@ xtratime.qcomgeo2.com
 .kbrightlaw.com
 .kbscd.net
 .kbscloud.com
-.kbser.com
 .kbsml.com
 .kbspheres.com
 .kbtingdu.com
@@ -56514,7 +56376,6 @@ xtratime.qcomgeo2.com
 .kc-keycool.com
 .kc0011.net
 .kc87.com
-.kcallme.com
 .kcbebank.com
 .kccidc.com
 .kccn.net
@@ -56553,12 +56414,10 @@ xtratime.qcomgeo2.com
 .kdcnu.com
 .kdf.ink
 .kdgcsoft.com
-.kdhaf.com
 .kdhj-edu.net
 .kdige.com
 .kdkefu.com
 .kdlgs.com
-.kdmao.com
 .kdnet.net
 .kdniao.com
 .kdr163.com
@@ -56711,7 +56570,6 @@ xtratime.qcomgeo2.com
 .kelehuyu.com
 .keleqiu.com
 .kelete.com
-.kelexuexi.com
 .keliangtek.com
 .kelibiao.com
 .kelikt.com
@@ -56960,7 +56818,6 @@ xtratime.qcomgeo2.com
 .kiloai.com
 .kimberley-technology.com
 .kimderlite.com
-.kimi-bot.com
 .kimi.ai
 .kimi.com
 .kimi.link
@@ -57019,7 +56876,6 @@ xtratime.qcomgeo2.com
 .kingjee.com
 .kingjin-sh.com
 .kingkaid.com
-.kingkong-corp.com
 .kingland119.com
 .kingleen.net
 .kingliton.com
@@ -57035,6 +56891,7 @@ xtratime.qcomgeo2.com
 .kingnettech.com
 .kingoit.com
 .kingosoft.com
+.kingpower-cn.com
 .kingrack.com
 .kingray-tech.com
 .kingreader.com
@@ -57218,7 +57075,6 @@ xtratime.qcomgeo2.com
 .kkmh.com
 .kkmicro.com
 .kkmm.com
-.kkmmy.com
 .kkmop.com
 .kkong.vip
 .kkrb.net
@@ -57556,6 +57412,7 @@ xtratime.qcomgeo2.com
 .kpzpw.com
 .kpzs.com
 .kpzuan.com
+.kq-cnmia.com
 .kq36.com
 .kq39.com
 .kq520.net
@@ -57675,6 +57532,7 @@ xtratime.qcomgeo2.com
 .ksrmyy.org
 .ksrsy.com
 .ksslxh.com
+.kst-cn.com
 .kst100.com
 .kst365.com
 .kstao.com
@@ -57728,7 +57586,6 @@ xtratime.qcomgeo2.com
 .ktmap.com
 .ktmv.com
 .ktmwan.net
-.ktpark.net
 .ktplay.com
 .ktrcn.com
 .ktrlight.com
@@ -57745,7 +57602,6 @@ xtratime.qcomgeo2.com
 .ktwap.net
 .ktxuexi.com
 .ktyunlianjie.com
-.ktzgame.com
 .ku25.com
 .ku33a.net
 .ku6.com
@@ -57867,6 +57723,7 @@ xtratime.qcomgeo2.com
 .kuaishouzt.com
 .kuaishuru.net
 .kuaisu.com
+.kuaisushu-cnd.com
 .kuaisuyun.com
 .kuaitijian.com
 .kuaitouad.com
@@ -57911,7 +57768,6 @@ xtratime.qcomgeo2.com
 .kuajinzhifu.com
 .kuakao.com
 .kuakao.net
-.kuakeng.com
 .kuaming.com
 .kuandaige.com
 .kuanfans.com
@@ -58010,7 +57866,6 @@ xtratime.qcomgeo2.com
 .kulemi.com
 .kulengvps.com
 .kuletco.com
-.kuleu.com
 .kuli.ren
 .kuli8.com
 .kuliwang.net
@@ -58295,7 +58150,6 @@ xtratime.qcomgeo2.com
 .kyy6.com
 .kyzhpt.com
 .kyzhsw.com
-.kyzhtest.com
 .kyzhwater.com
 .kyzs.com
 .kz.cc
@@ -58443,7 +58297,6 @@ xtratime.qcomgeo2.com
 .laizi.net
 .lajoson.com
 .lakala.com
-.lakecn.com
 .lalaba.com
 .lalavision.com
 .lalawaimai.com
@@ -58743,7 +58596,6 @@ xtratime.qcomgeo2.com
 .laoliang.net
 .laolieren.com
 .laolieren.shop
-.laolijie.com
 .laoliuceping.com
 .laoma.cc
 .laomaoniu.com
@@ -58762,7 +58614,6 @@ xtratime.qcomgeo2.com
 .laoqiange.club
 .laoqianzhuang.com
 .laoren.com
-.laoshannews.com
 .laosiji.com
 .laosunit.com
 .laotiaomao.com
@@ -58802,6 +58653,7 @@ xtratime.qcomgeo2.com
 .larkofficeapp-pre.com
 .larkofficeapp.com
 .larkofficeboe.com
+.larkofficecdn.com
 .larkofficeimg.com
 .larkofficepkg.com
 .larkofficepre.com
@@ -58838,7 +58690,6 @@ xtratime.qcomgeo2.com
 .lattefinance.com
 .lattice.vip
 .laungee.com
-.laupqc.com
 .laurelfilms.com
 .lauyoo.com
 .lavago.com
@@ -58956,6 +58807,11 @@ xtratime.qcomgeo2.com
 .lbyq.com
 .lbysgz.com
 .lbzuo.com
+.lc-cn-e1-shared.com
+.lc-cn-n1-ayaqc.com
+.lc-cn-n1-npxfk.com
+.lc-cn-n1-shared.com
+.lc-cn-n1-thovg.com
 .lc-led.net
 .lc-news.com
 .lc-rc.com
@@ -59003,7 +58859,6 @@ xtratime.qcomgeo2.com
 .lckfb.com
 .lckiss.com
 .lckkc.com
-.lclawyer.net
 .lcloudcdn.com
 .lcmhbl.com
 .lcnichia.com
@@ -59053,7 +58908,6 @@ xtratime.qcomgeo2.com
 .ldb.cc
 .ldbj.com
 .ldbmcs.com
-.ldboost.com
 .ldd.me
 .lddengine.com
 .lddgo.net
@@ -59230,6 +59084,7 @@ xtratime.qcomgeo2.com
 .leeshen.net
 .leesoar.com
 .leesou.com
+.leetcode-cn.com
 .leetcodechina.com
 .leetro.com
 .leeuu.com
@@ -59272,7 +59127,6 @@ xtratime.qcomgeo2.com
 .leidacj.com
 .leigod.com
 .leigodjsq.com
-.leigodtech.com
 .leihetg.com
 .leihuo.net
 .leijue.net
@@ -59400,7 +59254,6 @@ xtratime.qcomgeo2.com
 .lenovoconnect.com
 .lenovoeservice.com
 .lenovofile.com
-.lenovofuturecenter.com
 .lenovogame.com
 .lenovohci.com
 .lenovohuishang.com
@@ -59514,7 +59367,6 @@ xtratime.qcomgeo2.com
 .letwind.com
 .letwx.com
 .leuok.com
-.leux.net
 .levcauto.com
 .levect.com
 .level8cases.com
@@ -59534,6 +59386,7 @@ xtratime.qcomgeo2.com
 .lewenxsw.com
 .lewifi.com
 .lewl88.com
+.lex.download.prss.microsoft.com
 .lexar.com
 .lexed.org
 .lexiaigame.com
@@ -59548,6 +59401,7 @@ xtratime.qcomgeo2.com
 .lexin001.com
 .lexinchina.com
 .lexoncloud.net
+.lexuat.download.prss.microsoft.com
 .lexue-cloud.com
 .lexue.com
 .lexueying.com
@@ -59603,7 +59457,6 @@ xtratime.qcomgeo2.com
 .lfbxw.com
 .lfcharge.com
 .lfcmw.com
-.lfdapengu.com
 .lfdjex.com
 .lfex.com
 .lffloor.com
@@ -59619,7 +59472,6 @@ xtratime.qcomgeo2.com
 .lfqysm.com
 .lfrczp.com
 .lfszk.com
-.lfszxc.com
 .lftdzd.com
 .lfungame.com
 .lfwin.com
@@ -59657,7 +59509,6 @@ xtratime.qcomgeo2.com
 .lgpm.com
 .lgrcbank.com
 .lgshouyou.com
-.lgstatic.com
 .lgtzkg.com
 .lguohe.com
 .lgvf.com
@@ -59701,7 +59552,6 @@ xtratime.qcomgeo2.com
 .lhl.zone
 .lhmj.com
 .lhmp.cc
-.lhndksn.com
 .lhp-cdn-game.online
 .lhp-cdn-update.online
 .lhpharma.com
@@ -59767,7 +59617,6 @@ xtratime.qcomgeo2.com
 .liangrunbio.com
 .liangshunet.com
 .liangtian-tech.com
-.lianguo-tech.com
 .lianguowang.com
 .liangwanjianshe.com
 .liangwei.cc
@@ -59776,7 +59625,6 @@ xtratime.qcomgeo2.com
 .liangyi360.com
 .liangyiyy.com
 .liangyuan.com
-.liangyuji.com
 .liangzhishu.com
 .liangziheikeji.com
 .lianhaikeji.com
@@ -59896,7 +59744,6 @@ xtratime.qcomgeo2.com
 .libssh.com
 .libsys.net
 .libtop.com
-.libtv.com
 .libvideo.com
 .lic-bcbc.com
 .lic-slf-dom.com
@@ -60102,8 +59949,6 @@ xtratime.qcomgeo2.com
 .liketry.com
 .liking.site
 .likingfit.com
-.likli.chat
-.likli.net
 .likuso.com
 .lilacbbs.com
 .lilaigroup.com
@@ -60305,13 +60150,11 @@ xtratime.qcomgeo2.com
 .linkbux.com
 .linkchant.com
 .linkchina.hk
-.linkcircle.net
 .linkcubecloud.net
 .linkdesign.tech
 .linkdialy.com
 .linkeabc.com
 .linkease.com
-.linkease.net
 .linked-f.com
 .linked-reality.com
 .linkedbyx.com
@@ -60355,7 +60198,6 @@ xtratime.qcomgeo2.com
 .linkstec.com
 .linksunet.com
 .linktech.hk
-.linktofur.net
 .linktom.com
 .linktom.net
 .linktree.vip
@@ -60445,7 +60287,6 @@ xtratime.qcomgeo2.com
 .linzihy.com
 .lion1ou.tech
 .lionaka.com
-.liongege.com
 .lionit.net
 .lionkingsoft.com
 .lionmac.com
@@ -60525,7 +60366,6 @@ xtratime.qcomgeo2.com
 .litecoin.ink
 .litecoin.ren
 .litemob.net
-.litemob.vip
 .liteng-industry.com
 .litessl.com
 .lithomaterial.com
@@ -60753,7 +60593,6 @@ xtratime.qcomgeo2.com
 .liyuansz.com
 .liyugang.com
 .liyunde.com
-.liyunol.com
 .liyuplay.com
 .liyx.fun
 .lizaberese.com
@@ -60875,7 +60714,6 @@ xtratime.qcomgeo2.com
 .llinkslaw.com
 .lljsq.net
 .lljyx.com
-.llk.hk
 .llku.com
 .lllcn.com
 .llllx7.com
@@ -60897,6 +60735,7 @@ xtratime.qcomgeo2.com
 .llsun.com
 .lltoken.com
 .lltskb.com
+.llumar-cn.com
 .llwx.net
 .llx168.com
 .llxj119.com
@@ -60906,7 +60745,6 @@ xtratime.qcomgeo2.com
 .llyweb.com
 .llzg.com
 .llzxedu.net
-.lm-dns.com
 .lm263.com
 .lm9999.com
 .lmacc.com
@@ -60923,7 +60761,6 @@ xtratime.qcomgeo2.com
 .lmkzx.com
 .lmlc.com
 .lmlq.com
-.lmm85.com
 .lmnano.com
 .lmnsaas.com
 .lmonkey.com
@@ -61053,7 +60890,6 @@ xtratime.qcomgeo2.com
 .locvps.com
 .locvps.net
 .lodashjs.com
-.lodop.net
 .loexu.com
 .loftcn.com
 .lofter.com
@@ -61291,7 +61127,6 @@ xtratime.qcomgeo2.com
 .lookvin.com
 .loome.net
 .loonapp.com
-.loong1.com
 .loong3d.com
 .loongdriving.com
 .loongnix.com
@@ -61397,7 +61232,6 @@ xtratime.qcomgeo2.com
 .lovgiin.com
 .lovol.com
 .lovology.com
-.lowpowersemi.com
 .loxpo.com
 .loyalvalleycapital.com
 .loyar.com
@@ -61459,7 +61293,6 @@ xtratime.qcomgeo2.com
 .lqzp.com
 .lqzwdj.com
 .lr-amm.com
-.lr16.com
 .lrc99.com
 .lrcb.net
 .lrdcq.com
@@ -61601,7 +61434,6 @@ xtratime.qcomgeo2.com
 .ltd.com
 .ltdcdn.com
 .ltdspot.com
-.ltdzz.com
 .ltfwzs.com
 .ltggc.com
 .ltggzy.com
@@ -61705,7 +61537,6 @@ xtratime.qcomgeo2.com
 .luckyair.net
 .luckychipsmaster.com
 .luckycoffee.com
-.luckycup.com
 .luckyop.com
 .luckyuyin.com
 .luckyxp.net
@@ -61885,7 +61716,6 @@ xtratime.qcomgeo2.com
 .lusongsong.com
 .luspet.com
 .lussac.net
-.lussloop.com
 .luster3ds.com
 .lustervision.com
 .lustre-pharma.com
@@ -61905,7 +61735,6 @@ xtratime.qcomgeo2.com
 .luxemon.com
 .luxiangba.com
 .luxiangdong.com
-.luxiangwu.com
 .luxiangwu.net
 .luxiaoche.com
 .luxichemical.com
@@ -61929,7 +61758,6 @@ xtratime.qcomgeo2.com
 .luyinla.com
 .luyinzhushou.com
 .luyitong.com
-.luyong.com
 .luyor.net
 .luyouqi.com
 .luyouwang.com
@@ -62045,7 +61873,6 @@ xtratime.qcomgeo2.com
 .lvzeep.com
 .lvzheng.com
 .lw0634.net
-.lw5.co
 .lw54.com
 .lwccc.net
 .lwcj.com
@@ -62085,7 +61912,6 @@ xtratime.qcomgeo2.com
 .lx2.cok.elex.com
 .lx2.cok.elexapp.com
 .lx3.cok.elexapp.com
-.lx51ib3szv.cc
 .lx598.com
 .lx688.com
 .lxapk.com
@@ -62134,7 +61960,6 @@ xtratime.qcomgeo2.com
 .lxtuyoo.com
 .lxtuyoogame.com
 .lxtuyou.com
-.lxtx777.com
 .lxway.com
 .lxway.net
 .lxwlcn.com
@@ -62180,7 +62005,6 @@ xtratime.qcomgeo2.com
 .ly39zx.com
 .ly522.com
 .ly6s.com
-.ly870.com
 .ly93.cc
 .lyagyd.com
 .lyangchuanbo.com
@@ -62291,7 +62115,6 @@ xtratime.qcomgeo2.com
 .lypd.com
 .lypdl.com
 .lypower.com
-.lypp-sh.com
 .lypyxx.com
 .lyqckyzz.com
 .lyqgm.com
@@ -62339,7 +62162,6 @@ xtratime.qcomgeo2.com
 .lyy99.com
 .lyyapp.com
 .lyyg.com
-.lyyingbo.com
 .lyyzedu.com
 .lyz810.com
 .lyzaix.com
@@ -62610,7 +62432,6 @@ xtratime.qcomgeo2.com
 .ma5000.com
 .maa.plus
 .maaend.com
-.maafw.com
 .maanhui.com
 .maasdk.com
 .mabangerp.com
@@ -62797,7 +62618,6 @@ xtratime.qcomgeo2.com
 .mailiku.com
 .mailixing.com
 .mailizc.com
-.mailjob.net
 .mailpanda.com
 .mailshanguo.com
 .maimaibao.com
@@ -62939,7 +62759,6 @@ xtratime.qcomgeo2.com
 .man6.org
 .managershare.com
 .manamana.net
-.manbangcredit.com
 .manben.com
 .manbenapi.com
 .manbetxoo.com
@@ -62964,7 +62783,6 @@ xtratime.qcomgeo2.com
 .manewvr.com
 .manfen.net
 .manfenyufa.com
-.manfizz.com
 .manfred-auto.com
 .mangafuna.site
 .mangafuna.xyz
@@ -63334,7 +63152,6 @@ xtratime.qcomgeo2.com
 .mayiangel.com
 .mayicms.com
 .mayihr.com
-.mayihttp.com
 .mayiic.com
 .mayikankan.com
 .mayikt.com
@@ -63366,7 +63183,6 @@ xtratime.qcomgeo2.com
 .mazhizuo.com
 .mazida.com
 .mb-go.com
-.mb518.com
 .mba518.com
 .mbabao.com
 .mbachina.com
@@ -63402,6 +63218,7 @@ xtratime.qcomgeo2.com
 .mblyun.com
 .mbo-china.com
 .mbokee.com
+.mbs.download.prss.microsoft.com
 .mbsifu.com
 .mbti16cc.com
 .mbtics.com
@@ -63555,7 +63372,6 @@ xtratime.qcomgeo2.com
 .me-game.com
 .me-tencent.com
 .me.com
-.me.news
 .me1.ltd
 .me360.com
 .me361.com
@@ -63644,7 +63460,6 @@ xtratime.qcomgeo2.com
 .meetingrj.com
 .meetkb.com
 .meetlawyer.com
-.meetluckin.com
 .meetsite.com
 .meetsocial.com
 .meetsoho.com
@@ -63749,7 +63564,6 @@ xtratime.qcomgeo2.com
 .meijieyizhan.com
 .meijiezaixian.com
 .meijiezaixian.net
-.meijiezongguan.com
 .meijipharma.net
 .meijipower.com
 .meijiu.com
@@ -63939,10 +63753,10 @@ xtratime.qcomgeo2.com
 .meiyujt.net
 .meiyuko.com
 .meiyuwang.com
-.meizgd.com
 .meizhan.com
 .meizhandian.com
 .meizhanggui.cc
+.meizhi-cn.com
 .meizhou.com
 .meizhou.net
 .meizitu.net
@@ -63994,10 +63808,8 @@ xtratime.qcomgeo2.com
 .mengdoc.com
 .mengdoctor.com
 .mengensha.com
-.mengfen.com
 .menggang.com
 .menggaole.com
-.menghailaw.com
 .menghuimengtu.com
 .menghunli.com
 .mengjiagames.com
@@ -64017,7 +63829,6 @@ xtratime.qcomgeo2.com
 .mengso.com
 .mengte.online
 .mengtian.com
-.mengtuoshi.wang
 .mengvlog.com
 .mengxiang.com
 .mengxiangeka.com
@@ -64165,10 +63976,8 @@ xtratime.qcomgeo2.com
 .mfk.com
 .mflady.com
 .mfniu.com
-.mfosunhani.com
 .mfpad.com
 .mfpay.net
-.mfpt8g.com
 .mfqqx.com
 .mfqyw.com
 .mfsj1908.com
@@ -64387,6 +64196,7 @@ xtratime.qcomgeo2.com
 .micro-bridge.com
 .micro-game-client.com
 .micro-x.net
+.microad-cn.com
 .microaiav.com
 .microbeee.com
 .microbell.com
@@ -64395,13 +64205,14 @@ xtratime.qcomgeo2.com
 .microcardio.com
 .microchampion.com
 .microdiag.com
-.microdiode.com
 .microdreams.com
 .microfotos.com
 .microfountain.com
 .micronetpay.com
 .microrui.net
 .microsate.com
+.microsoftonline.com
+.microsoftuwp.com
 .microstarsoft.com
 .microstern.com
 .microtrading.com
@@ -64440,6 +64251,7 @@ xtratime.qcomgeo2.com
 .mideav.com
 .mideazy.com
 .midecopharm.com
+.midi-cn.com
 .midian.com
 .midiclouds.com
 .midifan.com
@@ -64626,7 +64438,6 @@ xtratime.qcomgeo2.com
 .minegoods.com
 .mineharmony.cc
 .minei.com
-.minekuai.com
 .mineplugin.org
 .minerhome.com
 .mineru.net
@@ -64912,7 +64723,6 @@ xtratime.qcomgeo2.com
 .mixiaojin.com
 .mixin.cc
 .mixinshe.com
-.mixjia233.com
 .mixkr.com
 .mixly.org
 .mixmind.com
@@ -65173,7 +64983,6 @@ xtratime.qcomgeo2.com
 .mobartsgame.com
 .mobawan.com
 .mobayx.com
-.mobbananagame.com
 .mobcb.com
 .mobcells.com
 .mobcloud.mobi
@@ -65217,7 +65026,6 @@ xtratime.qcomgeo2.com
 .mocache.com
 .mocafilm.com
 .mocartoon.com
-.mocdn.net
 .mochafengbao.com
 .mochateam.com
 .mochi.website
@@ -65228,7 +65036,6 @@ xtratime.qcomgeo2.com
 .mocn.cc
 .moco-mall.com
 .mocreak.com
-.moctory.com
 .mocusez.site
 .mocuz.com
 .modaiyun.com
@@ -65489,7 +65296,6 @@ xtratime.qcomgeo2.com
 .mooyy.com
 .mop.com
 .mopaas.com
-.mopaigame.com
 .mopcn.com
 .mopei8.com
 .moper.me
@@ -65560,7 +65366,6 @@ xtratime.qcomgeo2.com
 .moshengliang.com
 .moshou.com
 .moshuai.cc
-.moshuiai.com
 .mosoga.net
 .mossimo.net
 .mossle.com
@@ -65601,7 +65406,6 @@ xtratime.qcomgeo2.com
 .mousycoder.com
 .moutaichina.com
 .mova-tech.com
-.movan.tech
 .movcam.com
 .movebroad.com
 .movelaser.com
@@ -65640,7 +65444,6 @@ xtratime.qcomgeo2.com
 .mozhan.com
 .mozhedun.com
 .mozhenhau.com
-.mozhenzhen.com
 .mozichina.com
 .mozigu.net
 .mozillazg.com
@@ -65664,6 +65467,9 @@ xtratime.qcomgeo2.com
 .mphdx.com
 .mpiano.com
 .mpmc-china.com
+.mpnbenefits.download.prss.microsoft.com
+.mpnbenefitsrtl.download.prss.microsoft.com
+.mpnbenefitsrtluat.download.prss.microsoft.com
 .mpoa.vip
 .mpopkart.com
 .mps.live
@@ -65743,10 +65549,12 @@ xtratime.qcomgeo2.com
 .msd-facing.com
 .msddp.com
 .msdkpass.com
+.msdn.download.prss.microsoft.com
 .msdnwogaosuni.com
 .msdnxitong.com
 .msdpmarathon.com
 .msdprc.com
+.msdprod-ad.download.prss.microsoft.com
 .msecnd.net
 .msfpay.com
 .msftonlinelab.com
@@ -65779,6 +65587,7 @@ xtratime.qcomgeo2.com
 .msolok.com
 .mspace.cc
 .mspharm.com
+.msproduct.download.prss.microsoft.com
 .msstatic.com
 .mst-jc.com
 .mstatik.com
@@ -65899,7 +65708,6 @@ xtratime.qcomgeo2.com
 .mudu.tv
 .muduhs.com
 .muevcg.com
-.mufeikeji.com
 .mufengyue.com
 .muftc.com
 .muge.info
@@ -65926,7 +65734,6 @@ xtratime.qcomgeo2.com
 .mulanlake.com
 .mulazim.com
 .mulightapp.com
-.mulingyuer.com
 .mulinsen.com
 .mulinyun.com
 .multi-parking.com
@@ -65949,7 +65756,6 @@ xtratime.qcomgeo2.com
 .muomou.com
 .mupao.com
 .mupceet.com
-.muptool.com
 .muqianyun.com
 .muquan.com
 .muquan.net
@@ -66024,7 +65830,6 @@ xtratime.qcomgeo2.com
 .muzisoft.com
 .muziyueqiu.com
 .muzuhui.com
-.mv8.net
 .mvad.com
 .mvashanghai.org
 .mvhere.com
@@ -66157,6 +65962,7 @@ xtratime.qcomgeo2.com
 .myagric.com
 .myaijarvis.com
 .myaiwecom.com
+.myalicdn.com
 .myalirtc.com
 .myallvalue.com
 .myang.xyz
@@ -66183,7 +65989,6 @@ xtratime.qcomgeo2.com
 .mycaidan.com
 .mycaigou.com
 .mycaijing.com
-.mycall.click
 .mycar58.com
 .mycaraok.com
 .mycarbar.com
@@ -66316,7 +66121,6 @@ xtratime.qcomgeo2.com
 .mykscdn.com
 .mykuaidi.com
 .mykuaiji.com
-.mykunguan.net
 .mylbabao.com
 .mylguoji.com
 .mylhh.com
@@ -66435,7 +66239,6 @@ xtratime.qcomgeo2.com
 .mytanwan.com
 .mytaofun.com
 .mytencentes.com
-.mytentv.com
 .mythbird.com
 .mythcall.com
 .mythcare.com
@@ -66458,8 +66261,8 @@ xtratime.qcomgeo2.com
 .myunke.com
 .myunlu.com
 .myusmile.online
-.myviewcloud.com
 .myvipsalon.com
+.myvs.download.prss.microsoft.com
 .myvsoncloud.com
 .mywakao.com
 .mywaymeta.com
@@ -66495,7 +66298,6 @@ xtratime.qcomgeo2.com
 .mz52.com
 .mz6.net
 .mz99.com
-.mzbcars.com
 .mzbei.com
 .mzbkw.com
 .mzboss.com
@@ -66582,13 +66384,13 @@ xtratime.qcomgeo2.com
 .nadianshi.com
 .nadioutdoor.com
 .nadu8.com
+.naec-cn.com
 .naeeo.com
 .naeraxitang.com
 .nagagame.net
 .nagain.com
 .nagcloudcs.com
 .nagezan.net
-.nagi.fun
 .nahuayuan.com
 .nahuiyi.com
 .nahuo8.com
@@ -66615,7 +66417,6 @@ xtratime.qcomgeo2.com
 .naiping.net
 .naisuanbeng.com
 .naitang.com
-.naitanghuyu.com
 .naitta.com
 .naiveadmin.com
 .naiveblue.com
@@ -66712,7 +66513,6 @@ xtratime.qcomgeo2.com
 .nanjingyinuo.com
 .nanjixiong.com
 .nanjtb.com
-.nanjyiyun.com
 .nankaimba.org
 .nanlew.com
 .nanlingwater.com
@@ -66730,7 +66530,6 @@ xtratime.qcomgeo2.com
 .nanningxiaoou.com
 .nanningyouhua.com
 .nannjlnk.com
-.nano-trix.com
 .nanobody-biolab.com
 .nanochrom.com
 .nanocorechip.com
@@ -66834,6 +66633,7 @@ xtratime.qcomgeo2.com
 .natywish.com
 .nauac.com
 .naupd.com
+.nav-cn.com
 .navchina.com
 .navgnss.com
 .navigastar.com
@@ -67180,6 +66980,7 @@ xtratime.qcomgeo2.com
 .nercdtv.org
 .nercel.com
 .nerin.com
+.nero-cn.com
 .nerocats.com
 .nerochat.com
 .nerve-corp.com
@@ -67288,7 +67089,6 @@ xtratime.qcomgeo2.com
 .newansha.com
 .newapi.com
 .newaq.com
-.newasiaman.com
 .newasp.com
 .newasp.net
 .newayz.com
@@ -67375,6 +67175,7 @@ xtratime.qcomgeo2.com
 .newskj.com
 .newskj.org
 .newskyunion.com
+.newsletter-cn.com
 .newsletter-nespresso.com
 .newslqy.com
 .newsmth.com
@@ -67424,7 +67225,6 @@ xtratime.qcomgeo2.com
 .nexanl.com
 .nexaparty.com
 .nexmoe.com
-.nexprint.com
 .next-bei.com
 .next-playground.com
 .nextclass.club
@@ -67537,7 +67337,6 @@ xtratime.qcomgeo2.com
 .nhfyyy.com
 .nhganggeban.com
 .nhhongyi.com
-.nhjdixj.com
 .nhjjlt.com
 .nhkaiyang.com
 .nhkeysu.com
@@ -67547,7 +67346,6 @@ xtratime.qcomgeo2.com
 .nhnst.com
 .nhooo.com
 .nhspd.com
-.nht5dbh.cc
 .nhwa-group.com
 .nhygkj.com
 .nhzb.com
@@ -67556,7 +67354,6 @@ xtratime.qcomgeo2.com
 .nhzs.com
 .ni8.com
 .ni93.com
-.nia-teams.com
 .nianchu.net
 .nianhuawan.com
 .niankawang.com
@@ -67622,7 +67419,6 @@ xtratime.qcomgeo2.com
 .niegobrand.com
 .niegoweb.com
 .nielsenccdata.tv
-.niendorf-piano.com
 .nies.org
 .niexiaotao.com
 .nieyou.com
@@ -67653,6 +67449,7 @@ xtratime.qcomgeo2.com
 .nikkon-china.com
 .nilai.com
 .nileloan.com
+.nim-lang-cn.org
 .nimitzvac.com
 .nimolife.com
 .nindeli.com
@@ -67698,7 +67495,6 @@ xtratime.qcomgeo2.com
 .ningzhi.net
 .ningzhishidai.com
 .ningzhitec.com
-.niniyumaoyi.com
 .ninjacn.com
 .ninjadq.com
 .nint.com
@@ -67716,6 +67512,7 @@ xtratime.qcomgeo2.com
 .nishuoa.com
 .nissmi.com
 .nitaitag.com
+.nittoseiki-cn.com
 .niu-tu.com
 .niu.com
 .niua.com
@@ -67886,7 +67683,6 @@ xtratime.qcomgeo2.com
 .njdftl.com
 .njdfwb.com
 .njdfzg.com
-.njdiantangzs.com
 .njdianyong.com
 .njdndz.com
 .njdnjt.com
@@ -68556,7 +68352,6 @@ xtratime.qcomgeo2.com
 .nnpml.com
 .nnpnzx.com
 .nnpp.vip
-.nnpurapple.com
 .nnqh.net
 .nnqianfan.com
 .nnqmjy.com
@@ -68844,6 +68639,7 @@ xtratime.qcomgeo2.com
 .novots.com
 .novtecgroup.com
 .novtium.com
+.now-cn.net
 .nowapi.com
 .nowchip.com
 .nowcndns.com
@@ -68892,7 +68688,6 @@ xtratime.qcomgeo2.com
 .npxsw.com
 .npz.com
 .nq6.com
-.nq6jitu4y.com
 .nq8.net
 .nqctek.com
 .nqez.com
@@ -68978,7 +68773,6 @@ xtratime.qcomgeo2.com
 .nswyun.com
 .nswzs.com
 .nsxdns.com
-.nsxdns.net
 .nsxww.com
 .nsydt.com
 .nsynu.com
@@ -69063,7 +68857,6 @@ xtratime.qcomgeo2.com
 .nuanshi100.com
 .nuantingapp.com
 .nuantong8.com
-.nuanxinhm.com
 .nuanyuehanxing.com
 .nubb.com
 .nubia.cc
@@ -69195,7 +68988,6 @@ xtratime.qcomgeo2.com
 .nxnmedia.com
 .nxnresearch.com
 .nxny.com
-.nxog.fun
 .nxpta.com
 .nxrmyy.com
 .nxrrvmy.com
@@ -69226,6 +69018,7 @@ xtratime.qcomgeo2.com
 .nyanket.com
 .nyat.app
 .nybai.com
+.nybaidu.net
 .nybw.net
 .nyckidsclub.com
 .nyd7y.com
@@ -69324,6 +69117,7 @@ xtratime.qcomgeo2.com
 .oameibang.com
 .oaooa.com
 .oaqi.com
+.oascentral.sina.com.hk
 .oasesalliance.com
 .oasistry.com
 .oatenglish.com
@@ -69432,11 +69226,12 @@ xtratime.qcomgeo2.com
 .oejournal.org
 .oelove.com
 .oemao.com
-.oemdss.com
 .oemhouse.com
 .oemnew.com
 .oempromo.com
 .oemresource.com
+.oemsoc.download.prss.microsoft.com
+.oemsocuat.download.prss.microsoft.com
 .oemssl.cn.cdn.cloudflare.net
 .oemxitong.com
 .oend.net
@@ -69455,6 +69250,7 @@ xtratime.qcomgeo2.com
 .offerpluscn.com
 .offersloc.com
 .offerstrack.net
+.office-cn.net
 .office.com
 .office.net
 .office365.com
@@ -69464,7 +69260,10 @@ xtratime.qcomgeo2.com
 .officeaid02.com
 .officebai.com
 .officebay.net
+.officecdn.microsoft.com
 .officectrl.com
+.officemkt.download.prss.microsoft.com
+.officemktuat.download.prss.microsoft.com
 .offices163.com
 .officese.com
 .officesoftcn.com
@@ -69490,7 +69289,6 @@ xtratime.qcomgeo2.com
 .oh100.com
 .oh4k.com
 .ohausyt.com
-.ohdnhxj.com
 .ohedu.net
 .ohipic.com
 .ohltjt.com
@@ -69686,6 +69484,7 @@ xtratime.qcomgeo2.com
 .omso2o.com
 .omycar.cc
 .on-sun.com
+.onaliyun.com
 .oncanyin.com
 .onccc.com
 .oncdp.com
@@ -69744,7 +69543,6 @@ xtratime.qcomgeo2.com
 .onescorpion.com
 .onesec.net
 .oneself.icu
-.onesetapp.com
 .oneshao.com
 .onesight.com
 .onespacechina.com
@@ -69775,6 +69573,7 @@ xtratime.qcomgeo2.com
 .onfun.net
 .ongoalconveying.com
 .onijiang.com
+.onishi-cn.com
 .onixhiend.com
 .onjobedu.com
 .onkocares.com
@@ -69954,7 +69753,6 @@ xtratime.qcomgeo2.com
 .opfibre.com
 .opgw-oppc.com
 .opinstallinit.com
-.opinstallres.com
 .opjmw1.ren
 .opkjh.com
 .oplay.net
@@ -70034,7 +69832,6 @@ xtratime.qcomgeo2.com
 .orbitmes.com
 .orbrand.com
 .orcadt.com
-.orcaterm.com
 .orchome.com
 .orcode.com
 .ordchaos.com
@@ -70159,6 +69956,8 @@ xtratime.qcomgeo2.com
 .ospp.com
 .osr-tech.com
 .osredm.com
+.osrelease.download.prss.microsoft.com
+.oss-cn-beijing-aliyuncs.com
 .oss.link
 .osslan.com
 .osuxrq.com
@@ -70216,7 +70015,6 @@ xtratime.qcomgeo2.com
 .oulgp.com
 .ouliangpyc.com
 .ouliwang.com
-.ouliyahk.com
 .ouluwind.com
 .ouluyun.com
 .oulvnet.com
@@ -70509,11 +70307,9 @@ xtratime.qcomgeo2.com
 .paihb.com
 .paihotels.cc
 .paihuisy.com
-.paijitang.com
 .paikew.com
 .paiky.com
 .paiky.net
-.pailedi.com
 .pailitao.com
 .pailixiang.com
 .paimaprint.com
@@ -70603,6 +70399,7 @@ xtratime.qcomgeo2.com
 .pandax.wiki
 .pandolia.net
 .panduoduo.net
+.panel-cn.com
 .pangbu.com
 .pangcheng.com
 .pangdago.com
@@ -70689,7 +70486,6 @@ xtratime.qcomgeo2.com
 .panyuwater.com
 .paodoo.com
 .paojiao.com
-.paojiaoyun.com
 .paoka.com
 .paokucloud.com
 .paolanhuanbao.com
@@ -70964,7 +70760,6 @@ xtratime.qcomgeo2.com
 .pdfzj.com
 .pdgohome.com
 .pdgzf.com
-.pdhnx.com
 .pdhr.com
 .pdidc.com
 .pdie-expo.com
@@ -71020,7 +70815,6 @@ xtratime.qcomgeo2.com
 .peer.as
 .peerkennel.com
 .pegbiocq.com
-.peidiannao.com
 .peidibrand.com
 .peidu.com
 .peihao.space
@@ -71067,7 +70861,6 @@ xtratime.qcomgeo2.com
 .pelorseating.com
 .pemap.com
 .pemch.com
-.pen88.com
 .penavicoxm.com
 .pending-renewal-domain.com
 .pengbaoxuan.com
@@ -71232,7 +71025,6 @@ xtratime.qcomgeo2.com
 .phb01.com
 .phb123.com
 .phedu.net
-.pheicloud.com
 .phemu.net
 .phenom-sem.com
 .phet.fan
@@ -71315,7 +71107,6 @@ xtratime.qcomgeo2.com
 .phpyun.com
 .phqjsw.com
 .phsb.com
-.phyplusinc.com
 .physicalclub.com
 .physike.com
 .physoe.com
@@ -71367,6 +71158,7 @@ xtratime.qcomgeo2.com
 .piaozone.com
 .piasy.com
 .piaviation.com
+.pic-cname.cc
 .pic-png.com
 .pic16.com
 .pic21.com
@@ -71455,7 +71247,6 @@ xtratime.qcomgeo2.com
 .ping-jia.net
 .ping99.com
 .pingan.com
-.pingan.com.cn
 .pingan.com.hk
 .pingancdn.com
 .pinganfang.com
@@ -71476,7 +71267,6 @@ xtratime.qcomgeo2.com
 .pingevip.com
 .pingfangx.com
 .pingfanli.com
-.pingfanxt.com
 .pinggao.com
 .pinggaogroup.com
 .pinggu.com
@@ -71485,6 +71275,7 @@ xtratime.qcomgeo2.com
 .pingguodj.com
 .pingguolv.com
 .pinghe.com
+.pinghui-cn.com
 .pingjiata.com
 .pingmudiy.com
 .pingnanlearning.com
@@ -71688,15 +71479,18 @@ xtratime.qcomgeo2.com
 .plantname.xyz
 .plantnutrifert.org
 .plantower.com
+.plas-cn.com
 .plasdata.com
 .plastics-machinery-equipment.com
 .plasway.com
 .plateno.cc
 .plateno.com
 .platenogroup.com
+.platform-cn.com
 .platform.dell.com
 .platinum-traveller.com
 .platinumchina.com
+.play-analytics.com
 .play.craft.moe
 .play68.com
 .play700.com
@@ -71728,6 +71522,7 @@ xtratime.qcomgeo2.com
 .plcloud.com
 .plctlab.com
 .plentypolymer.com
+.plesk-cn.com
 .plex2.com
 .plexpt.com
 .plfrog.com
@@ -71736,7 +71531,6 @@ xtratime.qcomgeo2.com
 .plob.org
 .plopco.com
 .plottersyservicioshdz.com
-.plovercrest.com
 .plsbd.com
 .plsdeyy.com
 .plsfybjy.com
@@ -71821,7 +71615,6 @@ xtratime.qcomgeo2.com
 .pnzpw.com
 .pnzxyy.com
 .po.co
-.po1c0tw4b2.com
 .po7ryumvkx34.com
 .pobaby.net
 .pobasoft.com
@@ -71891,6 +71684,7 @@ xtratime.qcomgeo2.com
 .ponley.com
 .pontite.com
 .pony.ai
+.ponyai-cn.com
 .ponycool.com
 .ponyemu.com
 .ponyfk.com
@@ -72136,7 +71930,6 @@ xtratime.qcomgeo2.com
 .ppwang.com
 .ppwenda.com
 .ppwfa.com
-.ppwfund.com
 .ppwow.cc
 .ppwwyyxx.com
 .ppx520.com
@@ -72167,6 +71960,7 @@ xtratime.qcomgeo2.com
 .pr027.com
 .pr0771.com
 .pradabao.com
+.pratic-cnc.com
 .prayaya.com
 .prayaya.net
 .prayaya.org
@@ -72184,6 +71978,7 @@ xtratime.qcomgeo2.com
 .prestodb-china.com
 .prestolite-bj.com
 .prettech.com
+.prfc-cn.com
 .prfog.com
 .prhljt.com
 .pricl.com
@@ -72227,6 +72022,7 @@ xtratime.qcomgeo2.com
 .programfan.com
 .programmercarl.com
 .programschool.com
+.progress-cn.com
 .progressingeography.com
 .project-oa.com
 .project-snow.com
@@ -72246,6 +72042,7 @@ xtratime.qcomgeo2.com
 .proquest.com
 .pros-view.com
 .prositsole.com
+.prostar-cn.com
 .protect-file.com
 .protong.com
 .protontechcn.com
@@ -72446,7 +72243,6 @@ xtratime.qcomgeo2.com
 .pupuapi.com
 .pupufz.com
 .pupugo.com
-.pupumall.cc
 .pupumall.com
 .pupumall.net
 .pupurazzi.com
@@ -72463,7 +72259,6 @@ xtratime.qcomgeo2.com
 .puresys.net
 .purewhite.io
 .purified-group.com
-.purimagbead.com
 .puritysilvers.store
 .puronglong.com
 .purplehi.com
@@ -72645,7 +72440,6 @@ xtratime.qcomgeo2.com
 .pzhsz.com
 .pzhwater.com
 .pzhwyw.com
-.pziqna.net
 .pzjdimg.com
 .pzjiadian.com
 .pzlink.com
@@ -72775,7 +72569,6 @@ xtratime.qcomgeo2.com
 .qcloudwaf.com
 .qcloudwzgj.com
 .qcloudzygj.com
-.qcly.com
 .qcly.love
 .qcly.xyz
 .qcmoe.com
@@ -73030,7 +72823,6 @@ xtratime.qcomgeo2.com
 .qh24.com
 .qh4321.com
 .qh6bc.com
-.qh7ptb6mc.com
 .qhangyun.com
 .qhass.org
 .qhball.com
@@ -73295,6 +73087,7 @@ xtratime.qcomgeo2.com
 .qianzhou.shop
 .qianzhu8.com
 .qianzhuvisa.com
+.qiao-cn.com
 .qiaobo.net
 .qiaobocnc.com
 .qiaobuqiao.com
@@ -73423,9 +73216,7 @@ xtratime.qcomgeo2.com
 .qifeng-safety.com
 .qifeng.com
 .qifenxiao.com
-.qifu.com
 .qifu.me
-.qifu.tech
 .qifuip.com
 .qigonggate.com
 .qigongworld.net
@@ -73664,12 +73455,10 @@ xtratime.qcomgeo2.com
 .qingshigame.com
 .qingshou.online
 .qingshow.net
-.qingshuimengw.com
 .qingshuo.com
 .qingshuxuetang.com
 .qingsongchou.com
 .qingsongjituan.com
-.qingsongjkkj.com
 .qingsonngxx.com
 .qingstor.com
 .qingtaoke.com
@@ -73779,7 +73568,6 @@ xtratime.qcomgeo2.com
 .qinzidna.com
 .qionghi.com
 .qiongming.com
-.qiongshu.net
 .qiow.net
 .qipai.com
 .qipai007.com
@@ -74052,7 +73840,6 @@ xtratime.qcomgeo2.com
 .qll-times.com
 .qlmec.com
 .qlmf.com
-.qlogo.cn
 .qlotc.net
 .qlrc.com
 .qlrc114.com
@@ -74147,7 +73934,6 @@ xtratime.qcomgeo2.com
 .qnzyy.com
 .qoder.ai
 .qoder.com
-.qoder.sh
 .qolai.com
 .qooboo.com
 .qoocc.com
@@ -74169,12 +73955,10 @@ xtratime.qcomgeo2.com
 .qpgame.com
 .qpgczx.com
 .qphospital.com
-.qpic.cn
 .qpjylm.com
 .qpkaifa.com
 .qplus.com
 .qplusstatic.com
-.qpmcn.com
 .qpoc.com
 .qpstar.com
 .qpwater.com
@@ -74190,8 +73974,6 @@ xtratime.qcomgeo2.com
 .qq.md
 .qq.net
 .qq.travel
-.qq.wang
-.qq.xn--fiqs8s
 .qq.zone
 .qq11999.com
 .qq123.xin
@@ -74331,7 +74113,6 @@ xtratime.qcomgeo2.com
 .qqwmly.com
 .qqwwr.com
 .qqwys.net
-.qqx.me
 .qqxmail.com
 .qqxs.la
 .qqxsnew.net
@@ -74415,7 +74196,6 @@ xtratime.qcomgeo2.com
 .qsw.la
 .qswk.com
 .qswnet.com
-.qswpt.com
 .qsxiaoshuo.com
 .qsxiu.com
 .qsxuke.com
@@ -74947,7 +74727,6 @@ xtratime.qcomgeo2.com
 .quotationi.com
 .qupeiyin.com
 .qupingce.com
-.qupu258.com
 .quqi.com
 .quqike.com
 .quqingting.com
@@ -74988,7 +74767,6 @@ xtratime.qcomgeo2.com
 .quxds.com
 .quxianchang.com
 .quxiang.work
-.quxianzhan.com
 .quxianzhuan.com
 .quxiaxia.com
 .quxingdong.com
@@ -75293,7 +75071,6 @@ xtratime.qcomgeo2.com
 .qzxdianzi.com
 .qzxkeji.com
 .qzxx.com
-.qzy.xyz
 .qzyckhzx.com
 .qzynhhmm.com
 .qzyonyou.com
@@ -75313,8 +75090,8 @@ xtratime.qcomgeo2.com
 .qzzyyy.com
 .r-china.net
 .r-tms.net
+.r.bing.com
 .r.biz
-.r11cc.com
 .r12345.com
 .r147emh.com
 .r1y.com
@@ -75353,7 +75130,6 @@ xtratime.qcomgeo2.com
 .radar-ev.com
 .radiate-electronics.com
 .radida.com
-.radilush.com
 .radio1964.com
 .radio366.com
 .radiotj.com
@@ -75362,6 +75138,7 @@ xtratime.qcomgeo2.com
 .radleybagssaleuk.org
 .rafflesmedicalchina.com
 .ragdgs.com
+.rahisystems-cn.com
 .raidc.com
 .rail-metro.com
 .rail-transit.com
@@ -75578,6 +75355,7 @@ xtratime.qcomgeo2.com
 .rcz.cc
 .rczp.org
 .rczx.com
+.rd-cn.com
 .rd-game.com
 .rd351.com
 .rdacs.com
@@ -75691,7 +75469,6 @@ xtratime.qcomgeo2.com
 .recoye.com
 .recuvachina.com
 .recycle366.com
-.red-apple.net
 .red-yellow.net
 .redacted.ch
 .redatoms.com
@@ -75768,6 +75545,7 @@ xtratime.qcomgeo2.com
 .regal-raptor.com
 .regenchem.com
 .regexlab.com
+.regexr-cn.com
 .reglogo.net
 .regltd.com
 .regtm.com
@@ -75809,7 +75587,6 @@ xtratime.qcomgeo2.com
 .remixai.com
 .remixicon.com
 .remo-ai.com
-.remo.video
 .remodelife.com
 .remotcon.mobi
 .remoteaps.com
@@ -75835,6 +75612,7 @@ xtratime.qcomgeo2.com
 .renegade-project.org
 .renelgroup.net
 .renergy-me.com
+.renew-cn.com
 .renfei.net
 .renfutm.com
 .renguokeji.com
@@ -75931,7 +75709,6 @@ xtratime.qcomgeo2.com
 .resemi.com
 .reservehemu.com
 .resheji.com
-.reshg.com
 .resistor.today
 .resnics.com
 .resona-wujl.com
@@ -75991,7 +75768,6 @@ xtratime.qcomgeo2.com
 .rfk.com
 .rfmwave.com
 .rfthunder.com
-.rfwdz.com
 .rfylyp.com
 .rg-marathon.com
 .rg-pharma.com
@@ -76045,7 +75821,6 @@ xtratime.qcomgeo2.com
 .ribaocdn.com
 .ribencun.com
 .ribenguwan.com
-.ribenming.com
 .ribio.com
 .ribolia.com
 .ricequant.com
@@ -76139,7 +75914,6 @@ xtratime.qcomgeo2.com
 .ritaojiang.com
 .ritaomeng.com
 .ritarpower.com
-.riukai.com
 .rivalsa.net
 .rivergame.net
 .riverinepm.com
@@ -76165,6 +75939,7 @@ xtratime.qcomgeo2.com
 .rizhiyi.com
 .rizhuti.com
 .rj.link
+.rj.m.taobao.co
 .rj668.com
 .rjaaa.com
 .rjdownd.com
@@ -76200,7 +75975,6 @@ xtratime.qcomgeo2.com
 .rkddzda.com
 .rkeji.com
 .rkgaming.com
-.rkgamingstore.com
 .rkkgyy.com
 .rklive888.com
 .rksec.com
@@ -76256,7 +76030,6 @@ xtratime.qcomgeo2.com
 .rnhy.net
 .rnmachine.com
 .rnote.com
-.ro1029mango.com
 .ro50.com
 .road-group.com
 .roaderp.com
@@ -76289,6 +76062,7 @@ xtratime.qcomgeo2.com
 .robotphoenix.com
 .robotplaces.com
 .roboxx.ltd
+.roc-cnc.com
 .roca026.com
 .rocaircraft.com
 .rocar.net
@@ -76296,7 +76070,6 @@ xtratime.qcomgeo2.com
 .rock-chips.com
 .rockbrain.net
 .rockbundartmuseum.org
-.rockchips.net
 .rockdata.net
 .rockemb.com
 .rockerfm.com
@@ -76313,7 +76086,6 @@ xtratime.qcomgeo2.com
 .rockyglass.com
 .roclee.com
 .rocoswatch.com
-.rocrp.net
 .roffar.com
 .roguelike.com
 .rohm-chip.com
@@ -76453,7 +76225,6 @@ xtratime.qcomgeo2.com
 .rotora-china.com
 .rotorgroup.com
 .rouding.com
-.roudns.com
 .rouexdmv.com
 .roujiaosuo.com
 .roukabz.com
@@ -76483,6 +76254,7 @@ xtratime.qcomgeo2.com
 .roywang.com
 .rp-field.com
 .rp-pet.com
+.rpa-cn.com
 .rpaii.com
 .rpfieldcdn.com
 .rpg99.com
@@ -76559,8 +76331,7 @@ xtratime.qcomgeo2.com
 .rskjx.com
 .rsl.cc
 .rslg-china.com
-.rsmods.cc
-.rsmods.net
+.rsm.download.prss.microsoft.com
 .rsnschina.com
 .rsplcdcs.com
 .rspwj.com
@@ -76846,7 +76617,6 @@ xtratime.qcomgeo2.com
 .ruokuai.com
 .ruonei.com
 .ruons.com
-.ruoshijinshi.com
 .ruoshui.com
 .ruosoft.com
 .ruoxia.com
@@ -76996,6 +76766,7 @@ xtratime.qcomgeo2.com
 .s-captcha-r1.com
 .s-famed.com
 .s-jl.com
+.s-microsoft.com
 .s-ns.com
 .s-pia.org
 .s-reader.com
@@ -77049,7 +76820,6 @@ xtratime.qcomgeo2.com
 .saaas.com
 .saagasports.com
 .saasddos.com
-.saasfz.com
 .saaslb.com
 .saasops.tech
 .saasruanjian.com
@@ -77209,7 +76979,6 @@ xtratime.qcomgeo2.com
 .sanabuy.com
 .sanaemio.com
 .sanan-e.com
-.sanan-semiconductor.com
 .sananyiliao.com
 .sanau.com
 .sanbaiyun.com
@@ -77472,7 +77241,6 @@ xtratime.qcomgeo2.com
 .sbsjk.com
 .sbt-sh.com
 .sbt56.com
-.sbtia.com
 .sbtibose.com
 .sbtjt.com
 .sbtzy.net
@@ -77511,6 +77279,7 @@ xtratime.qcomgeo2.com
 .scansmt.com
 .scanv.com
 .scarbbs.com
+.scarclinic-cn.com
 .scardtech.com
 .scatc.net
 .scavc.com
@@ -77810,6 +77579,7 @@ xtratime.qcomgeo2.com
 .sckje.com
 .sckrskj.com
 .sckxjd.com
+.scl-cn.com
 .sclanchen.com
 .sclf.org
 .scll.cc
@@ -78359,7 +78129,6 @@ xtratime.qcomgeo2.com
 .sdtlpm.com
 .sdtlyyjt.com
 .sdtryyjt.com
-.sdtsdt.net
 .sdtwxx.com
 .sdtxmq.com
 .sdtylq.net
@@ -78386,6 +78155,7 @@ xtratime.qcomgeo2.com
 .sdwtd.com
 .sdwtqx.com
 .sdwtyy.com
+.sdx.microsoft.com
 .sdxawy.com
 .sdxgty.com
 .sdxhce.com
@@ -78549,7 +78319,6 @@ xtratime.qcomgeo2.com
 .secutimes.com
 .secwk.com
 .secxun.com
-.seczure.com
 .seducix.com
 .see-far.com
 .see-source.com
@@ -78703,7 +78472,6 @@ xtratime.qcomgeo2.com
 .senra.me
 .sense-hk.com
 .senseagro.com
-.senseavatar.com
 .senselock.com
 .senseluxury.com
 .senser.group
@@ -78799,6 +78567,7 @@ xtratime.qcomgeo2.com
 .sewise.com
 .sexytea2013.com
 .seyoo.net
+.seyuma-cn.com
 .sf-airlines.com
 .sf-auto.com
 .sf-bearing.com
@@ -78822,7 +78591,6 @@ xtratime.qcomgeo2.com
 .sf024.com
 .sf2021.com
 .sf7.net
-.sf701.com
 .sf888.net
 .sfacg.com
 .sfadx.com
@@ -78865,13 +78633,13 @@ xtratime.qcomgeo2.com
 .sfplay.net
 .sfqzj.com
 .sfrmt.com
+.sfs-cn.com
 .sfsdds.com
 .sfshuiwu.com
 .sfsigroup.com
 .sfsyenergy.com
 .sftj.net
 .sftnow.com
-.sfuati.com
 .sfund.com
 .sfvip1.com
 .sfwl.co
@@ -78916,7 +78684,6 @@ xtratime.qcomgeo2.com
 .sgla.com
 .sglituo.com
 .sgliulian.com
-.sgllife.com
 .sgllk.com
 .sgmart.com
 .sgmlink.com
@@ -78935,6 +78702,7 @@ xtratime.qcomgeo2.com
 .sgshuyuan.com
 .sgsic.com
 .sgsotools.com
+.sgst.prod.dl.playstation.net
 .sgsugou.com
 .sgsxybiz.com
 .sgsyxx.net
@@ -79014,7 +78782,6 @@ xtratime.qcomgeo2.com
 .sh-nemoto.com
 .sh-oca.com
 .sh-pet.com
-.sh-playmax.com
 .sh-pn.com
 .sh-pp.com
 .sh-printing.com
@@ -79518,7 +79285,6 @@ xtratime.qcomgeo2.com
 .shccio.com
 .shccpx.net
 .shccxy.com
-.shccywlkj.xyz
 .shcd.cc
 .shcell.com
 .shcell.org
@@ -79624,7 +79390,6 @@ xtratime.qcomgeo2.com
 .shelter-china.com
 .shelterdome.net
 .shelwee.com
-.shemen365.com
 .shen-grh.com
 .shen-nao.com
 .shen-xi.com
@@ -79833,13 +79598,11 @@ xtratime.qcomgeo2.com
 .shenzhenair.com
 .shenzhenbianhua.com
 .shenzhencefa.com
-.shenzhendongwei.com
 .shenzhenew.com
 .shenzheninvestment.com
 .shenzhenjgw.com
 .shenzhenlianhua.com
 .shenzhenmakerfaire.com
-.shenzhenmc.com
 .shenzhenshouxin.com
 .shenzhenshuixie.com
 .shenzhentong.com
@@ -80174,7 +79937,6 @@ xtratime.qcomgeo2.com
 .shirenzuojia.com
 .shiritianchengtech.com
 .shirongzhaoye.com
-.shirui3.com
 .shisanzhi.com
 .shiseidochina.com
 .shishacharcoal.net
@@ -80575,7 +80337,6 @@ xtratime.qcomgeo2.com
 .shrrjt.com
 .shruanjie.com
 .shruisong.net
-.shrxnet.com
 .shry.net
 .shryou.com
 .shsaic.net
@@ -80763,7 +80524,6 @@ xtratime.qcomgeo2.com
 .shuhaochaxun.com
 .shuhegroup.com
 .shuhenglib.com
-.shuhepay.com
 .shuhonggz.com
 .shuhua.com
 .shuhuast.com
@@ -80873,7 +80633,6 @@ xtratime.qcomgeo2.com
 .shumenol.com
 .shumensy.com
 .shumiao.com
-.shumicun.com
 .shumiimg.com
 .shumo.com
 .shun176.com
@@ -80963,7 +80722,6 @@ xtratime.qcomgeo2.com
 .shutu.cc
 .shutwin.com
 .shuwangxing.com
-.shuwen.com
 .shuwenxianyun.com
 .shuwulou.com
 .shuxiangmuye.com
@@ -81103,7 +80861,6 @@ xtratime.qcomgeo2.com
 .shyrcw.com
 .shyrcw.net
 .shysjt.com
-.shytkjgs.com
 .shyuanye.com
 .shyueai.com
 .shyueyanghospital.com
@@ -81313,7 +81070,6 @@ xtratime.qcomgeo2.com
 .simagic.com
 .simaguo.com
 .simanuo.com
-.simapple.com
 .simat-sh.com
 .simbajs.com
 .simcere.com
@@ -81366,7 +81122,6 @@ xtratime.qcomgeo2.com
 .sinadaxue.com
 .sinaedge.com
 .sinaft.com
-.sinaimg.cn
 .sinaimg.com
 .sinajs.com
 .sinalog.com
@@ -81613,7 +81368,6 @@ xtratime.qcomgeo2.com
 .sinyuan.com
 .sinzk.com
 .siobp.com
-.sioeye.com
 .siomxity.com
 .siomxity.net
 .sipai.com
@@ -81626,7 +81380,6 @@ xtratime.qcomgeo2.com
 .sipeed.com
 .sipgl-lcl.com
 .sipgzct.com
-.siphotel.com
 .siphrd.com
 .sipmsg.com
 .sipo-sc.com
@@ -81750,7 +81503,6 @@ xtratime.qcomgeo2.com
 .sjfpro.com
 .sjfzxm.com
 .sjg8.com
-.sjgcxm.com
 .sjgle.com
 .sjgo365.com
 .sjgskaipiao.com
@@ -81830,7 +81582,6 @@ xtratime.qcomgeo2.com
 .sjyx.com
 .sjyybz.com
 .sjyyt.com
-.sjyywy.com
 .sjyyy.com
 .sjz-marathon.com
 .sjz.cc
@@ -81857,7 +81608,6 @@ xtratime.qcomgeo2.com
 .sjzqcrl.com
 .sjzrbapp.com
 .sjzrmyz.com
-.sjzsnncs.com
 .sjzswtz.com
 .sjzszz.com
 .sjztd.com
@@ -81961,7 +81711,6 @@ xtratime.qcomgeo2.com
 .skynan.com
 .skynicecity.com
 .skynj.com
-.skyoceanwh.com
 .skype-china.net
 .skype-tom.com
 .skypixel.com
@@ -82078,7 +81827,6 @@ xtratime.qcomgeo2.com
 .sm-check.com
 .sm-cq.com
 .sm-main.com
-.sm.ms
 .sm0.fun
 .sm160.com
 .sm160.net
@@ -82142,6 +81890,7 @@ xtratime.qcomgeo2.com
 .smartstudy.com
 .smarttaixing.com
 .smartwebee.com
+.smartx-cn.com
 .smartx.com
 .smartxiantao.com
 .smartyao.com
@@ -82160,7 +81909,6 @@ xtratime.qcomgeo2.com
 .smcec.com
 .smcic.net
 .smcsrj.com
-.smcyh.com
 .smd-automation.com
 .smd88.com
 .smdcn.net
@@ -82168,8 +81916,10 @@ xtratime.qcomgeo2.com
 .smdmark.com
 .smdx.net
 .smdxx.com
+.sme-cn.com
 .sme8718.com
 .smebb.com
+.smec-cn.com
 .smedi.com
 .smei.net
 .smeia.net
@@ -82268,7 +82018,6 @@ xtratime.qcomgeo2.com
 .smuszh.com
 .smuszsh.com
 .smvip8.com
-.smw9t0a.cc
 .smwd.tech
 .smxdiy.com
 .smxgjj.com
@@ -82365,7 +82114,6 @@ xtratime.qcomgeo2.com
 .snowjy.com
 .snowkey.com
 .snowlotusgroup.com
-.snowpure-edi.com
 .snowyimall.com
 .snpac.com
 .snps.tech
@@ -82395,7 +82143,6 @@ xtratime.qcomgeo2.com
 .snylex.com
 .snynas.com
 .snyu.com
-.snzedu.com
 .snzfj.net
 .snzhny.com
 .snzsxh.com
@@ -82413,6 +82160,7 @@ xtratime.qcomgeo2.com
 .soarpower.com
 .soaryoof.com
 .soauto.com
+.sobaidupan.com
 .sobereva.com
 .sobeycache.com
 .sobeycloud.com
@@ -82426,7 +82174,6 @@ xtratime.qcomgeo2.com
 .sobute.com
 .socang.com
 .socay.com
-.socbro.com
 .soccerbar.cc
 .socchina.net
 .soche8.com
@@ -82451,6 +82198,7 @@ xtratime.qcomgeo2.com
 .sodao.com
 .sodasoccer.com
 .sodc8.com
+.sodexo-cn.com
 .sodino.com
 .sodion.net
 .sodocloud.com
@@ -82489,6 +82237,7 @@ xtratime.qcomgeo2.com
 .softscdn.com
 .softsz.com
 .softtest.com
+.software.download.prss.microsoft.com
 .softwarechn.com
 .softwarecn.com
 .softweek.net
@@ -82582,7 +82331,6 @@ xtratime.qcomgeo2.com
 .solidigm-nvme.com
 .solidigm-zxcv.com
 .solidot.org
-.solidrmedical.com
 .solidstatelion.com
 .soliner.com
 .solipharma.com
@@ -82926,6 +82674,7 @@ xtratime.qcomgeo2.com
 .spbycdn.com
 .spbycdn.info
 .spc365.com
+.spcc-cn.com
 .spcc-silk.com
 .spccmc.com
 .spcdntip.com
@@ -82956,7 +82705,6 @@ xtratime.qcomgeo2.com
 .speedmanager.net
 .speednt.com
 .speedpdf.com
-.speedtest.net
 .speedws.com
 .speedws.info
 .speedws.org
@@ -82993,7 +82741,6 @@ xtratime.qcomgeo2.com
 .spischolar.com
 .spisec.com
 .spiwcn.com
-.spjiance.com
 .splaybow.com
 .splayer.work
 .spldlkj.com
@@ -83036,7 +82783,6 @@ xtratime.qcomgeo2.com
 .spsicloudport.com
 .spsisctgroup.com
 .spsisncl.com
-.spst1.com
 .spst2.com
 .spsy.org
 .sptcc.com
@@ -83194,7 +82940,6 @@ xtratime.qcomgeo2.com
 .ssfb86.com
 .ssfei.com
 .ssfetsz.org
-.ssgcjy.com
 .ssgedm.com
 .ssgeek.com
 .ssgsemi.com
@@ -83347,7 +83092,6 @@ xtratime.qcomgeo2.com
 .starfishcloud.com
 .starfivetech.com
 .stargame.com
-.stargame.group
 .starhalo.mobi
 .staringos.com
 .starkai.com
@@ -83433,7 +83177,6 @@ xtratime.qcomgeo2.com
 .stdaily.com
 .stdard.com
 .stdhgd.com
-.stdhwater.com
 .stdicloud.com
 .stdlibrary.com
 .stdout.pub
@@ -83465,6 +83208,7 @@ xtratime.qcomgeo2.com
 .steelsearcher.com
 .stefg.org
 .stegameskins.com
+.steinberg-cn.com
 .stelinno.com
 .stellarplayer.com
 .stemceltech.com
@@ -83522,6 +83266,8 @@ xtratime.qcomgeo2.com
 .storcezon.com
 .store12.com
 .storeapi.net
+.storecorefulfillment.download.prss.microsoft.com
+.storeedge.microsoft.com
 .storkapp.me
 .stormorai.com
 .story520.com
@@ -83600,7 +83346,6 @@ xtratime.qcomgeo2.com
 .styles-sys.com
 .stzc.com
 .stztz.com
-.stzy.com
 .stzzx.com
 .su-jiao.com
 .su-long.com
@@ -83726,7 +83471,6 @@ xtratime.qcomgeo2.com
 .suitaichem.com
 .suitdaily.com
 .suiunited.com
-.suiwan.com
 .suixianwang.net
 .suixin8.com
 .suixingpay.com
@@ -83820,7 +83564,6 @@ xtratime.qcomgeo2.com
 .sunbowhospital.com
 .sunboxsoft.com
 .sunboyu.com
-.suncd.com
 .suncereltd.com
 .suncjm.com
 .sundan.com
@@ -83831,6 +83574,7 @@ xtratime.qcomgeo2.com
 .sunear.net
 .sunease.net
 .sunemc.com
+.sunera-cn.com
 .sunergyworks.com
 .sunflowerscf.com
 .sunfounder.cc
@@ -83963,7 +83707,6 @@ xtratime.qcomgeo2.com
 .suntop168.com
 .suntray.com
 .suntrayoa.com
-.suntree-group.com
 .suntront.com
 .sunup.name
 .sunup3d.com
@@ -84061,7 +83804,6 @@ xtratime.qcomgeo2.com
 .supermapcloud.com
 .supermapol.com
 .supernode.pro
-.superpande.com
 .superpb.com
 .superpowercn.com
 .superqq.com
@@ -84097,6 +83839,7 @@ xtratime.qcomgeo2.com
 .supplierlist.com
 .supplygw.com
 .supplywater.com
+.support-cn.samsung.com
 .supreme-oe.com
 .supsion.com
 .supwisdom.com
@@ -84110,6 +83853,9 @@ xtratime.qcomgeo2.com
 .suredeliverses.com
 .surely.cool
 .surerp.com
+.surface-microsoftstore.com
+.surface.download.prss.microsoft.com
+.surface.downloads.prss.microsoft.com
 .surfacetreatmentgroup.com
 .surfcg.com
 .surgerii.com
@@ -84206,7 +83952,6 @@ xtratime.qcomgeo2.com
 .svgoptronics.com
 .svimeng.com
 .svinsight.com
-.svip5-applefix.com
 .svip51.com
 .svipdog.com
 .svipgulr.com
@@ -84218,7 +83963,6 @@ xtratime.qcomgeo2.com
 .svnspot.com
 .svpchina.org
 .svrvr.com
-.svvpn.com
 .svw-volkswagen.com
 .svwuc.com
 .svyun.com
@@ -84282,7 +84026,6 @@ xtratime.qcomgeo2.com
 .switchxiazai.com
 .switzerland-visacenter.com
 .swjjshfw.com
-.swjld.com
 .swjoy.com
 .swjsj.com
 .swjtjt.com
@@ -84356,7 +84099,6 @@ xtratime.qcomgeo2.com
 .sxd408.com
 .sxdagang.com
 .sxddy.com
-.sxdidc.com
 .sxdkj.com
 .sxds.com
 .sxdzyp.com
@@ -84401,10 +84143,9 @@ xtratime.qcomgeo2.com
 .sxjant.com
 .sxjbswyy.com
 .sxjcdyy.com
-.sxjd.ink
+.sxjd-cn.com
 .sxjdfreight.com
 .sxjdpm.com
-.sxjfloor.com
 .sxjg-wl.com
 .sxjgkg.com
 .sxjhzsgc.com
@@ -84438,7 +84179,6 @@ xtratime.qcomgeo2.com
 .sxmyh.com
 .sxnb66.xyz
 .sxncb.com
-.sxnqi.com
 .sxnxs.com
 .sxnxxny.com
 .sxnycl.com
@@ -84561,7 +84301,6 @@ xtratime.qcomgeo2.com
 .sy3.com
 .sy76.com
 .syais.com
-.syaweld.com
 .sybasebbs.com
 .syberos.com
 .syberq.com
@@ -84569,7 +84308,6 @@ xtratime.qcomgeo2.com
 .sybxpu.com
 .sybygx.com
 .sycaijing.com
-.sycconn.com
 .sycdtz.com
 .sychlon.com
 .sycontroller.com
@@ -84661,6 +84399,7 @@ xtratime.qcomgeo2.com
 .synjones.net
 .synochip.com
 .synodc.com
+.synology-cn.com
 .synologyssb.com
 .syntao.com
 .synyan.net
@@ -84923,6 +84662,7 @@ xtratime.qcomgeo2.com
 .szcfyi.com
 .szcgc.com
 .szcgkg.com
+.szch-cn.com
 .szchengli.com
 .szchengyue.com
 .szchilink.com
@@ -84979,7 +84719,6 @@ xtratime.qcomgeo2.com
 .szdwyy.com
 .szdx189.com
 .szdxfsrhyy.com
-.szdyxc.com
 .szdz123.com
 .szeant.com
 .szeastroc.com
@@ -85055,7 +84794,6 @@ xtratime.qcomgeo2.com
 .szguoxin.com
 .szgwin.com
 .szgwsd.com
-.szgzmag.com
 .szgztg.com
 .szh.com
 .szha.org
@@ -85270,7 +85008,6 @@ xtratime.qcomgeo2.com
 .szmtc.com
 .szmtxny.com
 .szmtzc.com
-.szmtzd.com
 .szmuseum.com
 .szmwzs.com
 .szmylike.com
@@ -85318,7 +85055,6 @@ xtratime.qcomgeo2.com
 .szpowerfly.com
 .szpra.com
 .szprl.com
-.szpro360.com
 .szptxx.com
 .szputy.com
 .szqf.org
@@ -85431,7 +85167,6 @@ xtratime.qcomgeo2.com
 .sztalent.org
 .sztanzo.com
 .sztara.com
-.sztbkj.com
 .sztc.com
 .sztcg.com
 .sztd123.com
@@ -85448,7 +85183,6 @@ xtratime.qcomgeo2.com
 .sztino.com
 .sztkc.com
 .sztkd.com
-.sztkhl.com
 .sztljyjt.com
 .sztmjz.com
 .sztncm.com
@@ -85575,7 +85309,6 @@ xtratime.qcomgeo2.com
 .szyptx.net
 .szyqjzxh.com
 .szyran.com
-.szyrtech.com
 .szys.net
 .szysjt.com
 .szysmpay.com
@@ -85603,7 +85336,6 @@ xtratime.qcomgeo2.com
 .szzhaodaxin.com
 .szzhijun.com
 .szzhuoju.com
-.szzkcx.com
 .szzkgk.com
 .szzljg.com
 .szzntech.com
@@ -85657,7 +85389,6 @@ xtratime.qcomgeo2.com
 .t1y4.com
 .t1y5.com
 .t20000.com
-.t2405qt66f.com
 .t2audio.net
 .t2cn.com
 .t2uu.com
@@ -85802,7 +85533,6 @@ xtratime.qcomgeo2.com
 .taipumed.com
 .taiqiedu.com
 .taiqigame.com
-.taiqp.com
 .taiquan.com
 .tairock.com
 .tairos.cc
@@ -85843,6 +85573,7 @@ xtratime.qcomgeo2.com
 .takfat.com
 .takhogroup.com
 .takstar.com
+.takumi-cnc.com
 .takungpao.com
 .takusogroup.com
 .takwang.net
@@ -85908,7 +85639,6 @@ xtratime.qcomgeo2.com
 .tangdouhdn.com
 .tangdouimg.com
 .tangdouz.com
-.tange365.com
 .tangeche.com
 .tangfc.com
 .tanggu11g.com
@@ -85933,7 +85663,6 @@ xtratime.qcomgeo2.com
 .tangshui.net
 .tangtang.org
 .tanguan.net
-.tanguanjia.com
 .tangux.com
 .tangwai.com
 .tangxia.xin
@@ -85999,6 +85728,15 @@ xtratime.qcomgeo2.com
 .taoad.com
 .taoart.com
 .taoban.com
+.taobao-img.com
+.taobao.com
+.taobao.global
+.taobao.net
+.taobao.org
+.taobao.tw
+.taobao1111.com
+.taobaocdn.com
+.taobaocity.com
 .taobc.com
 .taobeihai.com
 .taobeike.com
@@ -86099,7 +85837,6 @@ xtratime.qcomgeo2.com
 .taotaocar.com
 .taotaoit.com
 .taotian.com
-.taotoken.net
 .taotu8.net
 .taou.com
 .taourl.com
@@ -86348,7 +86085,6 @@ xtratime.qcomgeo2.com
 .tcoejox.shop
 .tcomall.com
 .tcp-crm.com
-.tcp.cm
 .tcp.hk
 .tcp.mk
 .tcp.pub
@@ -86558,6 +86294,7 @@ xtratime.qcomgeo2.com
 .techug.com
 .techvisum.com
 .techwalker.com
+.techwell-cn.com
 .techwin.com
 .techxue.com
 .teclast.com
@@ -86787,7 +86524,6 @@ xtratime.qcomgeo2.com
 .tencentdb.com
 .tencentddos.com
 .tencentdevices.com
-.tencentdi.com
 .tencentdigitalassistant.com
 .tencentdmp.com
 .tencentdms.com
@@ -86825,7 +86561,6 @@ xtratime.qcomgeo2.com
 .tencentlink.com
 .tencentlkfz.com
 .tencentlog.com
-.tencentmaas.com
 .tencentmail.com
 .tencentmdb.com
 .tencentmeeting.com
@@ -86999,7 +86734,6 @@ xtratime.qcomgeo2.com
 .terrytec.com
 .teruide.net
 .tese5.com
-.tesegroup.com
 .tesegu.com
 .tesery.com
 .tesexiu.com
@@ -87028,7 +86762,6 @@ xtratime.qcomgeo2.com
 .tesys.online
 .tetcm.com
 .tetegu.com
-.tetraelc.com
 .tetrisone.com
 .tetuijiudian.com
 .tevachem.com
@@ -87086,7 +86819,6 @@ xtratime.qcomgeo2.com
 .tftplay.com
 .tfxqrmyy.com
 .tfyum.net
-.tfzhjg.com
 .tfzikao.com
 .tfzq.com
 .tg-vision.com
@@ -87130,6 +86862,7 @@ xtratime.qcomgeo2.com
 .th-tencentclb.net
 .th-tencentclb.work
 .th-water.net
+.th.bing.com
 .th21333.com
 .th99.com
 .thailycare.com
@@ -87159,7 +86892,6 @@ xtratime.qcomgeo2.com
 .theantiagingshow.com
 .thearenacapital.com
 .theateliercouture.com
-.theatomdata.com
 .thebeastshop.com
 .thebeijinger.com
 .thebeijingnews.com
@@ -87189,7 +86921,6 @@ xtratime.qcomgeo2.com
 .thejamy.com
 .thejiangmen.com
 .thejie.com
-.thejoyridegames.com
 .thejoyrun.com
 .thekunlunbeijing.com
 .thekunlunjingan.com
@@ -87220,7 +86951,6 @@ xtratime.qcomgeo2.com
 .thepuli.com
 .theringlive.com
 .thesetech.com
-.theshikilab.com
 .thesmartmelon.com
 .theszt.com
 .thetali.com
@@ -87235,7 +86965,6 @@ xtratime.qcomgeo2.com
 .thewhitedragons.com
 .thewowa.com
 .thexnode.com
-.theyojoy.com
 .theytree.com
 .thfdc.net
 .thfdcsoft.com
@@ -87302,7 +87031,6 @@ xtratime.qcomgeo2.com
 .threatbook.net
 .threetong.com
 .threewater.net
-.threewinnersid.com
 .thrive-chemicals.com
 .ths123.com
 .ths8.com
@@ -87642,7 +87370,6 @@ xtratime.qcomgeo2.com
 .tidemedia.com
 .tidepharm.com
 .tidesec.com
-.tidesight.com
 .tideswing.fun
 .tidi.mobi
 .tiduyun.com
@@ -87785,7 +87512,6 @@ xtratime.qcomgeo2.com
 .tingniukeji.com
 .tingpiting.com
 .tingroom.com
-.tingruiwuye.com
 .tingshubao.net
 .tingshuo51.com
 .tingshuowan.com
@@ -87889,7 +87615,6 @@ xtratime.qcomgeo2.com
 .tjab.org
 .tjafxh.com
 .tjaide.com
-.tjasset.com
 .tjbb.com
 .tjbearing.com
 .tjbh.com
@@ -87922,7 +87647,6 @@ xtratime.qcomgeo2.com
 .tjfer.com
 .tjflcpw.com
 .tjfxdx.com
-.tjfxhb.com
 .tjfytech.com
 .tjgdjt.com
 .tjgg88.com
@@ -87957,7 +87681,6 @@ xtratime.qcomgeo2.com
 .tjmhc.com
 .tjmldy.com
 .tjmuch.com
-.tjnhscgs.com
 .tjnjw.com
 .tjoy.biz
 .tjpa-china.org
@@ -87968,9 +87691,7 @@ xtratime.qcomgeo2.com
 .tjqq.cc
 .tjrenliziyuan.com
 .tjrenmu.com
-.tjrywlkj.online
 .tjrzzl.com
-.tjship.com
 .tjsjnxh.com
 .tjsjwygg.com
 .tjsjx.com
@@ -88000,7 +87721,6 @@ xtratime.qcomgeo2.com
 .tjxiqi.com
 .tjxxcl.com
 .tjxz.cc
-.tjysyjs.com
 .tjyun.com
 .tjzb.com
 .tjzcsj.com
@@ -88067,7 +87787,6 @@ xtratime.qcomgeo2.com
 .tlgslb.com
 .tlhjjc.com
 .tlhmhd.com
-.tlhr.net
 .tlink.io
 .tlinkaccess.com
 .tlinkaccess2.com
@@ -88144,7 +87863,6 @@ xtratime.qcomgeo2.com
 .tljob8001.com
 .tljwbj.com
 .tljx.net
-.tlkg.com
 .tlomo.com
 .tloongroup.com
 .tlqwine.com
@@ -88176,6 +87894,7 @@ xtratime.qcomgeo2.com
 .tmall.com
 .tmall.hk
 .tmall.ru
+.tmallalicdn.com
 .tmallgenie.com
 .tmallgenieapi.com
 .tmallplay.net
@@ -88205,7 +87924,6 @@ xtratime.qcomgeo2.com
 .tmjl.ai
 .tmjob88.com
 .tmkoo.com
-.tmlyun.com
 .tmoxrobot.com
 .tmqd.me
 .tmqmqj.com
@@ -88283,7 +88001,6 @@ xtratime.qcomgeo2.com
 .todayisp.net
 .todaymedtech.com
 .todaynic.com
-.todaysec.com
 .todayyj.com
 .todesk.com
 .todgo.com
@@ -88318,7 +88035,6 @@ xtratime.qcomgeo2.com
 .token-ad.com
 .token-sensor.com
 .tokenglish.com
-.tokenrhythm.studio
 .tokensky.net
 .tokimekiclub.org
 .tol.vip
@@ -88429,7 +88145,6 @@ xtratime.qcomgeo2.com
 .tongxianghuicn.com
 .tongxiangshun.com
 .tongxiclub.com
-.tongxids.com
 .tongxiehui.net
 .tongxigroup.com
 .tongxin.com
@@ -88494,7 +88209,6 @@ xtratime.qcomgeo2.com
 .tool.la
 .tool.lu
 .tool56.com
-.tooldeer.com
 .tooleemesse.com
 .toolgg.com
 .toolkk.com
@@ -88512,6 +88226,7 @@ xtratime.qcomgeo2.com
 .toonechem.com
 .tooopen.com
 .toouoo.com
+.top-cnc.com
 .top-dianjingfeng.com
 .top-elan.com
 .top-shanghai.com
@@ -88562,7 +88277,6 @@ xtratime.qcomgeo2.com
 .topit.pro
 .topjoy.com
 .topjoycloud.com
-.topkee.com
 .topkhealth.com
 .topku.com
 .toplife.com
@@ -88773,7 +88487,6 @@ xtratime.qcomgeo2.com
 .toysir.com
 .toysol.com
 .toywx.com
-.tozzger.com
 .tp-data.com
 .tp-hivi.com
 .tp82.com
@@ -88855,14 +88568,12 @@ xtratime.qcomgeo2.com
 .traceint.com
 .tracestour.com
 .tracevision.tv
-.tracker.ink
 .trackingio.com
 .trackingmore.com
 .tracup.com
 .tracyclass.com
 .tradaquan.com
 .tradeblazer.net
-.tradeflow.chat
 .tradeleo.com
 .trademanager.com
 .trademessenger.com
@@ -88891,8 +88602,10 @@ xtratime.qcomgeo2.com
 .trans4e.com
 .transcendchina.com
 .transduck.com
+.transer-cn.com
 .transfarchem.com
 .transfarzl.com
+.transformer-cn.com
 .transformers.run
 .transfriend.com
 .transfu.com
@@ -88910,7 +88623,6 @@ xtratime.qcomgeo2.com
 .transsion-os.com
 .transsscoco.com
 .transthera.com
-.transub.cc
 .transwarp.io
 .transwiki.org
 .tranwit.com
@@ -88935,6 +88647,7 @@ xtratime.qcomgeo2.com
 .treetwins.com
 .treeyee.com
 .trekin.space
+.trellocdn.com
 .trendiano.com
 .trendimedia.com
 .trendingstar.tech
@@ -89007,7 +88720,6 @@ xtratime.qcomgeo2.com
 .trpc.center
 .trpc.group
 .trpc.tech
-.trpcdn.com
 .trpcdn.net
 .trs-logistics.com
 .trsoft.vip
@@ -89414,7 +89126,6 @@ xtratime.qcomgeo2.com
 .tuiaaaf.com
 .tuiaaag.com
 .tuiabq.com
-.tuiapple.com
 .tuibear.com
 .tuiberry.com
 .tuiclick.com
@@ -89582,8 +89293,6 @@ xtratime.qcomgeo2.com
 .tushumi.cc
 .tushumi.com
 .tushuokeji.net
-.tusiart.com
-.tusiassets.com
 .tusij.com
 .tusiot.com
 .tusmedicine.com
@@ -89759,7 +89468,6 @@ xtratime.qcomgeo2.com
 .txgirl2.com
 .txhttpdns.net
 .txhy1699.com
-.txidc.wang
 .txie.club
 .txitech.com
 .txjhqh.com
@@ -89791,7 +89499,6 @@ xtratime.qcomgeo2.com
 .txsec.com
 .txsf.com
 .txssw.com
-.txssysp.com
 .txstatic.com
 .txt101.com
 .txt321.com
@@ -89857,7 +89564,6 @@ xtratime.qcomgeo2.com
 .tydns.cc
 .tyduanju.com
 .tyeat.com
-.tyedo.com
 .tyeec.net
 .tyepi.com
 .tyfo.com
@@ -89874,7 +89580,6 @@ xtratime.qcomgeo2.com
 .tyjsq.com
 .tykd.com
 .tykmedicines.com
-.tylk.cc
 .tylls.com
 .tymcdn.com
 .tymotor.cc
@@ -90052,15 +89757,12 @@ xtratime.qcomgeo2.com
 .u520.net
 .u58.com
 .u581.com
-.u5nm5uvh1w.com
 .u5wan.com
 .u69cn.com
 .u6ex.com
 .u72.net
-.u77.games
 .u78785.com
 .u7u9.com
-.u7ygkovbl.cc
 .u88.com
 .u8ad.com
 .u8e.com
@@ -90438,7 +90140,6 @@ xtratime.qcomgeo2.com
 .umbpay.com
 .umc-ai.com
 .umdac.com
-.umebro.com
 .umeijiaju.com
 .umeng.co
 .umeng.com
@@ -90690,6 +90391,7 @@ xtratime.qcomgeo2.com
 .upchinaproduct.com
 .upcv.tech
 .upd.kaspersky.com
+.update.microsoft.com
 .update8.com
 .updeals.com
 .updf.com
@@ -90711,7 +90413,6 @@ xtratime.qcomgeo2.com
 .upkao.com
 .upkk.com
 .upkuajing.com
-.uploadlog.com
 .uplookedu.com
 .uplooking.com
 .upluck.cc
@@ -90729,7 +90430,6 @@ xtratime.qcomgeo2.com
 .upsapp.com
 .upseller.com
 .upskyshanghai.com
-.upsort.com
 .upst86.com
 .uptom.com
 .uptougu.com
@@ -90899,6 +90599,7 @@ xtratime.qcomgeo2.com
 .utsource.net
 .utuqafcr.com
 .utvhk.com
+.uu-baidu.com
 .uu-proxy.com
 .uu-xs.net
 .uu.cc
@@ -91037,7 +90738,6 @@ xtratime.qcomgeo2.com
 .v-jitp-dom.net
 .v-jitp-glo.com
 .v-jitp-glo.net
-.v-koolsh.com
 .v-mate.mobi
 .v-simtone.com
 .v-suan.com
@@ -91106,6 +90806,7 @@ xtratime.qcomgeo2.com
 .vaicdn.com
 .vailogchina.com
 .vakku.com
+.valiant-cn.com
 .valinbl.com
 .valinresources.com
 .valogin.com
@@ -91152,6 +90853,7 @@ xtratime.qcomgeo2.com
 .vanokey.com
 .vanrui.com
 .vansungroup.com
+.vanvi-cn.com
 .vanvps.com
 .vanward.com
 .vanwardsmart.com
@@ -91281,6 +90983,8 @@ xtratime.qcomgeo2.com
 .veervr.tv
 .veeteam.com
 .veevlink.com
+.veew-alb-cn1.com
+.veew-alb-cn2.com
 .veew-alb-ts.com
 .vefast-fa.com
 .veg520.com
@@ -91320,7 +91024,6 @@ xtratime.qcomgeo2.com
 .vephp.com
 .veqxiu.net
 .ver.cc
-.verdigz.com
 .vergilisme.com
 .verify5.com
 .verisilicon.com
@@ -91451,7 +91154,6 @@ xtratime.qcomgeo2.com
 .viczz.com
 .vid12060hl.com
 .viday.org
-.vidda.tv
 .videaba.com
 .videasoft.com
 .video-study.com
@@ -91532,7 +91234,6 @@ xtratime.qcomgeo2.com
 .vip120.com
 .vip1280.net
 .vip150.com
-.vip166.com
 .vip3659k.com
 .vip7337.com
 .vip7787.com
@@ -91643,7 +91344,6 @@ xtratime.qcomgeo2.com
 .visajx.com
 .visanc.com
 .visas.to
-.visaselectrewardhk.com
 .visasoo.com
 .visaun.com
 .visbodyfit.com
@@ -91729,7 +91429,6 @@ xtratime.qcomgeo2.com
 .vkbaby.com
 .vkehu.com
 .vkemai.com
-.vkflcmq.com
 .vkjsq.com
 .vkoolhf.com
 .vkoopp.com
@@ -91755,6 +91454,7 @@ xtratime.qcomgeo2.com
 .vlion.mobi
 .vlong.tv
 .vlongbiz.com
+.vlportal.download.prss.microsoft.com
 .vlrzgf.sbs
 .vlss.com
 .vlssu.com
@@ -91858,7 +91558,6 @@ xtratime.qcomgeo2.com
 .volcano-force.com
 .volcanoaisearchshare.com
 .volcanoarkshare.com
-.volcanomob.com
 .volcapig.com
 .volcapp.com
 .volcappbuilder.com
@@ -91980,9 +91679,9 @@ xtratime.qcomgeo2.com
 .volcwaf001.com
 .voldp.com
 .voleai.com
+.volic.download.prss.microsoft.com
 .volit.com
 .volkswagen-anhui.com
-.volkswagen-cea.com
 .volleyballchina.com
 .volleychina.org
 .voltmemo.com
@@ -92045,7 +91744,6 @@ xtratime.qcomgeo2.com
 .vpsaa.net
 .vpscang.com
 .vpsce.com
-.vpscompass.com
 .vpser.com
 .vpsguo.com
 .vpshu.com
@@ -92102,6 +91800,7 @@ xtratime.qcomgeo2.com
 .vsaol.com
 .vsbclub.com
 .vsbuys.com
+.vscode.download.prss.microsoft.com
 .vscops.com
 .vsean.net
 .vsearch.club
@@ -92159,6 +91858,7 @@ xtratime.qcomgeo2.com
 .vuepush.com
 .vuevideo.net
 .vulbox.com
+.vulcan.dl.playstation.net
 .vulrange.com
 .vultrcn.com
 .vultrvps.com
@@ -92230,6 +91930,7 @@ xtratime.qcomgeo2.com
 .vynior.com
 .vyuan8.com
 .vyymnahi.com
+.vz.download.prss.microsoft.com
 .vzan.cc
 .vzan.com
 .vzhang.net
@@ -92308,7 +92009,6 @@ xtratime.qcomgeo2.com
 .wagen.cc
 .waha.cc
 .wahahakid.org
-.wahbouproduct.com
 .waheaven.com
 .wahlap.com
 .wahlap.net
@@ -92382,7 +92082,6 @@ xtratime.qcomgeo2.com
 .walknode.com
 .walkthechat.com
 .walle-web.io
-.wallecube.com
 .wallet.io
 .walletio.io
 .wallmatechina.com
@@ -92400,7 +92099,6 @@ xtratime.qcomgeo2.com
 .wamila.com
 .wamoyu.com
 .wan-ka.com
-.wan-kong.com
 .wan.cc
 .wan.com
 .wan1234.com
@@ -92769,7 +92467,6 @@ xtratime.qcomgeo2.com
 .wanyuwang.com
 .wanyx.com
 .wanzaiwater.com
-.wanzd.com
 .wanzhizr.com
 .wanzhoujob.com
 .wanzhoumo.com
@@ -92809,7 +92506,6 @@ xtratime.qcomgeo2.com
 .wasanfeng.com
 .wasd.plus
 .wasee.com
-.washen-rivet.com
 .washpayer.com
 .washun.com
 .washuw.com
@@ -92869,7 +92565,6 @@ xtratime.qcomgeo2.com
 .wawayaya.net
 .wawayu.tv
 .wawlhld.com
-.wawo.cc
 .waxiaoxia.com
 .waxpi.com
 .waxrain.com
@@ -93069,7 +92764,6 @@ xtratime.qcomgeo2.com
 .webankwyd.com
 .webarcx.com
 .webcamx666.com
-.webclose-whatsapp.com
 .webdissector.com
 .webetter-ad.com
 .webfalse.com
@@ -93193,7 +92887,6 @@ xtratime.qcomgeo2.com
 .weflywifi.com
 .wefunbio.com
 .wefunol.com
-.weg.fan
 .wegame.com
 .wegameapi.com
 .wegamedesign.com
@@ -93203,8 +92896,6 @@ xtratime.qcomgeo2.com
 .wegamex.com.hk
 .wegdj.com
 .wegene.com
-.wegfan.com
-.wegic.ai
 .wego-healthcare.com
 .wegooooo.com
 .wehandbio.com
@@ -93223,7 +92914,6 @@ xtratime.qcomgeo2.com
 .weibang.vip
 .weibangong.com
 .weibanzhushou.com
-.weibo.cn
 .weibo.com
 .weibo.tv
 .weibocdn.com
@@ -93291,7 +92981,6 @@ xtratime.qcomgeo2.com
 .weighment.com
 .weigongju.org
 .weiguan.com
-.weiguangshanyao.com
 .weiguanlaw.com
 .weihaibsy.com
 .weihaicollege.com
@@ -93304,7 +92993,6 @@ xtratime.qcomgeo2.com
 .weihua2.com
 .weihuagroup.com
 .weihubao.com
-.weihudashi.com
 .weihuijob.com
 .weihuitel.com
 .weihulian.com
@@ -93648,7 +93336,6 @@ xtratime.qcomgeo2.com
 .wendougee.com
 .wendu.com
 .wenduedu.com
-.wenduoduo.com
 .wenfangcn.com
 .wenfangjushe.com
 .wenfangnet.com
@@ -93934,7 +93621,6 @@ xtratime.qcomgeo2.com
 .wg999.com
 .wgc2025.com
 .wgce.space
-.wget.la
 .wghai.net
 .wghaos.com
 .wghostk.com
@@ -93955,6 +93641,7 @@ xtratime.qcomgeo2.com
 .wgxy.net
 .wgy.cc
 .wh-badges.com
+.wh-baidu.com
 .wh-bus.com
 .wh-charity.com
 .wh-china.com
@@ -93987,6 +93674,7 @@ xtratime.qcomgeo2.com
 .whalesaas.com
 .whaleskts.com
 .whaleunique.com
+.whalipaycs.com
 .whampoa-design.com
 .whatchina.com
 .whatfugui.com
@@ -94089,7 +93777,6 @@ xtratime.qcomgeo2.com
 .whgmbwg.com
 .whgnjt.com
 .whgnyy.com
-.whgqkj.com
 .whgtgh.com
 .whguangguyun.com
 .whguanshan.com
@@ -94139,7 +93826,6 @@ xtratime.qcomgeo2.com
 .whidf.com
 .whidy.net
 .whiie-expo.com
-.whinbrook.com
 .whinfo.net
 .whir.net
 .whisperto.net
@@ -94159,7 +93845,6 @@ xtratime.qcomgeo2.com
 .whjh120.com
 .whjiahai.com
 .whjiaoy.com
-.whjie.com
 .whjiku.com
 .whjinlong.com
 .whjkcj.com
@@ -94226,6 +93911,7 @@ xtratime.qcomgeo2.com
 .whnfc.com
 .whnyd.com
 .who2o.com
+.whoami.akamai.net
 .whoiscx.com
 .whoisreminder.net
 .whoisspy.ai
@@ -94267,7 +93953,6 @@ xtratime.qcomgeo2.com
 .whsdsyy.com
 .whsgj.com
 .whsgyy.com
-.whshila.com
 .whsir.com
 .whsjfs.com
 .whsjytyy.com
@@ -94358,7 +94043,6 @@ xtratime.qcomgeo2.com
 .whxwxzxc.com
 .whxy.net
 .whxysz.net
-.whyaqianyin.com
 .whybh2015.com
 .whycan.com
 .whycw.com
@@ -94413,6 +94097,7 @@ xtratime.qcomgeo2.com
 .whzytest.com
 .whzzhb.com
 .wi001.cc
+.wibaidu.com
 .wicep.com
 .wicp.net
 .wicp.vip
@@ -94527,6 +94212,7 @@ xtratime.qcomgeo2.com
 .wind.ink
 .wind.moe
 .windaka.com
+.windbg.download.prss.microsoft.com
 .windcoder.com
 .windesign.cc
 .windeyenergy.com
@@ -94542,6 +94228,7 @@ xtratime.qcomgeo2.com
 .windows7en.com
 .windowstool.net
 .windowsupdate.com
+.windowsupdate.microsoft.com
 .windowszj.com
 .windpayer.com
 .winds.red
@@ -94604,6 +94291,7 @@ xtratime.qcomgeo2.com
 .winotmk.com
 .winowe.com
 .winpe.cc
+.winpex-cn.com
 .winpexgroup.com
 .winrim.com
 .winrobot360.com
@@ -94647,7 +94335,6 @@ xtratime.qcomgeo2.com
 .wio2o.com
 .wiot.host
 .wipanda.com
-.wirefee.site
 .wireless-driver.com
 .wireless-tag.com
 .wirelesschina-summit.com
@@ -94672,7 +94359,6 @@ xtratime.qcomgeo2.com
 .wiseasy.com
 .wisebond.net
 .wisecity.net
-.wisecleaner.net
 .wisecotech.com
 .wisedoo.com
 .wisedsp.net
@@ -94693,7 +94379,6 @@ xtratime.qcomgeo2.com
 .wish3d.com
 .wishcad.com
 .wishdown.com
-.wishetin.com
 .wishisp.com
 .wishtec.com
 .wisiyilink.com
@@ -94890,7 +94575,6 @@ xtratime.qcomgeo2.com
 .wlxtbj.com
 .wlxww.com
 .wlyfw.com
-.wlygrowth.com
 .wlyjbl.com
 .wlyongli.com
 .wlysjt.com
@@ -94943,7 +94627,6 @@ xtratime.qcomgeo2.com
 .wmslz.com
 .wmsub.com
 .wmupd.com
-.wmvbo.com
 .wmvideo.com
 .wmviv.com
 .wmwm.com
@@ -95042,7 +94725,6 @@ xtratime.qcomgeo2.com
 .wobwxe.com
 .woc.space
 .woc88.com
-.woca.fun
 .wochacha.com
 .woda.com
 .wodasi.com
@@ -95346,7 +95028,6 @@ xtratime.qcomgeo2.com
 .wpk8.com
 .wporder.com
 .wproedu.com
-.wps.cn
 .wps.com
 .wpscdn.com
 .wpsdns.com
@@ -95624,7 +95305,6 @@ xtratime.qcomgeo2.com
 .wufan88.com
 .wufangzhai.com
 .wufazhuce.com
-.wufengdianzi.com
 .wufun.net
 .wufunb.com
 .wuganpark.com
@@ -95648,9 +95328,7 @@ xtratime.qcomgeo2.com
 .wuhanghyy.com
 .wuhanhexin.com
 .wuhanins.com
-.wuhanjijin.com
 .wuhanjingce.com
-.wuhanjingshi.com
 .wuhankb.com
 .wuhankq.com
 .wuhanlanqing.com
@@ -95790,7 +95468,6 @@ xtratime.qcomgeo2.com
 .wushuzw.com
 .wushuzw.org
 .wusong.com
-.wustec.com
 .wusuhan.com
 .wusunjiance.net
 .wusunk.com
@@ -95953,6 +95630,7 @@ xtratime.qcomgeo2.com
 .www.epsonconnect.com
 .www.gov.mo
 .www.htc.com
+.www.redhat.com
 .www.st.com
 .www.vive.com
 .www100789.com
@@ -96140,7 +95818,6 @@ xtratime.qcomgeo2.com
 .wxtcm.com
 .wxtcxny.com
 .wxthe.com
-.wxtianxian.com
 .wxtj.com
 .wxtj10086.com
 .wxtpb.com
@@ -96228,7 +95905,6 @@ xtratime.qcomgeo2.com
 .wyshuoshuo.com
 .wysls.com
 .wysm88.com
-.wyswgb.com
 .wyteam.net
 .wytracir.com
 .wytx.net
@@ -96265,7 +95941,6 @@ xtratime.qcomgeo2.com
 .wzbks.com
 .wzcfjt.com
 .wzcggroup.com
-.wzchangl.com
 .wzchayuan.com
 .wzcl.net
 .wzclxx.com
@@ -96400,7 +96075,6 @@ xtratime.qcomgeo2.com
 .x-kicks.com
 .x-mol.com
 .x-newedu.com
-.x-pd1.com
 .x-peng.com
 .x-ray.work
 .x-storm.com
@@ -96485,10 +96159,8 @@ xtratime.qcomgeo2.com
 .xahuilong.com
 .xahxgy.com
 .xahxp.com
-.xahxyk.com
 .xaidc.com
 .xainjo.com
-.xaippc.com
 .xaixs.org
 .xajfwy.com
 .xajiason.com
@@ -96638,6 +96310,7 @@ xtratime.qcomgeo2.com
 .xboxlive.com
 .xbpex.com
 .xbptc.com
+.xbrl-cn.org
 .xbrother.com
 .xbtest.com
 .xbtw.com
@@ -96793,7 +96466,6 @@ xtratime.qcomgeo2.com
 .xdkjjy.com
 .xdmb.xyz
 .xdmssp.com
-.xdmtat.com
 .xdn001.com
 .xdn10000.com
 .xdn2.com
@@ -96830,7 +96502,6 @@ xtratime.qcomgeo2.com
 .xduph.com
 .xdwan.com
 .xdweilai.com
-.xdwh-inst.com
 .xdwyx.com
 .xdxct.com
 .xdxdsz.com
@@ -96856,6 +96527,7 @@ xtratime.qcomgeo2.com
 .xege.org
 .xehedu.com
 .xeknow.com
+.xeltek-cn.com
 .xen0n.name
 .xender.com
 .xenium.mobi
@@ -96865,7 +96537,6 @@ xtratime.qcomgeo2.com
 .xescdn.com
 .xesdns.com
 .xesee.com
-.xesim.cc
 .xesim.net
 .xesimg.com
 .xesv5.com
@@ -97010,7 +96681,6 @@ xtratime.qcomgeo2.com
 .xh0523.com
 .xh1958.com
 .xh39.com
-.xhair.pro
 .xhaiwai.com
 .xhante.com
 .xhay1122.com
@@ -97120,7 +96790,6 @@ xtratime.qcomgeo2.com
 .xiabor.com
 .xiabu.com
 .xiacai.com
-.xiachuan.net
 .xiachufang.com
 .xiadaolieche.com
 .xiadele.com
@@ -97155,7 +96824,6 @@ xtratime.qcomgeo2.com
 .xiamiapi.xyz
 .xiamo.fun
 .xiamoyun.com
-.xiamp.net
 .xiamp4.com
 .xian-feng.com
 .xian-tourism.com
@@ -97313,7 +96981,6 @@ xtratime.qcomgeo2.com
 .xianxiadao.com
 .xianxiadao.net
 .xianxiazhuanjz.com
-.xianxintang.com
 .xianxueba.com
 .xianxwzj.com
 .xianyang888.com
@@ -97411,7 +97078,6 @@ xtratime.qcomgeo2.com
 .xiaodigu.com
 .xiaoding110.com
 .xiaodingchui.com
-.xiaodingfang.com
 .xiaodiyouxi.com
 .xiaodongrui.com
 .xiaodongxier.com
@@ -97527,7 +97193,6 @@ xtratime.qcomgeo2.com
 .xiaokepu.com
 .xiaokjwl.com
 .xiaokjwl66.com
-.xiaokuai.com
 .xiaokuihua.net
 .xiaokusha.com
 .xiaolachuxing.com
@@ -97585,7 +97250,6 @@ xtratime.qcomgeo2.com
 .xiaomeiti.com
 .xiaomeng1235.com
 .xiaomengai.com
-.xiaomf.com
 .xiaomi.com
 .xiaomi.hk
 .xiaomi.net
@@ -97744,7 +97408,6 @@ xtratime.qcomgeo2.com
 .xiaoyanjiusheng.com
 .xiaoyantong.com
 .xiaoyanwenxue.com
-.xiaoyao.co
 .xiaoyaodsx.com
 .xiaoyaoxi.com
 .xiaoyaoyou.com
@@ -97901,7 +97564,6 @@ xtratime.qcomgeo2.com
 .xieshanghui.net
 .xiesk.com
 .xietonghuaxue.com
-.xietoutiao.com
 .xiexiaoyuan.com
 .xiexin.com
 .xiexinbao.com
@@ -98184,7 +97846,6 @@ xtratime.qcomgeo2.com
 .xingpai.com
 .xingpaibilliard.com
 .xingpan.com
-.xingpaste.com
 .xingpin.com
 .xingqier.com
 .xingqisihuishou.com
@@ -98195,6 +97856,7 @@ xtratime.qcomgeo2.com
 .xingren.com
 .xingronghealthcare.com
 .xingruan.com
+.xingrui-cn.com
 .xingrunkg.com
 .xingse.net
 .xingseapp.com
@@ -98252,7 +97914,6 @@ xtratime.qcomgeo2.com
 .xingyunb.com
 .xingyunba.com
 .xingyungroup.com
-.xingyunka.com
 .xingyunol.com
 .xingyusoft.net
 .xingyutc.com
@@ -98266,7 +97927,6 @@ xtratime.qcomgeo2.com
 .xingzuo.com
 .xingzuobaike.com
 .xingzuomi.com
-.xingzuopei.com
 .xingzuowu.com
 .xingzuoyundns.com
 .xinhaiglobal.com
@@ -98407,7 +98067,6 @@ xtratime.qcomgeo2.com
 .xinpure.com
 .xinqidian-sh.com
 .xinqigu.com
-.xinqilunwen.com
 .xinqite.com
 .xinqiucc.com
 .xinqiyejia.com
@@ -98658,7 +98317,6 @@ xtratime.qcomgeo2.com
 .xitongxz.net
 .xitongzhijia.com
 .xitongzhijia.net
-.xitongzijia.net
 .xitu.com
 .xitu.io
 .xituan.com
@@ -98695,7 +98353,6 @@ xtratime.qcomgeo2.com
 .xiushui.net
 .xiusifudianji.com
 .xiustatic.com
-.xiutime.com
 .xiutv.com
 .xiuxiandou.com
 .xiuxianshipin.com
@@ -99067,7 +98724,6 @@ xtratime.qcomgeo2.com
 .xmfls.net
 .xmfunny.com
 .xmgd.com
-.xmgdjt.net
 .xmgps.com
 .xmgsd.com
 .xmgslx.com
@@ -99234,7 +98890,6 @@ xtratime.qcomgeo2.com
 .xn--bjq584at06c.shop
 .xn--btvs3aw8fhtbms310k.com
 .xn--bxyy83e.net
-.xn--ces58mzziik1c.com
 .xn--cesw6hd3s99f.com
 .xn--cesx3oukw29l.com
 .xn--chq84itwgrb674blm6f.com
@@ -99252,11 +98907,9 @@ xtratime.qcomgeo2.com
 .xn--dlqw10borzgxh.com
 .xn--dtq23gl66e.com
 .xn--eh1a34ykpl.com
-.xn--estr6ge7tok1a.com
 .xn--fhq79jyym9nh74hfm8a.com
 .xn--fiq03fftg7m2c.com
 .xn--fiq06jqoz14s.com
-.xn--fiq53l6wcx3kp9bc7joo6apn8a.xn--fiqs8s
 .xn--fiq60luzcp97a7oxivr99k.org
 .xn--fiq6q20pz51d.com
 .xn--fiq73f39fwr0b4wk.net
@@ -99285,7 +98938,6 @@ xtratime.qcomgeo2.com
 .xn--jxqz98c.com
 .xn--jxuv1s.net
 .xn--kivq8be3whsi.com
-.xn--kprv4ewxfr9cpxcc7joo6apn8a.xn--fiqs8s
 .xn--l9qya49g86gm9ghpbzy1dwl0fppo.com
 .xn--lt0at3k.com
 .xn--mct72chgrm.net
@@ -99302,13 +98954,11 @@ xtratime.qcomgeo2.com
 .xn--ntsp37j.net
 .xn--nyqx2gbsm8u0b.com
 .xn--omrvgz6er31au6f.com
-.xn--p3tw43cwvb.com
 .xn--p5t28ylet56a.com
 .xn--pss89e6xl72g.com
 .xn--ptua509t.com
 .xn--q20av2y36ac54a.com
 .xn--qzwx3ij21azka.com
-.xn--r70as2s.xn--fiqs8s
 .xn--r8s65df7admf92a.com
 .xn--rhqr3ykwbm05aegjqxb.com
 .xn--rhqt5j7qj6mj.com
@@ -99777,7 +99427,6 @@ xtratime.qcomgeo2.com
 .xuebaclass.com
 .xuebaike.net
 .xuebangsoft.com
-.xuebasou.com
 .xuebawang.net
 .xuecaijie.com
 .xuecan.net
@@ -99853,7 +99502,6 @@ xtratime.qcomgeo2.com
 .xueshu5.com
 .xueshuda.com
 .xueshut.com
-.xueshuweishi.com
 .xueshuwenhai.com
 .xuesongshuwood.com
 .xuesw.com
@@ -99971,7 +99619,6 @@ xtratime.qcomgeo2.com
 .xumuzx.com
 .xun-gou.com
 .xun321.com
-.xunan.com
 .xunbang.com
 .xunbao178.com
 .xunbaozhifu.com
@@ -100019,7 +99666,6 @@ xtratime.qcomgeo2.com
 .xunlongsoft.com
 .xunlu-led.com
 .xunlugame.com
-.xunma.xyz
 .xunmall.net
 .xunmei.net
 .xunmeinet.com
@@ -100119,7 +99765,6 @@ xtratime.qcomgeo2.com
 .xwb8.com
 .xwbank.com
 .xwcbgg.com
-.xwcm.net
 .xwcx666.com
 .xwcxgroup.com
 .xwdsp.com
@@ -100235,7 +99880,6 @@ xtratime.qcomgeo2.com
 .xxsypro.com
 .xxszxw.net
 .xxtaotao.com
-.xxtcjx.com
 .xxtiao.com
 .xxtjdz.com
 .xxtlw.com
@@ -100250,7 +99894,6 @@ xtratime.qcomgeo2.com
 .xxxmeng.com
 .xxxxxx6.com
 .xxxzzlm.org
-.xxy-nirvana.com
 .xxy5hi7j.lol
 .xxycw.com
 .xxyeyan.com
@@ -100520,7 +100163,6 @@ xtratime.qcomgeo2.com
 .xzgqm.com
 .xzgtjt.com
 .xzgxwq.com
-.xzhclub.com
 .xzhh966888.com
 .xzhhbfesco.com
 .xzhichang.com
@@ -100536,7 +100178,6 @@ xtratime.qcomgeo2.com
 .xzjiufa.com
 .xzjsxy.com
 .xzjtkg.com
-.xzjykj.com
 .xzkd.com
 .xzking.com
 .xzkssb.com
@@ -100550,7 +100191,6 @@ xtratime.qcomgeo2.com
 .xzltrq.com
 .xzltzc.com
 .xzlzf.com
-.xzmuseum.com
 .xznqcc.com
 .xznqnews.com
 .xzong.online
@@ -100617,7 +100257,6 @@ xtratime.qcomgeo2.com
 .y007.com
 .y1995.com
 .y1v.com
-.y1yun.net
 .y2002.com
 .y2531.com
 .y3pm.com
@@ -100674,6 +100313,7 @@ xtratime.qcomgeo2.com
 .yabo75.com
 .yabo7755.com
 .yabolive.com
+.yaboo-cn.com
 .yaboshi0777.com
 .yabyy.com
 .yac8.com
@@ -101085,7 +100725,6 @@ xtratime.qcomgeo2.com
 .yaypool.com
 .yayu.net
 .yayunjiqi.com
-.yazhijian.com
 .yazhongzhuangshi.com
 .yazuo.com
 .yazx.net
@@ -101252,7 +100891,6 @@ xtratime.qcomgeo2.com
 .ycnevpds.com
 .ycny.com
 .ycoa0898.com
-.ycoo.net
 .ycool.com
 .ycpack.net
 .ycpec.com
@@ -101281,7 +100919,6 @@ xtratime.qcomgeo2.com
 .ycsyy.com
 .yct-tec.com
 .yctdyy.com
-.ycttyq.com
 .yctxrj.com
 .ycty.org
 .yculblog.com
@@ -101717,7 +101354,6 @@ xtratime.qcomgeo2.com
 .ygwh.cc
 .ygwood.com
 .ygx8888.com
-.ygxxd-ktm.net
 .ygxy.com
 .ygym.org
 .ygzt.net
@@ -101748,6 +101384,7 @@ xtratime.qcomgeo2.com
 .yhdns.net
 .yhedu.com
 .yhees.com
+.yhgfb-cn-static.com
 .yhggroup.com
 .yhgmjf.com
 .yhgzjt.com
@@ -101813,7 +101450,6 @@ xtratime.qcomgeo2.com
 .yi-fengshui.com
 .yi-hall.com
 .yi-i.com
-.yi-ll.com
 .yi-oa.com
 .yi-programmer.com
 .yi-sky.com
@@ -101941,7 +101577,6 @@ xtratime.qcomgeo2.com
 .yidumen.com
 .yidun.com
 .yiduoli.com
-.yiduoliang.com
 .yiduoxinya.com
 .yiduqiang.com
 .yiduwater.com
@@ -102077,7 +101712,6 @@ xtratime.qcomgeo2.com
 .yikao88.com
 .yikaoapp.com
 .yikaochacha.com
-.yikeapi.com
 .yikebus.com
 .yikedou.com
 .yikeou.com
@@ -102224,7 +101858,6 @@ xtratime.qcomgeo2.com
 .yinghezhong.com
 .yinghuaonline.com
 .yinghuasuan.com
-.yinghuaweixiuz.com
 .yinghuiiot.com
 .yinghuo.art
 .yinghuochong.com
@@ -102487,7 +102120,6 @@ xtratime.qcomgeo2.com
 .yishang.cc
 .yishangwang.com
 .yishangye.com
-.yishares.com
 .yishengfanyi.com
 .yishihui.com
 .yishihui.net
@@ -102514,7 +102146,6 @@ xtratime.qcomgeo2.com
 .yisu.com
 .yisuan.net
 .yisuddoscdn.com
-.yisudian.com
 .yisuoyi.com
 .yit.com
 .yitai17.com
@@ -102608,7 +102239,6 @@ xtratime.qcomgeo2.com
 .yixiu.cloud
 .yixiubx.com
 .yixiuxueyuan.com
-.yixlab.com
 .yixuan.net
 .yixue.com
 .yixue99.com
@@ -102816,7 +102446,6 @@ xtratime.qcomgeo2.com
 .yksuit.com
 .ykt.io
 .yktchina.com
-.yktcxf.com
 .yktworld.com
 .yktz.net
 .ykuee.link
@@ -102855,7 +102484,6 @@ xtratime.qcomgeo2.com
 .yldndl.com
 .yldrs.com
 .ylduyi.com
-.yldw.net
 .yldy.net
 .yldzhb.com
 .ylfd.net
@@ -102968,6 +102596,7 @@ xtratime.qcomgeo2.com
 .ymark.cc
 .ymars.com
 .ymatou.com
+.ymbaidu.com
 .ymbank.com
 .ymcart.com
 .ymcart.net
@@ -102989,7 +102618,6 @@ xtratime.qcomgeo2.com
 .ymlfxp.com
 .ymlinks.com
 .ymlt.vip
-.ymm56-cdn.com
 .ymm56.com
 .ymmfa.com
 .ymmobi.com
@@ -103007,7 +102635,6 @@ xtratime.qcomgeo2.com
 .ymuuy.com
 .ymvkt.com
 .ymwcds.org
-.ymwfy.com
 .ymwl.net
 .ymxinke.com
 .ymxinxi.com
@@ -103188,8 +102815,6 @@ xtratime.qcomgeo2.com
 .yohuu.com
 .yojcool.com
 .yojochina.com
-.yojoy.mobi
-.yojoy.vip
 .yoju360.com
 .yoju360.net
 .yoka.com
@@ -103322,7 +102947,6 @@ xtratime.qcomgeo2.com
 .yoozhe.com
 .yoozhibo.net
 .yoozoo.com
-.yoplay.hk
 .yopoint.cc
 .yopoint.com
 .yoptech.com
@@ -103346,7 +102970,6 @@ xtratime.qcomgeo2.com
 .you03.com
 .you1ke.com
 .you200.com
-.youacc.com
 .youandme123.com
 .youba.com
 .youba123.com
@@ -103468,7 +103091,6 @@ xtratime.qcomgeo2.com
 .youku.icu
 .youkua.net
 .youkud.com
-.youkuimg.icu
 .youkupic.com
 .youkuyouku.pro
 .youlai.tech
@@ -103781,7 +103403,6 @@ xtratime.qcomgeo2.com
 .yoyokko.com
 .yoyoogo.com
 .yoyosc.com
-.yoyoticket.com
 .yoyotown.com
 .yoyou.com
 .yoytang.com
@@ -103895,7 +103516,6 @@ xtratime.qcomgeo2.com
 .yrmpay.com
 .yrobot.com
 .yrom.net
-.yrqvlchq5.com
 .yrtgame.com
 .yrtyyds.com
 .yruan.com
@@ -103938,7 +103558,6 @@ xtratime.qcomgeo2.com
 .ysej.com
 .ysemi.com
 .ysepan.com
-.ysepay.cn
 .ysepay.com
 .ysext.com
 .ysfog.com
@@ -103946,7 +103565,6 @@ xtratime.qcomgeo2.com
 .ysgfood.com
 .ysghh.com
 .ysgtg.com
-.yshoufa.com
 .yshp.net
 .yshsports.com
 .yshw1.com
@@ -104120,7 +103738,6 @@ xtratime.qcomgeo2.com
 .yu163.com
 .yu4l.com
 .yu7l.com
-.yu7s.com
 .yuaigongwu.com
 .yuaiweiwu.com
 .yuanabsorber.com
@@ -104137,7 +103754,6 @@ xtratime.qcomgeo2.com
 .yuanchengroup.com
 .yuanchengxiezuo.com
 .yuanchuangyinyue.com
-.yuanchuanmob.com
 .yuancoder.com
 .yuandacn.com
 .yuandaocn.com
@@ -104182,7 +103798,6 @@ xtratime.qcomgeo2.com
 .yuanqiao.net
 .yuanqiao.pw
 .yuanqidesk.com
-.yuanqidesk3.com
 .yuanqilt.com
 .yuanqingsh.com
 .yuanqisenlin.com
@@ -104237,7 +103852,6 @@ xtratime.qcomgeo2.com
 .yuaoq.com
 .yuapt.com
 .yuban.cloud
-.yubangshiye.com
 .yubangweb.com
 .yuboinfo.com
 .yuboqj.com
@@ -104390,7 +104004,6 @@ xtratime.qcomgeo2.com
 .yueye7.com
 .yueyear.com
 .yueyitingxin.com
-.yueyouqu.com
 .yueyouxs.com
 .yueyu114.com
 .yueyuanzhiye.com
@@ -104559,7 +104172,6 @@ xtratime.qcomgeo2.com
 .yuncechina.com
 .yunceng.com
 .yunchelogistics.com
-.yunchen888.com
 .yuncheng.com
 .yunchexing.com
 .yunchip.com
@@ -104590,7 +104202,6 @@ xtratime.qcomgeo2.com
 .yundonghao.com
 .yundongit.com
 .yundousoft.com
-.yundouxueyuan.com
 .yundui.cc
 .yunduimedia.com
 .yundun.com
@@ -104634,7 +104245,6 @@ xtratime.qcomgeo2.com
 .yungao-ssp.com
 .yungao.mobi
 .yungengxin.com
-.yungengxincd.com
 .yungongchang.com
 .yungotec.com
 .yungou618.com
@@ -104793,7 +104403,6 @@ xtratime.qcomgeo2.com
 .yuntask.com
 .yuntemai.com
 .yunteng-group.com
-.yunthinker.com
 .yuntiancloud.com
 .yuntianti.com
 .yuntianxia.com
@@ -104944,7 +104553,6 @@ xtratime.qcomgeo2.com
 .yusongec.com
 .yusuan.com
 .yusunjewelry.com
-.yusvn.com
 .yusxz.com
 .yutai365.com
 .yutainews.com
@@ -105240,7 +104848,6 @@ xtratime.qcomgeo2.com
 .yy960.com
 .yyaotec.com
 .yyarea.com
-.yybip.com
 .yyblly.com
 .yybnet.net
 .yybox.cc
@@ -105262,7 +104869,6 @@ xtratime.qcomgeo2.com
 .yyds.space
 .yydsok.com
 .yydsym.com
-.yydsys.de
 .yydszp.com
 .yydy.com
 .yydzh.com
@@ -105342,7 +104948,6 @@ xtratime.qcomgeo2.com
 .yywz123.com
 .yywzw.com
 .yyx.com
-.yyxdmn.com
 .yyxfilm.com
 .yyxfplayer.com
 .yyxmgl.com
@@ -105565,7 +105170,6 @@ xtratime.qcomgeo2.com
 .z701.com
 .z7xz.com
 .z888.net
-.z8api.com
 .z8q.cc
 .z99.biz
 .z9cdn.com
@@ -105660,7 +105264,6 @@ xtratime.qcomgeo2.com
 .zanig.com
 .zanih.com
 .zankee1955.com
-.zanpc.com
 .zanpic.com
 .zanpu.com
 .zantainet.com
@@ -105673,7 +105276,6 @@ xtratime.qcomgeo2.com
 .zaofabiao.com
 .zaofacai.com
 .zaogai.com
-.zaohaowu.net
 .zaojiadoc.com
 .zaojiance.com
 .zaojiance.net
@@ -105790,7 +105392,6 @@ xtratime.qcomgeo2.com
 .zbwbbs.com
 .zbwdj.com
 .zbwg.cc
-.zbwhmedia.com
 .zbwmy.com
 .zbwpay.com
 .zbxcck.com
@@ -105811,7 +105412,6 @@ xtratime.qcomgeo2.com
 .zbzw.la
 .zc-gs100.com
 .zc-ha.com
-.zc-hightech.com
 .zc-it.com
 .zc0317.com
 .zc173.com
@@ -105912,7 +105512,6 @@ xtratime.qcomgeo2.com
 .zd.biz
 .zd.hk
 .zd200572.com
-.zd2015.com
 .zd315.net
 .zdanfu.com
 .zdao.com
@@ -105964,7 +105563,6 @@ xtratime.qcomgeo2.com
 .zdnscloud.com
 .zdnscloud.info
 .zdnscloud.net
-.zdnsgtld.com
 .zdnymc.com
 .zdomo.com
 .zdong.net
@@ -106012,7 +105610,6 @@ xtratime.qcomgeo2.com
 .zebraenglish.com
 .zebred.com
 .zecsma.com
-.zeda.net
 .zeda1.com
 .zedyer.com
 .zeedao.com
@@ -106180,7 +105777,6 @@ xtratime.qcomgeo2.com
 .zgcgjn.com
 .zgchawang.com
 .zgchawenhua.com
-.zgchilun.com
 .zgchospital.com
 .zgchrx.com
 .zgcicc.com
@@ -106315,7 +105911,6 @@ xtratime.qcomgeo2.com
 .zglww.net
 .zglxw.com
 .zglyrc.com
-.zglyun.com
 .zglyz.com
 .zgmba.com
 .zgmcxw.com
@@ -106676,7 +106271,6 @@ xtratime.qcomgeo2.com
 .zhaokuaizhao.com
 .zhaolaobanla.com
 .zhaoliangji.com
-.zhaoliangjipc.com
 .zhaoliming.net
 .zhaoming.biz
 .zhaomishijie.com
@@ -106977,7 +106571,6 @@ xtratime.qcomgeo2.com
 .zhi.hu
 .zhi10.com
 .zhi3.net
-.zhi35.com
 .zhiangit.com
 .zhiangroup.com
 .zhiannet.com
@@ -107136,7 +106729,6 @@ xtratime.qcomgeo2.com
 .zhiliaocaibao.com
 .zhiliaoke.com
 .zhilidata.com
-.zhiling.pw
 .zhilingshidai.com
 .zhilingshop.com
 .zhilitraffic.com
@@ -107277,6 +106869,7 @@ xtratime.qcomgeo2.com
 .zhiyuanxinglvye.com
 .zhiyuanyun.com
 .zhiyuanzhongyi.com
+.zhiyun-cn.com
 .zhiyun-tech.com
 .zhiyunwang.net
 .zhiyutianqi.com
@@ -107649,6 +107242,7 @@ xtratime.qcomgeo2.com
 .zhsw.org
 .zhswfw.com
 .zhszcz.com
+.zht-cn.com
 .zhtdtech.com
 .zhtelecom.com
 .zhtfw.net
@@ -107669,7 +107263,6 @@ xtratime.qcomgeo2.com
 .zhuangjiba.com
 .zhuangjidiy.com
 .zhuangjinshanhe.com
-.zhuangjitang.com
 .zhuangjizhuli.net
 .zhuangkou.com
 .zhuangku.com
@@ -108964,7 +108557,6 @@ xtratime.qcomgeo2.com
 .zlwlhse.com
 .zlx.com
 .zlxiang.com
-.zlxy.net
 .zlyahuawang.com
 .zlygjzx.com
 .zlygu.com
@@ -109245,6 +108837,7 @@ xtratime.qcomgeo2.com
 .zparking-tech.com
 .zpascal.net
 .zpb365.com
+.zpc-cn.com
 .zpcdi.com
 .zpcmshopping.com
 .zpedu.com
@@ -109447,7 +109040,6 @@ xtratime.qcomgeo2.com
 .zstack.org
 .zstatic.net
 .zstaticcdn.com
-.zstextil.com
 .zsthk.com
 .zstime.com
 .zstled.com
@@ -109660,7 +109252,6 @@ xtratime.qcomgeo2.com
 .zuiyou.tv
 .zuiyouxi.com
 .zuizhifu.com
-.zuizhinan.com
 .zuji360.com
 .zujiant.com
 .zujingpai.com
@@ -109901,7 +109492,6 @@ xtratime.qcomgeo2.com
 .zxnic.net
 .zxnrh.com
 .zxoid.com
-.zxp7.cc
 .zxpcloud.com
 .zxpec.com
 .zxpmq.com
@@ -109911,7 +109501,6 @@ xtratime.qcomgeo2.com
 .zxsauto.com
 .zxshe.com
 .zxsmd.com
-.zxstech.com
 .zxstyl.com
 .zxswjx.com
 .zxsx.org
@@ -110034,7 +109623,6 @@ xtratime.qcomgeo2.com
 .zymc1.com
 .zymkcdn.com
 .zymkshop.com
-.zymls.com
 .zyms8.me
 .zyoffice.com
 .zyoo.net
@@ -110042,11 +109630,9 @@ xtratime.qcomgeo2.com
 .zyou100.com
 .zyoulun.com
 .zypharm.com
-.zypiaojia.com
 .zyplayer.com
 .zyq.today
 .zyq366.com
-.zyqcyl.com
 .zyqjg.com
 .zyqjs.com
 .zyrack-china.com
@@ -110080,7 +109666,6 @@ xtratime.qcomgeo2.com
 .zyxintuo.com
 .zyxmmovie.com
 .zyxr.com
-.zyxwvutsrqpo.com
 .zyxxlyg.com
 .zyxyfy.com
 .zyxzyyy.com
@@ -110180,7 +109765,6 @@ xtratime.qcomgeo2.com
 .zzkjgy.com
 .zzkk.cc
 .zzksjx.com
-.zzlcjj.xyz
 .zzlgxy.net
 .zzlinggong.com
 .zzliot.com
@@ -110200,7 +109784,6 @@ xtratime.qcomgeo2.com
 .zznah001.com
 .zznst.com
 .zznyy.com
-.zzomd.com
 .zzprotect.com
 .zzptech.com
 .zzpzh.com
@@ -110311,3 +109894,95 @@ xtratime.qcomgeo2.com
 .zzzyyy.com
 .zzzzaaaa.com
 .zzzzzz.me
+2mdn-cn.net
+2mdn.net
+activate.activation-v2.kaspersky.com
+activation-v2.kaspersky.com
+admob-cn.com
+alibaba.cdn.steampipe.steamcontent.com
+analytics.strava.com
+api.blipsandchitz.me
+app-analytics-services.com
+app-measurement-cn.com
+app-measurement.com
+apps5.oingo.com
+beacons.gcp.gvt2.com
+beacons.gvt2.com
+beacons2.gvt2.com
+beacons3.gvt2.com
+blzddist1-a.akamaihd.net
+c.admob.com
+c.pki.goog
+cdn.ampproject.org
+cdn.angruo.com
+cdn.globalsigncdn.com.cdn.cloudflare.net
+clickserve.cc-dt.com
+clickserve.dartsearch.net
+client.amplifi.com
+cn.download.nvidia.com
+cn.widevine.com
+cn.windowssearch.com
+crl.pki.goog
+crls.pki.goog
+dartsearch-cn.net
+developer.microsoft.com
+doubleclick-cn.net
+doubleclick.net
+download.jetbrains.com
+download.microsoft.com
+end-api.shallow.ink
+end.shallow.ink
+firebase-settings.crashlytics.com
+gonglchuangl.net
+gongyichuangyi.net
+gstatic-cn.com
+gtm.oasisfeng.com
+i.pki.goog
+images-cn-8.ssl-images-amazon.com
+images-cn.ssl-images-amazon.com
+ip.istatmenus.app
+izattime.qcomgeo2.com
+ksn-cinfo.geoksn.kaspersky.com
+ksn-crypto-wifiplus.geoksn.kaspersky.com
+ksn-dc1-cert.geoksn.kaspersky.com
+ksn-dc1-file.geoksn.kaspersky.com
+ksn-dc1.geoksn.kaspersky.com
+ksn-file.geoksn.kaspersky.com
+ksn-info.geoksn.kaspersky.com
+ksn-kas.geoksn.kaspersky.com
+ksn-mdr.geoksn.kaspersky.com
+ksn-tcert.geoksn.kaspersky.com
+ksn-url.geoksn.kaspersky.com
+ksn-verdict.geoksn.kaspersky.com
+ntservicepack.microsoft.com
+o.pki.goog
+ocsp.pki.goog
+origin-a.akamaihd.ne
+origin-a.akamaihd.net
+prod-controlbe.floonet.goog
+prod-databe.floonet.goog
+prod.databe.floonet.goog
+recaptcha-cn.net
+recaptcha.net
+redirector.bdn.dev
+redirector.c.youtubeeducation.com
+redirector.gcpcdn.gvt1.com
+redirector.gvt1.com
+redirector.offline-maps.gvt1.com
+redirector.snap.gvt1.com
+redirector.xn--ngstr-lra8j.com
+refresh-bkg.activation-v2.kaspersky.com
+service.urchin.com
+sms.imagetasks.com
+staging-controlbe.floonet.goog
+staging-databe.floonet.goog
+staging.databe.floonet.goog
+steamcommunity-a.akamaihd.net
+storeedgefd.dsx.mp.microsoft.com
+time.xtracloud.net
+update.crashlytics.com
+www.destinationurl.com
+www.pxcc.com
+www.recaptcha-cn.net
+www.recaptcha.net
+xtratime.qcomgeo2.com

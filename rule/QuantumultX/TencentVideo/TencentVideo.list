@@ -1,7 +1,7 @@
 # NAME: TencentVideo
-# AUTHOR: blackmatrix7 (auto-synced)
-# REPO: https://github.com/hangyu170/rule_script
-# UPDATED: 2026-12-14 10:53:24
+# AUTHOR: blackmatrix7
+# REPO: https://github.com/blackmatrix7/ios_rule_script
+# UPDATED: 2025-06-06 09:17:29
 # HOST: 14
 # HOST-SUFFIX: 5
 # IP-CIDR: 3
@@ -26,23 +26,15 @@ HOST-SUFFIX,qqvideo.gtimg.com,TencentVideo
 HOST-SUFFIX,v.qq.com,TencentVideo
 HOST-SUFFIX,v.smtcdns.com,TencentVideo
 HOST-SUFFIX,video.qq.com,TencentVideo
+IP-CIDR,58.49.111.117/32,TencentVideo
 IP-CIDR,58.49.111.79/32,TencentVideo
 IP-CIDR,58.49.111.95/32,TencentVideo
-IP-CIDR,58.49.111.117/32,TencentVideo
-IP6-CIDR,::ffff:27.157.209.46/128,TencentVideo
-IP6-CIDR,::ffff:58.58.0.90/128,TencentVideo
-IP6-CIDR,::ffff:58.217.232.68/128,TencentVideo
-IP6-CIDR,::ffff:58.217.232.79/128,TencentVideo
-IP6-CIDR,::ffff:58.217.232.117/128,TencentVideo
-IP6-CIDR,::ffff:60.171.183.98/128,TencentVideo
-IP6-CIDR,::ffff:60.171.183.161/128,TencentVideo
-IP6-CIDR,::ffff:60.171.183.186/128,TencentVideo
 IP6-CIDR,::ffff:113.248.172.245/128,TencentVideo
 IP6-CIDR,::ffff:114.235.96.186/128,TencentVideo
-IP6-CIDR,::ffff:115.236.128.24/128,TencentVideo
-IP6-CIDR,::ffff:115.236.128.80/128,TencentVideo
 IP6-CIDR,::ffff:115.236.128.112/128,TencentVideo
 IP6-CIDR,::ffff:115.236.128.120/128,TencentVideo
+IP6-CIDR,::ffff:115.236.128.24/128,TencentVideo
+IP6-CIDR,::ffff:115.236.128.80/128,TencentVideo
 IP6-CIDR,::ffff:117.64.75.196/128,TencentVideo
 IP6-CIDR,::ffff:117.68.200.210/128,TencentVideo
 IP6-CIDR,::ffff:117.87.144.24/128,TencentVideo
@@ -58,3 +50,11 @@ IP6-CIDR,::ffff:198.18.5.138/128,TencentVideo
 IP6-CIDR,::ffff:198.18.6.81/128,TencentVideo
 IP6-CIDR,::ffff:198.18.6.83/128,TencentVideo
 IP6-CIDR,::ffff:223.240.191.238/128,TencentVideo
+IP6-CIDR,::ffff:27.157.209.46/128,TencentVideo
+IP6-CIDR,::ffff:58.217.232.117/128,TencentVideo
+IP6-CIDR,::ffff:58.217.232.68/128,TencentVideo
+IP6-CIDR,::ffff:58.217.232.79/128,TencentVideo
+IP6-CIDR,::ffff:58.58.0.90/128,TencentVideo
+IP6-CIDR,::ffff:60.171.183.161/128,TencentVideo
+IP6-CIDR,::ffff:60.171.183.186/128,TencentVideo
+IP6-CIDR,::ffff:60.171.183.98/128,TencentVideo

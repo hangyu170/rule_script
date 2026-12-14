@@ -1,21 +1,11 @@
 # NAME: HBOHK
-# AUTHOR: blackmatrix7 (auto-synced)
-# REPO: https://github.com/hangyu170/rule_script
-# UPDATED: 2026-12-14 10:53:24
-# HOST-SUFFIX: 48
-# USER-AGENT: 2
-# TOTAL: 51
-HOST-SUFFIX,bcbolthboa-a.akamaihd.net,HBOHK
-HOST-SUFFIX,cf-images.ap-southeast-1.prod.boltdns.net,HBOHK
-HOST-SUFFIX,cinemax.com,HBOHK
-HOST-SUFFIX,dai3fd1oh325y.cloudfront.net,HBOHK
-HOST-SUFFIX,execute-api.ap-southeast-1.amazonaws.com,HBOHK
-HOST-SUFFIX,execute-api.us-east-1.amazonaws.com,HBOHK
-HOST-SUFFIX,forthethrone.com,HBOHK
-HOST-SUFFIX,hbo.com,HBOHK
-HOST-SUFFIX,hbo.com.c.footprint.net,HBOHK
-HOST-SUFFIX,hbo.com.edgesuite.net,HBOHK
-HOST-SUFFIX,hbo.map.fastly.net,HBOHK
+# AUTHOR: blackmatrix7
+# REPO: https://github.com/blackmatrix7/ios_rule_script
+# UPDATED: 2025-06-06 09:17:41
+# HOST: 1
+# HOST-SUFFIX: 23
+# TOTAL: 24
+HOST,wmff.warnermediacdn.com,HBOHK
 HOST-SUFFIX,hboasia.com,HBOHK
 HOST-SUFFIX,hboasia1-i.akamaihd.net,HBOHK
 HOST-SUFFIX,hboasia2-i.akamaihd.net,HBOHK
@@ -23,7 +13,6 @@ HOST-SUFFIX,hboasia3-i.akamaihd.net,HBOHK
 HOST-SUFFIX,hboasia4-i.akamaihd.net,HBOHK
 HOST-SUFFIX,hboasia5-i.akamaihd.net,HBOHK
 HOST-SUFFIX,hboasialive.akamaized.net,HBOHK
-HOST-SUFFIX,hbogeo.cust.footprint.net,HBOHK
 HOST-SUFFIX,hbogo.co.th,HBOHK
 HOST-SUFFIX,hbogo.com,HBOHK
 HOST-SUFFIX,hbogo.eu,HBOHK
@@ -34,24 +23,9 @@ HOST-SUFFIX,hbogoasia.ph,HBOHK
 HOST-SUFFIX,hbogoasia.sg,HBOHK
 HOST-SUFFIX,hbogoasia.tw,HBOHK
 HOST-SUFFIX,hbogoprod-vod.akamaized.net,HBOHK
-HOST-SUFFIX,hbolb.onwardsmg.com,HBOHK
-HOST-SUFFIX,hbomax.com,HBOHK
 HOST-SUFFIX,hbomaxcdn.com,HBOHK
-HOST-SUFFIX,hbomaxdash.s.llnwi.net,HBOHK
-HOST-SUFFIX,hbonow.com,HBOHK
-HOST-SUFFIX,hbounify-prod.evergent.com,HBOHK
-HOST-SUFFIX,manifest.prod.boltdns.net,HBOHK
-HOST-SUFFIX,max.com,HBOHK
-HOST-SUFFIX,maxgo.com,HBOHK
 HOST-SUFFIX,now-ashare.com,HBOHK
 HOST-SUFFIX,now-tv.com,HBOHK
-HOST-SUFFIX,now.com,HBOHK
 HOST-SUFFIX,now.com.hk,HBOHK
 HOST-SUFFIX,nowe.com,HBOHK
 HOST-SUFFIX,nowe.hk,HBOHK
-HOST-SUFFIX,players.brightcove.net,HBOHK
-HOST-SUFFIX,s3-ap-southeast-1.amazonaws.com,HBOHK
-HOST-SUFFIX,warnermediacdn.com,HBOHK
-HOST-SUFFIX,youboranqs01.com,HBOHK
-USER-AGENT,HBO%20NOW*,HBOHK
-USER-AGENT,HBOMAX*,HBOHK

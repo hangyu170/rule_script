@@ -1,9 +1,10 @@
 name: Sync & Merge Rules
 
 on:
-  schedule:
-    # 每天北京时间 06:00 (UTC 22:00) 自动运行
-    - cron: '0 22 * * *'
+  # 暂停定时任务，待排查规则错乱问题后再开启
+  # schedule:
+  #   # 每天北京时间 06:00 (UTC 22:00) 自动运行
+  #   - cron: '0 22 * * *'
   workflow_dispatch:
     inputs:
       platforms:
