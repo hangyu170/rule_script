@@ -1,13 +1,13 @@
 # NAME: Amazon
-# AUTHOR: blackmatrix7 (auto-synced)
-# REPO: https://github.com/hangyu170/rule_script
-# UPDATED: 2026-12-13 22:16:44
+# AUTHOR: blackmatrix7
+# REPO: https://github.com/blackmatrix7/ios_rule_script
+# UPDATED: 2025-06-06 09:16:56
 # HOST-KEYWORD: 1
-# HOST-SUFFIX: 178
+# HOST-SUFFIX: 186
 # HOST-WILDCARD: 5
 # IP-CIDR: 15
 # USER-AGENT: 2
-# TOTAL: 203
+# TOTAL: 209
 HOST-SUFFIX,a2z.com,Amazon
 HOST-SUFFIX,aboutamazon.cn,Amazon
 HOST-SUFFIX,aboutamazon.co.uk,Amazon
@@ -30,6 +30,7 @@ HOST-SUFFIX,alexa.com,Amazon
 HOST-SUFFIX,alexafund.cn,Amazon
 HOST-SUFFIX,alexafund.com.cn,Amazon
 HOST-SUFFIX,amaaozn.com,Amazon
+HOST-SUFFIX,amazon,Amazon
 HOST-SUFFIX,amazon-adsystem.com,Amazon
 HOST-SUFFIX,amazon-fashions.com,Amazon
 HOST-SUFFIX,amazon-jp-recruiting.com,Amazon
@@ -111,6 +112,7 @@ HOST-SUFFIX,assoc-amazon.cn,Amazon
 HOST-SUFFIX,associates-amazon.com,Amazon
 HOST-SUFFIX,audible.com,Amazon
 HOST-SUFFIX,avodmp4s3ww-a.akamaihd.net,Amazon
+HOST-SUFFIX,aws,Amazon
 HOST-SUFFIX,aws-iot-hackathon.com,Amazon
 HOST-SUFFIX,awsautopilot.com,Amazon
 HOST-SUFFIX,awsautoscaling.com,Amazon
@@ -137,8 +139,10 @@ HOST-SUFFIX,elasticbeanstalk.com,Amazon
 HOST-SUFFIX,gameon-masters.com,Amazon
 HOST-SUFFIX,gdansk-amazon.com,Amazon
 HOST-SUFFIX,images-amazon.com,Amazon
+HOST-SUFFIX,imdb,Amazon
 HOST-SUFFIX,imdb.com,Amazon
 HOST-SUFFIX,imdb.to,Amazon
+HOST-SUFFIX,kindle,Amazon
 HOST-SUFFIX,kindle.cn,Amazon
 HOST-SUFFIX,kindle.co.jp,Amazon
 HOST-SUFFIX,kindle.co.uk,Amazon
@@ -183,15 +187,19 @@ HOST-SUFFIX,wholefoodsmarket.co.uk,Amazon
 HOST-SUFFIX,wholefoodsmarket.com,Amazon
 HOST-SUFFIX,wholekidsfoundation.org,Amazon
 HOST-SUFFIX,wholeplanetfoundation.org,Amazon
+HOST-SUFFIX,xn--cckwcxetd,Amazon
+HOST-SUFFIX,xn--jlq480n2rg,Amazon
+HOST-SUFFIX,yamaxun,Amazon
 HOST-SUFFIX,yamaxun.cn,Amazon
 HOST-SUFFIX,yamaxun.com,Amazon
 HOST-SUFFIX,z.cn,Amazon
-HOST-KEYWORD,avoddashs,Amazon
+HOST-SUFFIX,zappos,Amazon
 HOST-WILDCARD,aboutamazon*,Amazon
 HOST-WILDCARD,amazon.*,Amazon
 HOST-WILDCARD,amazonaws.*,Amazon
 HOST-WILDCARD,kindle.*,Amazon
 HOST-WILDCARD,kindleoasis.*,Amazon
+HOST-KEYWORD,avoddashs,Amazon
 USER-AGENT,InstantVideo.US*,Amazon
 USER-AGENT,Prime%20Video*,Amazon
 IP-CIDR,13.32.0.0/15,Amazon
@@ -200,12 +208,12 @@ IP-CIDR,18.184.0.0/15,Amazon
 IP-CIDR,18.194.0.0/15,Amazon
 IP-CIDR,18.208.0.0/13,Amazon
 IP-CIDR,18.232.0.0/14,Amazon
+IP-CIDR,52.200.0.0/13,Amazon
 IP-CIDR,52.58.0.0/15,Amazon
 IP-CIDR,52.74.0.0/16,Amazon
 IP-CIDR,52.77.0.0/16,Amazon
 IP-CIDR,52.84.0.0/15,Amazon
-IP-CIDR,52.200.0.0/13,Amazon
-IP-CIDR,54.93.0.0/16,Amazon
 IP-CIDR,54.156.0.0/14,Amazon
 IP-CIDR,54.226.0.0/15,Amazon
 IP-CIDR,54.230.156.0/22,Amazon
+IP-CIDR,54.93.0.0/16,Amazon

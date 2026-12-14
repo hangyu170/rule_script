@@ -1,11 +1,11 @@
 # NAME: UKMedia
-# AUTHOR: blackmatrix7 (auto-synced)
-# REPO: https://github.com/hangyu170/rule_script
-# UPDATED: 2026-12-13 22:16:44
+# AUTHOR: blackmatrix7
+# REPO: https://github.com/blackmatrix7/ios_rule_script
+# UPDATED: 2025-06-06 09:20:02
 # DOMAIN: 6
 # DOMAIN-KEYWORD: 2
-# DOMAIN-SUFFIX: 21
-# TOTAL: 29
+# DOMAIN-SUFFIX: 22
+# TOTAL: 30
 payload:
   - DOMAIN,itvpnp.live.ott.irdeto.com
   - DOMAIN,itvpnp.stage.ott.irdeto.com
@@ -14,6 +14,7 @@ payload:
   - DOMAIN,vod-thumb-ww-live.akamaized.net
   - DOMAIN,vs-cmaf-pushb-ww-live.akamaized.net
   - DOMAIN-SUFFIX,bb-static.com
+  - DOMAIN-SUFFIX,bbc
   - DOMAIN-SUFFIX,bbc-reporting-api.app
   - DOMAIN-SUFFIX,bbc.co
   - DOMAIN-SUFFIX,bbc.co.uk

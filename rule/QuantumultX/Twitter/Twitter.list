@@ -1,11 +1,12 @@
 # NAME: Twitter
-# AUTHOR: blackmatrix7 (auto-synced)
-# REPO: https://github.com/hangyu170/rule_script
-# UPDATED: 2026-12-13 22:16:44
+# AUTHOR: blackmatrix7
+# REPO: https://github.com/blackmatrix7/ios_rule_script
+# UPDATED: 2025-09-28 02:08:26
 # HOST-KEYWORD: 1
-# HOST-SUFFIX: 17
-# IP-CIDR: 8
-# TOTAL: 26
+# HOST-SUFFIX: 26
+# IP-CIDR: 6
+# TOTAL: 33
+HOST-SUFFIX,ads-twitter.com,Twitter
 HOST-SUFFIX,cms-twdigitalassets.com,Twitter
 HOST-SUFFIX,grok.com,Twitter
 HOST-SUFFIX,periscope.tv,Twitter
@@ -17,6 +18,14 @@ HOST-SUFFIX,twimg.co,Twitter
 HOST-SUFFIX,twimg.com,Twitter
 HOST-SUFFIX,twimg.org,Twitter
 HOST-SUFFIX,twitpic.com,Twitter
+HOST-SUFFIX,twitter.biz,Twitter
+HOST-SUFFIX,twitter.com,Twitter
+HOST-SUFFIX,twitter.jp,Twitter
+HOST-SUFFIX,twittercommunity.com,Twitter
+HOST-SUFFIX,twitterflightschool.com,Twitter
+HOST-SUFFIX,twitterinc.com,Twitter
+HOST-SUFFIX,twitteroauth.com,Twitter
+HOST-SUFFIX,twitterstat.us,Twitter
 HOST-SUFFIX,twtrdns.net,Twitter
 HOST-SUFFIX,twttr.com,Twitter
 HOST-SUFFIX,twttr.net,Twitter
@@ -24,11 +33,9 @@ HOST-SUFFIX,twvid.com,Twitter
 HOST-SUFFIX,vine.co,Twitter
 HOST-SUFFIX,x.com,Twitter
 HOST-KEYWORD,twitter,Twitter
-IP-CIDR,69.195.160.0/19,Twitter
-IP-CIDR,104.244.40.0/21,Twitter
 IP-CIDR,192.133.76.0/22,Twitter
-IP-CIDR,199.16.156.0/22,Twitter
 IP-CIDR,199.59.148.0/22,Twitter
 IP-CIDR,199.96.56.0/21,Twitter
 IP-CIDR,202.160.128.0/22,Twitter
 IP-CIDR,209.237.192.0/19,Twitter
+IP-CIDR,69.195.160.0/19,Twitter

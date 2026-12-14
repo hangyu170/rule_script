@@ -1,12 +1,12 @@
 # NAME: Alibaba
-# AUTHOR: blackmatrix7 (auto-synced)
-# REPO: https://github.com/hangyu170/rule_script
-# UPDATED: 2026-12-13 22:16:44
-# DOMAIN-SUFFIX: 1263
+# AUTHOR: blackmatrix7
+# REPO: https://github.com/blackmatrix7/ios_rule_script
+# UPDATED: 2025-08-12 02:08:43
+# DOMAIN-SUFFIX: 1266
 # IP-CIDR: 53
 # IP-CIDR6: 1
 # PROCESS-NAME: 1
-# TOTAL: 1318
+# TOTAL: 1321
 .10029.com
 .1688.com
 .17lai.org
@@ -31,6 +31,7 @@
 .aliapp.com
 .aliapp.org
 .aliappcdn.com
+.alibaba
 .alibaba-inc.com
 .alibaba.cn
 .alibaba.com
@@ -1118,6 +1119,7 @@
 .tanx.com
 .tanxlog.istreamsche.com
 .tao123.com
+.taobao
 .taobao.cn
 .taobao.com
 .taobao.org
@@ -1153,6 +1155,7 @@
 .tianmao.cn
 .tianmao.com
 .titianshanfz.com
+.tmall
 .tmall.com
 .tmall.hk
 .tmall.ru

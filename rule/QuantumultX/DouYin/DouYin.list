@@ -1,53 +1,20 @@
 # NAME: DouYin
-# AUTHOR: blackmatrix7 (auto-synced)
-# REPO: https://github.com/hangyu170/rule_script
-# UPDATED: 2026-12-13 22:16:44
+# AUTHOR: blackmatrix7
+# REPO: https://github.com/blackmatrix7/ios_rule_script
+# UPDATED: 2025-06-06 09:18:50
 # HOST: 2
-# HOST-SUFFIX: 44
-# TOTAL: 46
-HOST,p-aweme-im-img-sign.bytedance.net,DouYin
+# HOST-SUFFIX: 11
+# TOTAL: 13
+HOST,lf3-static.bytednsdoc.com,DouYin
 HOST,v5-dy-o-abtest.zjcdn.com,DouYin
 HOST-SUFFIX,amemv.com,DouYin
-HOST-SUFFIX,byted-static.com,DouYin
-HOST-SUFFIX,bytednsdoc.com,DouYin
-HOST-SUFFIX,bytegecko.com,DouYin
-HOST-SUFFIX,bytegoofy.com,DouYin
-HOST-SUFFIX,bytehwm.com,DouYin
-HOST-SUFFIX,byteimg.com,DouYin
-HOST-SUFFIX,bytescm.com,DouYin
-HOST-SUFFIX,bytetcc.com,DouYin
-HOST-SUFFIX,bytetos.com,DouYin
-HOST-SUFFIX,douyin.com,DouYin
 HOST-SUFFIX,douyincdn.com,DouYin
-HOST-SUFFIX,douyinfe.com,DouYin
-HOST-SUFFIX,douyinliving.com,DouYin
 HOST-SUFFIX,douyinpic.com,DouYin
 HOST-SUFFIX,douyinstatic.com,DouYin
 HOST-SUFFIX,douyinvod.com,DouYin
-HOST-SUFFIX,huoshancdn.com,DouYin
-HOST-SUFFIX,huoshanimg.com,DouYin
-HOST-SUFFIX,huoshanlive.com,DouYin
-HOST-SUFFIX,huoshanstatic.com,DouYin
-HOST-SUFFIX,huoshanvod.com,DouYin
-HOST-SUFFIX,hypercachenode.com,DouYin
-HOST-SUFFIX,ibytedapm.com,DouYin
-HOST-SUFFIX,idouyinliving.com,DouYin
-HOST-SUFFIX,idouyinpic.com,DouYin
-HOST-SUFFIX,idouyinstatic.com,DouYin
 HOST-SUFFIX,idouyinvod.com,DouYin
-HOST-SUFFIX,iesdouyin.com,DouYin
-HOST-SUFFIX,iesdouyin.net,DouYin
-HOST-SUFFIX,ihuoshanimg.com,DouYin
-HOST-SUFFIX,ihuoshanlive.com,DouYin
-HOST-SUFFIX,ihuoshanstatic.com,DouYin
-HOST-SUFFIX,ihuoshanvod.com,DouYin
 HOST-SUFFIX,ixigua.com,DouYin
 HOST-SUFFIX,ixiguavideo.com,DouYin
 HOST-SUFFIX,pstatp.com,DouYin
 HOST-SUFFIX,snssdk.com,DouYin
-HOST-SUFFIX,supercachenet.com,DouYin
-HOST-SUFFIX,supercachenode.com,DouYin
 HOST-SUFFIX,toutiao.com,DouYin
-HOST-SUFFIX,ultracachenode.com,DouYin
-HOST-SUFFIX,yhgfb-cn-static.com,DouYin
-HOST-SUFFIX,zijieapi.com,DouYin

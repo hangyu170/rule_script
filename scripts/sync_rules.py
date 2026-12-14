@@ -109,6 +109,7 @@ class RuleMeta:
     subrules: List[str] = field(default_factory=list)
     excludes: List[str] = field(default_factory=list)
     merge_keyword: bool = False
+    strip_ip: bool = False
 
 
 @dataclass
@@ -414,7 +415,7 @@ def parse_rule_text(text: str, source_hint: str = "") -> RuleSet:
 
 def parse_readme_meta(rule_name: str, readme_path: Path) -> RuleMeta:
     """Parse upstream sources, subrules, excluded rules, and merge flags from README.md."""
-    meta = RuleMeta(name=rule_name)
+    meta = RuleMeta(name=rule_name, strip_ip=("noip" in rule_name.lower()))
     if not readme_path.is_file():
         return meta
 
@@ -422,6 +423,8 @@ def parse_readme_meta(rule_name: str, readme_path: Path) -> RuleMeta:
 
     if "DOMAIN--SUFFIX与DOMAIN--KEYWORD合并" in content:
         meta.merge_keyword = True
+    if "排除相关IP" in content or "不含IP" in content:
+        meta.strip_ip = True
 
     # Parse ## 数据来源 section
     src_match = re.search(
@@ -630,6 +633,7 @@ def _classical_entries(
     include_ipv4: bool = True,
     include_ipv6: bool = True,
     no_resolve: bool = False,
+    include_extended: bool = True,
 ) -> List[str]:
     out: List[str] = []
     if include_domains:
@@ -639,12 +643,13 @@ def _classical_entries(
             out.append(f"DOMAIN-SUFFIX,{s}")
     for k in sorted(rs.keywords):
         out.append(f"DOMAIN-KEYWORD,{k}")
-    for w in sorted(rs.wildcards):
-        out.append(f"DOMAIN-WILDCARD,{w}")
-    for ua in sorted(rs.user_agents):
-        out.append(f"USER-AGENT,{ua}")
-    for rx in sorted(rs.url_regexes):
-        out.append(f"URL-REGEX,{rx}")
+    if include_extended:
+        for w in sorted(rs.wildcards):
+            out.append(f"DOMAIN-WILDCARD,{w}")
+        for ua in sorted(rs.user_agents):
+            out.append(f"USER-AGENT,{ua}")
+        for rx in sorted(rs.url_regexes):
+            out.append(f"URL-REGEX,{rx}")
     suffix = ",no-resolve" if no_resolve else ""
     if include_ipv4:
         for cidr in _sorted_ipv4(rs.ipv4):
@@ -668,47 +673,58 @@ def _render_clash_file(
     repo_url: str,
     author: str,
 ) -> Optional[str]:
-    header = _build_header(rule_name, rs, updated, repo_url, author)
+    # Clash does not support USER-AGENT, URL-REGEX, or DOMAIN-WILDCARD
+    clash_rs = RuleSet(
+        domains=rs.domains,
+        suffixes=rs.suffixes,
+        keywords=rs.keywords,
+        ipv4=rs.ipv4,
+        ipv6=rs.ipv6,
+        asns=rs.asns,
+        processes=rs.processes,
+    )
+    header = _build_header(rule_name, clash_rs, updated, repo_url, author)
     stem = filename
 
     if stem == f"{rule_name}_Domain.yaml":
         body = ["payload:"]
-        body.extend(f"  - '{d}'" for d in sorted(rs.domains))
-        body.extend(f"  - '+.{s}'" for s in sorted(rs.suffixes))
+        body.extend(f"  - '{d}'" for d in sorted(clash_rs.domains))
+        body.extend(f"  - '+.{s}'" for s in sorted(clash_rs.suffixes))
         return "\n".join(header + body) + "\n"
 
     if stem == f"{rule_name}_Domain.txt":
-        body = sorted(rs.domains) + [f".{s}" for s in sorted(rs.suffixes)]
+        body = sorted(clash_rs.domains) + [f".{s}" for s in sorted(clash_rs.suffixes)]
         return "\n".join(header + body) + "\n"
 
     if stem == f"{rule_name}_Domain_For_Clash.txt":
-        body = sorted(rs.domains) + [f"+.{s}" for s in sorted(rs.suffixes)]
+        body = sorted(clash_rs.domains) + [f"+.{s}" for s in sorted(clash_rs.suffixes)]
         return "\n".join(header + body) + "\n"
 
     if stem in (f"{rule_name}_IP.yaml", f"{rule_name}_IP_No_IPv6.yaml"):
         no_v6 = "No_IPv6" in stem
         body = ["payload:"]
-        body.extend(f"  - '{c}'" for c in _sorted_ipv4(rs.ipv4))
+        body.extend(f"  - '{c}'" for c in _sorted_ipv4(clash_rs.ipv4))
         if not no_v6:
-            body.extend(f"  - '{c}'" for c in _sorted_ipv6(rs.ipv6))
+            body.extend(f"  - '{c}'" for c in _sorted_ipv6(clash_rs.ipv6))
         return "\n".join(header + body) + "\n"
 
     if stem in (f"{rule_name}_IP.txt", f"{rule_name}_IP_No_IPv6.txt"):
         no_v6 = "No_IPv6" in stem
-        body = _sorted_ipv4(rs.ipv4)
+        body = _sorted_ipv4(clash_rs.ipv4)
         if not no_v6:
-            body.extend(_sorted_ipv6(rs.ipv6))
+            body.extend(_sorted_ipv6(clash_rs.ipv6))
         return "\n".join(header + body) + "\n"
 
     if stem.endswith(".list"):
         no_resolve = "No_Resolve" in stem
         no_v6 = "No_IPv6" in stem
         entries = _classical_entries(
-            rs,
+            clash_rs,
             include_domains=True,
             include_ipv4=True,
             include_ipv6=not no_v6,
             no_resolve=no_resolve,
+            include_extended=False,
         )
         return "\n".join(header + entries) + "\n"
 
@@ -723,19 +739,21 @@ def _render_clash_file(
             f"{rule_name}_Resolve.yaml",
         ):
             entries = _classical_entries(
-                rs,
+                clash_rs,
                 include_domains=False,
                 include_ipv4=False,
                 include_ipv6=False,
                 no_resolve=no_resolve,
+                include_extended=False,
             )
         else:
             entries = _classical_entries(
-                rs,
+                clash_rs,
                 include_domains=True,
                 include_ipv4=True,
                 include_ipv6=not no_v6,
                 no_resolve=no_resolve,
+                include_extended=False,
             )
         body = ["payload:"] + [f"  - {e}" for e in entries]
         return "\n".join(header + body) + "\n"
@@ -747,6 +765,7 @@ def _render_surge_like_file(
     filename: str,
     rule_name: str,
     rs: RuleSet,
+    has_all_split: bool,
     updated: str,
     repo_url: str,
     author: str,
@@ -769,9 +788,12 @@ def _render_surge_like_file(
         no_resolve = True
 
     no_v6 = "_No_IPv6" in filename
+    # When <Name>_All.list exists, non-_All .list files contain only non-domain rules
+    # (intended to be used alongside <Name>_Domain.list).
+    include_domains = (not has_all_split) or ("_All" in filename)
     entries = _classical_entries(
         rs,
-        include_domains=True,
+        include_domains=include_domains,
         include_ipv4=True,
         include_ipv6=not no_v6,
         no_resolve=no_resolve,
@@ -887,6 +909,12 @@ def resolve_rule(
             rs.subtract(exc_rs)
         else:
             rs.subtract(load_existing_rule(repo_root, exc))
+
+    # Strip IP/ASN rules for NoIP rule variants (e.g. ChinaMaxNoIP)
+    if meta.strip_ip:
+        rs.ipv4.clear()
+        rs.ipv6.clear()
+        rs.asns.clear()
 
     rs.optimize(merge_keyword=meta.merge_keyword)
     visiting.remove(name)
@@ -1073,6 +1101,7 @@ def main() -> int:
                 p.name for p in rule_dir.iterdir() if p.is_file() and p.name != "README.md"
             )
             has_classical_split = f"{name}_Classical.yaml" in existing_files
+            has_all_split = f"{name}_All.list" in existing_files
 
             for fname in existing_files:
                 if plat == "Clash":
@@ -1081,7 +1110,7 @@ def main() -> int:
                     )
                 elif plat in ("Surge", "Loon", "Shadowrocket"):
                     rendered = _render_surge_like_file(
-                        fname, name, rs, updated, repo_url, author
+                        fname, name, rs, has_all_split, updated, repo_url, author
                     )
                 elif plat == "QuantumultX":
                     rendered = _render_qx_file(fname, name, rs, updated, repo_url, author)
